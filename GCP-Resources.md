@@ -1,3 +1,13 @@
 Create Architecture diagrams using draw.io
 
 https://www.youtube.com/watch?v=N_tFyuQw0Ws  
+
+Login using gmail account and access below url
+
+https://cloud.google.com/icons/  (click on draw.io at the bottom which opens  draw.io in screen)
+https://app.diagrams.net/?splash=0&libs=gcp
+
+- drag /drop and create the diagram and export it as  pdf, png, jpeg etc...
+
+draw.io code and windows/linux installers (you can install in windows as desktop version)
+https://github.com/jgraph/drawio-desktop
