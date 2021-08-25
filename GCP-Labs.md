@@ -106,13 +106,49 @@ cd into /default-service  and run > and modify main.py and then deploy again
 
 cd into /default-service  and run > gcloud app deploy --version=v2
 
-cmds used
+gcloud app versions list  (list 2 versions)
+
+SERVICE  VERSION.ID       TRAFFIC_SPLIT  LAST_DEPLOYED              SERVING_STATUS
+default  20210825t110417  0.00           2021-08-25T11:05:58+00:00  SERVING
+default  v2               1.00           2021-08-25T11:37:41+00:00  SERVING
+
+Now find the URL for  this instance - 20210825t110417  
+
+duvarakan1950@cloudshell:~/default-service (labvidyan)$ gcloud app browse --version="20210825t110417"
+Did not detect your browser. Go to this link to view your app:
+https://20210825t110417-dot-labvidyan.et.r.appspot.com
+
+If we have 2 instances of a service running - how do we split the traffic between these 2 versions
+
+
+Make changes to code deploy the new version but without sending traffice to it
+
+gcloud app deploy --version=v3 --no-promote
+
+
+List the instances
+gcloud app instances list
+
+To test V3 - gcloud app browse --version v3  and get the url and now test it
+https://v3-dot-labvidyan.et.r.appspot.com 
+
+Now to Split the traffic between V2 and V3 its by IP address
+
+gcloud app services set-traffic split=v3=.5,v2=.5
+
+take url of v2 and check like below in cloud shell
+watch curl https://v2-dot-labvidyan.et.r.appspot.com/
+
+
+Split traffic randomly
+gcloud app services set-traffic --splits=v3=.5,v2=.5 --split-by=random
+
 
 gcloud app deploy
 
 gcloud app services list
 
-gcloud app versions list
+
 
 gcloud app instances list
 
