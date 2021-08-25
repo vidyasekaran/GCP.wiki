@@ -90,5 +90,6 @@ Now Open cloud shell, open in a new window. Now drag and drop python
 D:\GCP\In28minutes_GCP_Architect_course\downloads\downloads\app-engine
 
 cd into /default-service  and run > gcloud app deploy (if u get permission issue take email id from here and also
-the resource which permission is denied and go to IAM - select the email id and provide the resource access there.
+the resource which permission is denied and go to IAM - select the email id and add another role and 
+select resource access there.
 
