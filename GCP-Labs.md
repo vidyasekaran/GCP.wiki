@@ -62,6 +62,10 @@ New Version of software.
 
 Create a Load Balancer and load balance across all instances of Managed Instance Group
 --------------------------------------------------------------------------------------
+
+NOTE: Premium tier for global LB where 3 microservices MIG in different Region 
+      Standard Tier for LB where 3 microservices MIG in same Region 
+
 For microservice architecture you create multiple MIGs each where each MIG will run a specific microservice
 and then you can load balance by creating multiple host and path rules.
 
