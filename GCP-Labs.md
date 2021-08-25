@@ -1,0 +1,25 @@
+1. Simplify VM setup in Google compute with few options
+
+https://www.udemy.com/course/google-cloud-professional-cloud-architect-certification/learn/lecture/26121382#overview
+
+a. Startup Scripts - Search for VM Instances - select options - put below startup script in Management - startup script
+
+#!/bin/bash
+apt update 
+apt -y install apache2
+echo "Hello world from $(hostname) $(hostname -I)" > /var/www/html/index.html
+
+
+b. Instance Template - Creating vm instances much more easier than startup scripts
+you can define machine types, images, labels, startup scripts and other properties
+used to create  VM instances  and Managed Instance Group.
+
+1. Search Instance template  in  GCP Console search - Click on Create Instance Template button -
+fill in the name and other details , create instance template.
+
+2. Once you see instance template is created - click on actions - to create vm and managed instance group.
+
+Once you created VM you can check it in VM Instances
+
+c. Custom Image
+
