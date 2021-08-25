@@ -21,5 +21,18 @@ fill in the name and other details , create instance template.
 
 Once you created VM you can check it in VM Instances
 
-c. Custom Image
+c. Custom Image - If u are installing lots of software via startup script and create VM from console it 
+would take lots of time to create VM. Custom Images will help reduce this time and create a VM.
+So create a instance  preinstalled software and then create a custom image from it.
+
+Custom image can be created from VM Instance, Persistence Disk, Snapshot, another image or file in cloud storage.
+
+1. Create a VM Instance and go to disk then select action -> Create Image - review config and change if required
+you need to stop VM and then only you can create an Image.
+
+
+
+
+
+
 
