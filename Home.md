@@ -29,5 +29,10 @@ gcloud build submit --tag gcr.io/your project id/hello-youtube-gke .
 8. kubectl apply -f services.yaml ; kubectl get services (where u see external ip to acess service)
 
 
+Delete a GCP Project
+
+1) In the Google Cloud Console (GCP), the “hamburger-icon” on the top left corner of the screen, select the IAM & Admin under Products. (You must be logged in) 
+
+2)Click on Settings, if you had created a single project then it will be only be shown, click on Shut Down to delete the project.
 
 
