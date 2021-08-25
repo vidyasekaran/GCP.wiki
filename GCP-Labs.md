@@ -37,6 +37,19 @@ you need to stop VM and then only you can create an Image.
 3. You can create  a template from this custom image already created in above steps..
 
 
+Creating Managed Instance Group and use them in a load-balancing backend service.
+-------------------------------
 
+Instance template is mandatory for creating Managed Instance Group
 
+Configure autoscaling to auto adjust number of instances based on load
 
+Minimum number of instances
+
+Maximum number of instances
+
+AutoScaling metrics CPU Utilization target, Load Balancer Utilization target, 
+or any other metrics from stack driver.
+
+And also cool down period - how long to wait before looking at autoscaling metrics again. 
+Also Scale in control, autohealing, health check and its criteria
