@@ -53,3 +53,28 @@ or any other metrics from stack driver.
 
 And also cool down period - how long to wait before looking at autoscaling metrics again. 
 Also Scale in control, autohealing, health check and its criteria
+
+
+**Updating Managed Instance Group (MIG)**
+
+Through update of MIG we can setup Canary testing or gradual update of instances via instance template to 
+New Version of software.
+
+Create a Load Balancer and load balance across all instances of Managed Instance Group
+--------------------------------------------------------------------------------------
+For microservice architecture you create multiple MIGs each where each MIG will run a specific microservice
+and then you can load balance by creating multiple host and path rules.
+
+You will configure 3 things as part of LB - backendservice, frontend (which ip you hit for LB), host and path
+
+we are creating a backendservice and attaching a Managed Instance group we created earlier. If u have
+multiple microserive you would create multiple backendservice with MIG attached and also setup different host/port
+for each microservices.
+
+
+
+
+
+
+
+Create a Rolling Update - Gradual update of instances in an instance group to the new instance template
