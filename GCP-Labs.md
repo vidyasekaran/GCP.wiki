@@ -25,12 +25,16 @@ c. Custom Image - If u are installing lots of software via startup script and cr
 would take lots of time to create VM. Custom Images will help reduce this time and create a VM.
 So create a instance  preinstalled software and then create a custom image from it.
 
+Create Custom image and create a template out of it
+
 Custom image can be created from VM Instance, Persistence Disk, Snapshot, another image or file in cloud storage.
 
 1. Create a VM Instance and go to disk then select action -> Create Image - review config and change if required
 you need to stop VM and then only you can create an Image.
 
 2. Check the created image in images - from Actions - Create Instance- 
+
+3. You can create  a template from this custom image already created in above steps..
 
 
 
