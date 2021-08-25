@@ -89,7 +89,9 @@ Also search app engine admin and enable API
 Now Open cloud shell, open in a new window. Now drag and drop python 
 D:\GCP\In28minutes_GCP_Architect_course\downloads\downloads\app-engine
 
-cd into /default-service  and run > gcloud app deploy (if u get permission issue take email id from here and also
+cd into /default-service  and run > gcloud app deploy 
+
+(if u get permission issue take email id from here and also
 the resource which permission is denied and go to IAM - select the email id and add another role and 
 select resource access there.
 
@@ -97,3 +99,17 @@ NOTE: Whenever we create a app engine project a new service account is created. 
 in google cloud storage and app beam will try to access this via the service account, so if app beam fails to 
 pick up the deployed package we need to provide permission to fetch it. so only we are going to IAM and provide
 the additional role access to it.
+
+To deploy another version 
+
+cd into /default-service  and run > and modify main.py and then deploy again
+
+cd into /default-service  and run > gcloud app deploy --version=v2
+
+cmds used
+
+gcloud app deploy
+gcloud app services list
+gcloud app versions list
+gcloud app instances list
+gcloud app deploy --version=v2
