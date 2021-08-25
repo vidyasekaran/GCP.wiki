@@ -76,9 +76,19 @@ multiple microserive you would create multiple backendservice with MIG attached 
 for each microservices.
 
 
-
-
-
-
-
 Create a Rolling Update - Gradual update of instances in an instance group to the new instance template
+
+Google App Engine
+-----------------
+
+Search app engine and create a app engine where you specify a region and language.
+NOTE: For 1 project you can only have one Google App Engine.
+
+Also search app engine admin and enable API
+
+Now Open cloud shell, open in a new window. Now drag and drop python 
+D:\GCP\In28minutes_GCP_Architect_course\downloads\downloads\app-engine
+
+cd into /default-service  and run > gcloud app deploy (if u get permission issue take email id from here and also
+the resource which permission is denied and go to IAM - select the email id and provide the resource access there.
+
