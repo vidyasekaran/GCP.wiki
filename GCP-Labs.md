@@ -30,7 +30,7 @@ Custom image can be created from VM Instance, Persistence Disk, Snapshot, anothe
 1. Create a VM Instance and go to disk then select action -> Create Image - review config and change if required
 you need to stop VM and then only you can create an Image.
 
-
+2. Check the created image in images - from Actions - Create Instance- 
 
 
 
