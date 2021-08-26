@@ -153,3 +153,27 @@ gcloud app services list
 gcloud app instances list
 
 gcloud app deploy --version=v2
+
+**Todo Labs**
+**==========**
+
+1. Create different compute engine MIG and setup a load balancer to serve different microservices
+
+2. Create different instance of microservices using Google App engine and setup loadbalancer 
+to serve diff microservices. 
+
+You may try using below Python code
+
+https://www.youtube.com/watch?v=UFZCnhJtYd8 (Learn with Mahesh youtube channel)
+
+https://github.com/wwwtyro/Astray
+
+--
+
+apt update
+apt install -y git
+apt install -y apache2
+cd /var/www/html
+git clone https://github.com/learngcpwithmahesh/MountkirkGames.git
+
+3. 
