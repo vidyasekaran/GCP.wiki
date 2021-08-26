@@ -14,3 +14,16 @@ Use Case : https://cloud.google.com/run/docs/#use-cases
 Compute Engine -
 
 Use Case : https://cloud.google.com/compute/docs/#use-cases
+
+App Engine -
+
+Use Case : https://cloud.google.com/appengine/
+
+Cloud Storage -
+
+Use Case : https://cloud.google.com/storage/docs/#use-cases
+
+
+pub Sub -
+
+Use Case : https://cloud.google.com/pubsub/docs/overview
