@@ -1,7 +1,7 @@
 For Each Service you check the use case to know 
 
 1. Service to Service integration 
-2. functionality we can implement
+2. Tutorials, Videos, Code Samples
 
 Cloud Functions - 
 
@@ -11,3 +11,6 @@ Cloud Run -
 
 Use Case : https://cloud.google.com/run/docs/#use-cases
 
+Compute Engine -
+
+Use Case : https://cloud.google.com/compute/docs/#use-cases
