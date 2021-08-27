@@ -208,3 +208,16 @@ it to pub/sub topic.
 
 A pipeline that polls every 10 seconds for new text files stored in GCS and outputs each line to a Pub/Sub topic.
 
+
+BigQuery
+--------
+
+1. Create a Bigquery Schema and a table and imported a .csv file into the table (Created a table with field names
+that matches the field names in .csv file)
+
+2. I setup "Data Transfer Service" Job in Biquery to load data from DataStore and Insert into BigQuery table
+and also put the message in Pub/Sub and sent a mail to admin. Its easy but it failed due to permission issue trying
+to query bigquery. 
+
+
+
