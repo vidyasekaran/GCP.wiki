@@ -220,4 +220,22 @@ and also put the message in Pub/Sub and sent a mail to admin. Its easy but it fa
 to query bigquery. 
 
 
+Service Account
+---------------
+
+1. We create service account to create object and view permission - 
+2. add this service account while creating vm and attach.
+
+ssh and try creating bucket and you will not be able to do as you have only object create and view permissions
+
+
+https://www.youtube.com/watch?v=qXuw--126Bk
+
+Primitive Role (owner, editor, viewer) - we dont use generally
+
+Predefined Role (we can assign this to service account)
+
+custom roles ( if we don't find permissions in predefined roles we create this, this is much more
+granular permission than predefined roles)
+
 
