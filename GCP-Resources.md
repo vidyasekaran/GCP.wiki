@@ -12,7 +12,5 @@ https://app.diagrams.net/?splash=0&libs=gcp
 draw.io code and windows/linux installers (you can install in windows as desktop version)
 https://github.com/jgraph/drawio-desktop
 
-
-Good SpringBoot GCP tutorials
-
+Good SpringBoot GCP tutorials  -
 https://codelabs.developers.google.com/spring?hl=en
