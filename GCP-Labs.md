@@ -239,3 +239,10 @@ custom roles ( if we don't find permissions in predefined roles we create this, 
 granular permission than predefined roles)
 
 
+Todo
+
+Install Wordpress app in gcp also automate using Jenkins
+
+
+
+
