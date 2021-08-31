@@ -17,3 +17,11 @@ https://codelabs.developers.google.com/spring?hl=en
 
 Tutorials 
 https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#cloud-shell_1
+
+Gke key components
+
+https://youtu.be/lbCn0EGZ9Io
+
+Create give cluster and deploy sample website
+
+https://youtu.be/vIKy3pDz3jM
