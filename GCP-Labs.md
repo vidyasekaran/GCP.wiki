@@ -276,6 +276,7 @@ curl https://start.spring.io/starter.tgz \
 
 Deploy Spring boot app in GKE
 -----------------------------
+NOTE: had to install kubectl https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
 
 Follow : https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes#1
 
