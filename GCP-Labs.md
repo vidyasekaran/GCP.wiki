@@ -283,7 +283,9 @@ deployed app - exposed thru load balancer - modified and redeployed new version
 
 
 Except for code changes in STS all other steps achieved thru command line.
-NOTE: Had to install kubectl refer :  https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+
+**NOTE: Had to install kubectl** 
+refer :  https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
 
 
 https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes#1
