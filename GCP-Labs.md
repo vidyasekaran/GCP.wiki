@@ -247,7 +247,31 @@ Install Wordpress app in gcp also automate using Jenkins
 
 Deploy Spring Boot App in  AppEngine
 ------------------------------------
+Reference 1.
+2. https://www.youtube.com/watch?v=0zJUK-SwPqQ
 
-Downloaded App Engine and installed - https://cloud.google.com/sdk/docs/install
+Deployed Helloworld microservices  in  AppEngine - Followed steps are
 
-youtube link follwed - https://www.youtube.com/watch?v=0zJUK-SwPqQ
+1. Install  Cloud SDK Installer from https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe 
+  refer here too for steps - and installed - https://cloud.google.com/sdk/docs/install
+
+2. you will need to login gcp - appengine - and create an app engine (or) from command line gcloud app create --region us-central
+
+3. create a sample project  and import it in STS and you will need to build (clean install)
+   spring-boot:run (run app locally) and appengine:deploy (deploy to appengine)  if STS build fails 
+   deploy from cmd line where u have the project and run below
+
+curl https://start.spring.io/starter.tgz \
+  -d bootVersion=2.3.0.RELEASE \
+  -d dependencies=web \
+  -d baseDir=gae-standard-example | tar -xzvf -
+
+
+4. once build from command line - gcloud init   and then  gcloud app deploy
+
+
+
+
+
+
+
