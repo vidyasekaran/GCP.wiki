@@ -276,7 +276,17 @@ curl https://start.spring.io/starter.tgz \
 
 Deploy Spring boot app in GKE
 -----------------------------
-NOTE: had to install kubectl https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+Reference : https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes#0
+
+created spring boot app - imported in STS - containerized using jib - created google cloud registry - created kubernets cluster - 
+deployed app - exposed thru load balancer - modified and redeployed new version
+
+
+Except for code changes in STS all other steps achieved thru command line.
+NOTE: Had to install kubectl refer :  https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
+
+
+https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes#1
 
 Follow : https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes#1
 
@@ -297,7 +307,6 @@ Fix :  ran > gcloud auth configure-docker  reference :  https://cloud.google.com
 
 C:\Users\USER\git\gs-spring-boot\complete>mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build -Dimage=gcr.io/play-with-gke-vidyan/hello-java:v1
 
-3. 
 
 
 
