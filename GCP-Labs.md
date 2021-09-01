@@ -274,8 +274,26 @@ curl https://start.spring.io/starter.tgz \
 4. once build from command line - **gcloud init**   and then  **gcloud app deploy**
 
 
+Deploy Spring boot app in GKE
+-----------------------------
 
+Follow : https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes#1
 
+Code imported in STS and changes made but steps followed using  CLI
+
+got 3 issues 
+
+1. $ ./mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build -Dimage=gcr.io/$GOOGLE_CLOUD_PROJECT/hello-java:v1
+
+hardcoded $GOOGLE_CLOUD = play-with-gke-vidyan
+
+2. Below throwed error [ERROR] {"errors":[{"code":"UNAUTHORIZED","message":"You don't have the needed permissions to perform this operation, and you may have invalid credentials. To authenticate your request, follow the steps in: https://cloud.google.com/container-registry/docs/advanced-authentication"}]}
+
+Fix :  ran > gcloud auth configure-docker  reference :  https://cloud.google.com/container-registry/docs/advanced-authentication
+
+C:\Users\USER\git\gs-spring-boot\complete>mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build -Dimage=gcr.io/play-with-gke-vidyan/hello-java:v1
+
+3. 
 
 
 
