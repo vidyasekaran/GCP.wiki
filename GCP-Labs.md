@@ -285,7 +285,10 @@ got 3 issues
 
 1. $ ./mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build -Dimage=gcr.io/$GOOGLE_CLOUD_PROJECT/hello-java:v1
 
-hardcoded $GOOGLE_CLOUD = play-with-gke-vidyan
+hardcoded $GOOGLE_CLOUD = play-with-gke-vidyan like
+
+mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build -Dimage=gcr.io/play-with-gke-vidyan/hello-java:v1
+
 
 2. Below throwed error [ERROR] {"errors":[{"code":"UNAUTHORIZED","message":"You don't have the needed permissions to perform this operation, and you may have invalid credentials. To authenticate your request, follow the steps in: https://cloud.google.com/container-registry/docs/advanced-authentication"}]}
 
