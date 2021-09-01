@@ -252,6 +252,8 @@ you may follow javatechie or  for simplicity just follow https://codelabs.develo
 Reference 1.
 2. https://www.youtube.com/watch?v=0zJUK-SwPqQ
 
+3. https://www.infiproton.com/post/multiple-services-to-deploy-spring-boot-app-in-gcp
+
 Deployed Helloworld microservices  in  AppEngine - Followed steps are
 
 1. Install  Cloud SDK Installer from https://dl.google.com/dl/cloudsdk/channels/rapid/GoogleCloudSDKInstaller.exe 
