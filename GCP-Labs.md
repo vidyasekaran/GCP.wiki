@@ -267,7 +267,7 @@ curl https://start.spring.io/starter.tgz \
   -d baseDir=gae-standard-example | tar -xzvf -
 
 
-4. once build from command line - gcloud init   and then  gcloud app deploy
+4. once build from command line - **gcloud init**   and then  **gcloud app deploy**
 
 
 
