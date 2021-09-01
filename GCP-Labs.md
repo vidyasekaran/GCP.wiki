@@ -309,6 +309,5 @@ Fix :  ran > gcloud auth configure-docker  reference :  https://cloud.google.com
 
 C:\Users\USER\git\gs-spring-boot\complete>mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build -Dimage=gcr.io/play-with-gke-vidyan/hello-java:v1
 
-
-
+**TODO: Try above using** https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass
 
