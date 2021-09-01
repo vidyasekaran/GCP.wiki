@@ -311,3 +311,4 @@ C:\Users\USER\git\gs-spring-boot\complete>mvnw -DskipTests com.google.cloud.tool
 
 **TODO: Try above using** https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass
 
+Starting point : https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/09-Deployments-with-YAML
