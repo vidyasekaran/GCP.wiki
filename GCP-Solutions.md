@@ -45,3 +45,10 @@ II. **How do you send the events from PubSub to other services like Cloud Storag
 Refer : https://cloud.google.com/pubsub/docs/overview
 
 Ingestion user interaction and server events To make use of user interaction events from end-user apps or server events from your system, you may forward them to Pub/Sub and then use a stream processing tool such as Dataflow) which delivers them to BigQuery, Bigtable, Cloud Storage and other databases. Pub/Sub allows you to gather events from many clients simultaneously.
+
+III. You can also setup Dataflow pipeline to polls every 10 seconds for new text files stored in **Cloud Storage** and outputs each line to a Pub/Sub topic. (Using DataFlow - Create job from Template)
+
+I am able to create Dataflow - job from template to read input files from cloudstorage and put it in Pub/Sub Topic where a subscription is 
+set on the topic so i was able to view the message by clicking  Pull.
+
+NOTE: using Dataflow Create job from Template we can read data from N number of source to destination.
