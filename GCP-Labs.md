@@ -325,12 +325,18 @@ Continuous deployment to Google Kubernetes Engine (GKE) with Cloud Build (TODO)
 https://codelabs.developers.google.com/codelabs/cloud-builder-gke-continuous-deploy#0
 
 
-Create a Continuous Integration Pipeline with Jenkins and Google Kubernetes Engine
+Create a Continuous Integration Pipeline with Jenkins and Google Kubernetes Engine(TODO)
 ———————————————————————————————————-———————————————————————————————————-——————————
 
 https://docs.bitnami.com/tutorials/create-ci-cd-pipeline-jenkins-gke/
 
-How to Push Docker Image to Google Container Registry (GCR) through Jenkins Job
+How to Push Docker Image to Google Container Registry (GCR) through Jenkins Job(TODO)
 ———————————————————————————————————-———————————————————————————————————-———————
 
 https://medium.com/google-cloud/how-to-push-docker-image-to-google-container-registry-gcr-through-jenkins-job-52b9d5ce9f7f
+
+Access files in Cloud Storage with the Spring Resource abstraction
+—————————————————————————————————-————————————————————————————————
+
+https://codelabs.developers.google.com/codelabs/spring-cloud-gcp-gcs?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2F#0
+
