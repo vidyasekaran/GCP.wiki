@@ -39,6 +39,9 @@ gsutil notification create -t ${GCS_NOTIFICATION_TOPIC} -f json gs://${VIDEO_CLI
 
 Now that you have configured notifications, the system sends a Pub/Sub message to the topic that you created every time you upload a file to the bucket.
 
+NOTE: you can write cloud function you can upload your code, either by pasting it inline or uploading a zip, or by linking a Cloud Source repository.
+
+Reference : https://www.cloudsavvyit.com/4975/how-to-run-gcp-cloud-functions-periodically-with-cloud-scheduler/
 
 **II. ****How do you send the events from PubSub to other services like Cloud Storage, BigQuery and BigTable?**
       
@@ -55,3 +58,9 @@ NOTE: using Dataflow Create job from Template we can read data from N number of 
 
 **IV. ** You can create a Bucket and Write a Cloud Function by selecting action 3 dots and "select process with Cloud function" - write code
 on specific event like file creation/deletion to put it on pub sub topic or process it and put in another bucket. (Refer Renga course - 192 session)
+
+**How to Run GCP Cloud Functions Periodically with Cloud Scheduler**
+
+https://www.cloudsavvyit.com/4975/how-to-run-gcp-cloud-functions-periodically-with-cloud-scheduler/
+
+
