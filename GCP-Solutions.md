@@ -8,9 +8,14 @@ Creating a Pub/Sub notification for Cloud Storage
 You create a pub/sub topic and create a subscription for that topic 
 
 export REGION=us-central1
+
 export GCS_NOTIFICATION_TOPIC="gcs-notification-topic"
+
 export GCS_NOTIFICATION_SUBSCRIPTION="gcs-notification-subscription"
+
+
 export PROJECT=$(gcloud config get-value project)
+
 export VIDEO_CLIPS_BUCKET=${PROJECT}_videos
 
 In Cloud Shell, create a Pub/Sub topic:
