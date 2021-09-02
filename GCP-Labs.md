@@ -325,3 +325,12 @@ Continuous deployment to Google Kubernetes Engine (GKE) with Cloud Build (TODO)
 https://codelabs.developers.google.com/codelabs/cloud-builder-gke-continuous-deploy#0
 
 
+Create a Continuous Integration Pipeline with Jenkins and Google Kubernetes Engine
+———————————————————————————————————-———————————————————————————————————-——————————
+
+https://docs.bitnami.com/tutorials/create-ci-cd-pipeline-jenkins-gke/
+
+How to Push Docker Image to Google Container Registry (GCR) through Jenkins Job
+———————————————————————————————————-———————————————————————————————————-———————
+
+https://medium.com/google-cloud/how-to-push-docker-image-to-google-container-registry-gcr-through-jenkins-job-52b9d5ce9f7f
