@@ -43,6 +43,8 @@ NOTE: you can write cloud function you can upload your code, either by pasting i
 
 Reference : https://www.cloudsavvyit.com/4975/how-to-run-gcp-cloud-functions-periodically-with-cloud-scheduler/
 
+**I.a ** Also When u create a topic you can trigger a cloud function where you can write code to store it in cloud storage.
+
 **II. ****How do you send the events from PubSub to other services like Cloud Storage, BigQuery and BigTable?**
       
 Refer : https://cloud.google.com/pubsub/docs/overview
@@ -62,5 +64,14 @@ on specific event like file creation/deletion to put it on pub sub topic or proc
 **How to Run GCP Cloud Functions Periodically with Cloud Scheduler**
 
 https://www.cloudsavvyit.com/4975/how-to-run-gcp-cloud-functions-periodically-with-cloud-scheduler/
+
+We create a job  in cloud Scheduler where 3 types possible (HTTP,Pub/Sub,AppEngine)
+
+**Schedule a job in Cloud Scheduler which puts a message body in a pub/sub topic**
+
+I created a Cloud Scheduler job for every minute "* * * * *" , message body as "helloworld" 
+and set Type as Pub/Sub created topic and subscription to it. Ran the Cloud Scheduler job once and
+was able view messages and pull from Pub/Sub Subscription.
+
 
 
