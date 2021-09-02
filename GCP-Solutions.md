@@ -40,13 +40,13 @@ gsutil notification create -t ${GCS_NOTIFICATION_TOPIC} -f json gs://${VIDEO_CLI
 Now that you have configured notifications, the system sends a Pub/Sub message to the topic that you created every time you upload a file to the bucket.
 
 
-II. **How do you send the events from PubSub to other services like Cloud Storage, BigQuery and BigTable?**
+**II. ****How do you send the events from PubSub to other services like Cloud Storage, BigQuery and BigTable?**
       
 Refer : https://cloud.google.com/pubsub/docs/overview
 
 Ingestion user interaction and server events To make use of user interaction events from end-user apps or server events from your system, you may forward them to Pub/Sub and then use a stream processing tool such as Dataflow) which delivers them to BigQuery, Bigtable, Cloud Storage and other databases. Pub/Sub allows you to gather events from many clients simultaneously.
 
-III. You can also setup Dataflow pipeline to polls every 10 seconds for new text files stored in **Cloud Storage** and outputs each line to a Pub/Sub topic. (Using DataFlow - Create job from Template)
+**III.** You can also setup Dataflow pipeline to polls every 10 seconds for new text files stored in **Cloud Storage** and outputs each line to a Pub/Sub topic. (Using DataFlow - Create job from Template)
 
 I am able to create Dataflow - job from template to read input files from cloudstorage and put it in Pub/Sub Topic where a subscription is 
 set on the topic so i was able to view the message by clicking  Pull.
