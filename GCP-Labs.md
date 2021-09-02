@@ -183,6 +183,8 @@ Cloud Pub/Sub
 
 Created a topic and set pull subscriptions and published message and able to see the messages in subscription
 
+Reference : Udemy (Renga course) - GCP Professional Cloud Architect: Google Cloud Certification, Session : 223 step 06
+
 
 Cloud DataFlow
 --------------
@@ -193,7 +195,7 @@ Pub/Sub to Text Files on Cloud Storage
 ----------------------------------------
 
 Created a pub/sub topic and also Cloud Storage bucket and setup  Dataflow job to read from topic and create and put
-the file in  cloud storage.
+the file in  cloud storage. (Using DataFlow - Create job from Template)
 
 Streaming pipeline. Reads records from Pub/Sub and writes them to Cloud Storage, creating a text file for each 
 five minute window. Note that this pipeline assumes no newlines in the body of the Pub/Sub message and thus 
@@ -203,10 +205,10 @@ each message becomes a single line in the output file.
 Text Files on Cloud Storage to Pub/Sub
 --------------------------------------
 
-Created a pub/sub topic and also Cloud Storage bucket and setup  Dataflow job to read the text file and post
-it to pub/sub topic.
+Created a pub/sub topic and also Cloud Storage bucket and setup  Dataflow job to read the text file from cloud storage and post
+it to pub/sub topic. (Using DataFlow - Create job from Template)
 
-A pipeline that polls every 10 seconds for new text files stored in GCS and outputs each line to a Pub/Sub topic.
+A pipeline that polls every 10 seconds for new text files stored in Cloud Storage and outputs each line to a Pub/Sub topic.
 
 
 BigQuery
