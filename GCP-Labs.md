@@ -340,3 +340,7 @@ Access files in Cloud Storage with the Spring Resource abstraction
 
 https://codelabs.developers.google.com/codelabs/spring-cloud-gcp-gcs?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2F#0
 
+Complete GCP Code 
+-----------------
+
+https://github.com/GoogleCloudPlatform/spring-cloud-gcp
