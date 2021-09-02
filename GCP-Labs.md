@@ -312,3 +312,16 @@ C:\Users\USER\git\gs-spring-boot\complete>mvnw -DskipTests com.google.cloud.tool
 **TODO: Try above using** https://github.com/vidyasekaran/aws-eks-kubernetes-masterclass
 
 Starting point : https://github.com/stacksimplify/kubernetes-fundamentals/tree/master/09-Deployments-with-YAML
+
+
+
+Deploy, scale, and update your website with Google Kubernetes Engine
+----------------------------- 
+https://codelabs.developers.google.com/codelabs/cloud-deploy-website-on-gke#0
+https://kubernetes.io/docs/concepts/workloads/
+
+Continuous deployment to Google Kubernetes Engine (GKE) with Cloud Build (TODO)
+----------------------------- 
+https://codelabs.developers.google.com/codelabs/cloud-builder-gke-continuous-deploy#0
+
+
