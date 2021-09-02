@@ -346,8 +346,14 @@ Access files in Cloud Storage with the Spring Resource abstraction
 https://github.com/GoogleCloudPlatform/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-storage-resource-sample
 
 **Source Code :** 
+------------------
 
 https://github.com/GoogleCloudPlatform/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-storage-resource-sample
+
+
+Spring Boot Maven Plugin Documentation
+---------------------------------------
+https://docs.spring.io/spring-boot/docs/2.5.4/maven-plugin/reference/htmlsingle/#build-image
 
 Complete GCP Code 
 -----------------
