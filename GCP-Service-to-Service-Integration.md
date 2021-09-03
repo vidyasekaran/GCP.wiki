@@ -8,6 +8,7 @@ Which GCP Service integrate with other service and how?
       Source            |      Destination    |   Integration Method
 ***
 
+
       AppEngine                CloudLogging       For example, apps running on App Engine automatically 
                                                   log the details of each request and response to 
                                                   Cloud Logging. You can also write custom logging 
@@ -32,6 +33,59 @@ Which GCP Service integrate with other service and how?
 ***
 * https://cloud.google.com/architecture/data-lifecycle-cloud-platform
 * https://cloud.google.com/bigquery
+
+***
+     Cloud Storage     |       Pub/Sub        |  Create a datastore bucket a pub/sub 
+                                                 notification topic also set 
+                                                 a pub/sub notification for that bucket
+                                                 so that when u store an image or file 
+                                                 in cloud storage it is sent to notification topic 
+                                                 
+                                                 export REGION=us-central1
+
+                                                 export GCS_NOTIFICATION_TOPIC="gcs-notification-topic"
+
+                                                 export GCS_NOTIFICATION_SUBSCRIPTION="gcs-notification-subscription"
+
+                                                 export PROJECT=$(gcloud config get-value project)
+
+                                                 export VIDEO_CLIPS_BUCKET=${PROJECT}_videos
+
+                                                 In Cloud Shell, create a Pub/Sub topic:
+
+                                                 gcloud pubsub topics create ${GCS_NOTIFICATION_TOPIC}
+
+                                                 Create a Pub/Sub subscription for the topic:
+
+                                                 gcloud pubsub subscriptions create ${GCS_NOTIFICATION_SUBSCRIPTION} -- 
+                                                 topic=${GCS_NOTIFICATION_TOPIC}
+
+                                                 Create a bucket to store the input video clips:
+
+                                                 gsutil mb -c standard -l ${REGION} gs://${VIDEO_CLIPS_BUCKET}
+
+                                                 Create a Pub/Sub notification for the bucket:
+
+                                                 gsutil notification create -t ${GCS_NOTIFICATION_TOPIC} 
+                                                -f json gs://${VIDEO_CLIPS_BUCKET}
+
+                                                 Now that you have configured notifications, the system sends 
+                                                 a Pub/Sub message to the topic that you created every 
+                                                 time you upload a file to the bucket.
+                                                 
+                                                 Create a bucket to store the input video clips:
+
+                                                 gsutil mb -c standard -l ${REGION} gs://${VIDEO_CLIPS_BUCKET}
+
+                                                 Create a Pub/Sub notification for the bucket:
+
+                                                 gsutil notification create -t ${GCS_NOTIFICATION_TOPIC} 
+                                                 -f json gs://${VIDEO_CLIPS_BUCKET}
+
+                                                 Now that you have configured notifications, the system sends a 
+                                                 Pub/Sub message to the topic that you created every time you 
+                                                 upload a file to the bucket.
+
 ***
 
 
