@@ -192,7 +192,8 @@ https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming
 
 https://bluemedora.com/migrating-from-on-prem-to-gcp-storage/
 
-Decision as to which service to use for storage
+Decision as to which datastorage service to use for storage 
+and also about each datastore servcie ex : BigTable
 
 https://cloud.google.com/architecture/data-lifecycle-cloud-platform
 
