@@ -340,6 +340,8 @@ https://medium.com/google-cloud/how-to-push-docker-image-to-google-container-reg
 Access files in Cloud Storage with the Spring Resource abstraction
 —————————————————————————————————-————————————————————————————————
 
+Tried below tutorial and i was able to access files in cloud storage
+
 https://codelabs.developers.google.com/codelabs/spring-cloud-gcp-gcs?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2F#0
 
 
