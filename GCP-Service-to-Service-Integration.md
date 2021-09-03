@@ -179,6 +179,7 @@ https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained
 Covers
 
 Real-time processing of individual events using a streaming processing pattern
+
 Bulk processing of aggregated events using a batch processing pattern
 
 https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming_pipeline
