@@ -3,6 +3,11 @@ Refer Key Features of all service where you can find Solution as to how to inges
 
 Example : Cloud Storage - https://cloud.google.com/storage/  Easily transfer data to Cloud Storage
 
+**Google Cloud services you can use to manage data throughout its entire lifecycle, from initial acquisition to final visualization. **
+**Good for Solutioning**
+
+https://cloud.google.com/architecture/data-lifecycle-cloud-platform
+
 
 https://cloud.google.com/architecture/building-a-streaming-video-analytics-pipeline?hl=en
 
