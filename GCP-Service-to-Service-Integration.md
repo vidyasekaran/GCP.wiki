@@ -6,6 +6,32 @@ https://cloud.google.com/architecture/data-lifecycle-cloud-platform
 ***
       Source            |      Destination    |   Integration Method
 ***
+      Amazon S3         |      Cloud Storage  |    Storage Transfer Service
+                                                   If you are transferring large amounts of files on a 
+                                                   daily basis from Amazon S3 to Cloud Storage, you 
+                                                   can use the Storage Transfer Service to transfer 
+                                                   files from sources including Amazon S3 and HTTP/HTTPS 
+                                                   services. You can set up regularly recurring transfers 
+                                                   and Storage Transfer Service supports several advanced 
+                                                   options. This service takes advantage of the large network 
+                                                   bandwidth between major cloud providers and uses advanced 
+                                                   bandwidth optimization techniques to achieve very high 
+                                                   transfer speeds.
+
+                                                   https://cloud.google.com/storage-transfer-service
+
+                                                   
+***
+
+Below topics are covered
+
+Scenario 1: transferring files from on-premises servers
+Scenario 2: transferring files from other cloud providers
+
+https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming_pipeline
+                                                   
+
+***
 
 
       AppEngine                CloudLogging       For example, apps running on App Engine automatically 
@@ -149,6 +175,11 @@ https://cloud.google.com/pubsub/docs/overview
 https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained-data-ingestion
 
 **Building a Mobile Gaming Analytics Platform - a Reference Architecture**
+
+Covers
+
+Real-time processing of individual events using a streaming processing pattern
+Bulk processing of aggregated events using a batch processing pattern
 
 https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming_pipeline
  ***
