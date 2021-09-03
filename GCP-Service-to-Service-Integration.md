@@ -15,7 +15,7 @@ https://cloud.google.com/architecture/data-lifecycle-cloud-platform
                                                   automatically collects and displays in the Logs Viewer.
 ***
 
-     ComputeEngine/GKE        CloudLogging        Cloud Logging provides a logging agent, based on fluentd, 
+     ComputeEngine/GKE        CloudLogging        Cloud Logging provides a logging agent, based on **fluentd**, 
                                                   that you can run on virtual machine (VM) instances hosted 
                                                   on Compute Engine as well as container clusters managed 
                                                   by GKE. The agent streams log data from common 
@@ -112,10 +112,40 @@ https://github.com/vidyasekaran/GCP/wiki/GCP-Solutions
 
 ***
 
-    Pub/Sub             |                       | 
- Real-time messaging
+      Pub/Sub           |      BigQuery/BigTable | Ingestion user interaction and server events To make use 
+                               /CloudStorage       of user interaction events from end-user apps or server 
+                                                   events from your system, you may forward them to Pub/Sub 
+                                                   and then use a stream processing tool such as **Dataflow**) 
+                                                   which delivers them to BigQuery, Bigtable, Cloud Storage 
+                                                   and other databases. Pub/Sub allows you to gather events 
+                                                   from many clients simultaneously.
+
+ ***
+
+https://cloud.google.com/pubsub/docs/overview                                     
+
+ ***
+
+      Pub/Sub           |      BigQuery/BigTable | Ingestion user interaction and server events To make use 
+                               /CloudStorage       of user interaction events from end-user apps or server 
+                                                   events from your system, you may forward them to Pub/Sub 
+                                                   and then use a stream processing tool such as **Dataflow**) 
+                                                   which delivers them to BigQuery, Bigtable, Cloud Storage 
+                                                   and other databases. Pub/Sub allows you to gather events 
+                                                   from many clients simultaneously. 
+                                                  
+                                                  NOTE: You can also use **Cloud Data Fusion** to ingest data from pub/sub to BigQuery
+                                                  Reference : https://codelabs.developers.google.com/codelabs/real-time-csv-cdf-bq#0
+
+                                                  NOTE: You can also use **Cloud Function** to ingest data from pub/sub to BigQuery
+                                                  https://medium.com/@milosevic81/copy-data-from-pub-sub-to-bigquery-496e003228a1
 
 
+ ***
+
+
+
+ ***
 
  Pub/Sub has global endpoints and leverages Google’s global front-end load balancer 
  to support data ingestion across all Google Cloud regions, with minimal latency.
