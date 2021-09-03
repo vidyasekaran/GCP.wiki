@@ -142,10 +142,13 @@ https://cloud.google.com/pubsub/docs/overview
 
 
  ***
- **Ingest to/from - Bigquery**
+ **Ingest to/from - Bigquery** Loading Efficieny, tools and methods explained
 
 https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained-data-ingestion
 
+**Building a Mobile Gaming Analytics Platform - a Reference Architecture**
+
+https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming_pipeline
  ***
 
  Pub/Sub has global endpoints and leverages Google’s global front-end load balancer 
