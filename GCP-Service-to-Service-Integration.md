@@ -112,6 +112,13 @@ https://github.com/vidyasekaran/GCP/wiki/GCP-Solutions
 
 ***
 
+    Pub/Sub             |                       | 
+ Real-time messaging
+
+
+
+ Pub/Sub has global endpoints and leverages Google’s global front-end load balancer 
+ to support data ingestion across all Google Cloud regions, with minimal latency.
 
 **Migrating From On-Prem to GCP: Storage (Cloud Store, Database, VMs (Velostrata), **
 
