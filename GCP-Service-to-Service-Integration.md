@@ -30,7 +30,9 @@ https://cloud.google.com/architecture/data-lifecycle-cloud-platform
                                                   of BigQuery, an analytics data warehouse, 
                                                   can pull the data in for analysis and querying.
 ***
+
 * https://cloud.google.com/architecture/data-lifecycle-cloud-platform
+* https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming_pipeline
 * https://cloud.google.com/bigquery
 
 ***
