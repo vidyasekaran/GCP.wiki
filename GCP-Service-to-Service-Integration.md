@@ -165,10 +165,11 @@ https://cloud.google.com/pubsub/docs/overview
                                                   NOTE: You can also use **Cloud Data Fusion** to ingest data from pub/sub to BigQuery
                                                   Reference : https://codelabs.developers.google.com/codelabs/real-time-csv-cdf-bq#0
 
+ ***
+      Pub/Sub           | Cloud Function  |       Created cloud function and set it to Pub/Sub topic; when i published to topic
+                                                  the cloud function is invoked so i can ingest to any service from here.
                                                   NOTE: You can also use **Cloud Function** to ingest data from pub/sub to BigQuery
                                                   https://medium.com/@milosevic81/copy-data-from-pub-sub-to-bigquery-496e003228a1
-
-
  ***
  **Ingest to/from - Bigquery** Loading Efficieny, tools and methods explained
 
