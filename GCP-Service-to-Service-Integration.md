@@ -16,7 +16,7 @@ Which GCP Service integrate with other service and how?
 
 
 
-**Migrating From On-Prem to GCP: Storage**
+**Migrating From On-Prem to GCP: Storage (Cloud Store, Database, VMs (Velostrata), **
 
 https://bluemedora.com/migrating-from-on-prem-to-gcp-storage/
 
