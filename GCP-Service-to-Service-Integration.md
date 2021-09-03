@@ -142,8 +142,9 @@ https://cloud.google.com/pubsub/docs/overview
 
 
  ***
+ **Ingest to/from - Bigquery**
 
-
+https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained-data-ingestion
 
  ***
 
