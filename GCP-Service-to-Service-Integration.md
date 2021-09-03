@@ -15,6 +15,7 @@ Which GCP Service integrate with other service and how?
                                                   can pull the data in for analysis and querying.
 ***
 Ref : https://cloud.google.com/architecture/data-lifecycle-cloud-platform
+
       https://cloud.google.com/bigquery
 ***
 
