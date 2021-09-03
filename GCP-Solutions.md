@@ -1,4 +1,9 @@
 
+Refer Key Features of all service where you can find Solution as to how to ingest and process data to / from GCP Service
+
+Example : Cloud Storage - https://cloud.google.com/storage/  Easily transfer data to Cloud Storage
+
+
 https://cloud.google.com/architecture/building-a-streaming-video-analytics-pipeline?hl=en
 
 I. Creating a Pub/Sub notification for Cloud Storage
