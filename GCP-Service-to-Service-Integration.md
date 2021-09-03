@@ -1,7 +1,6 @@
 
 Which GCP Service integrate with other service and how?
-
-
+https://cloud.google.com/architecture/data-lifecycle-cloud-platform
 
 
 ***
@@ -112,6 +111,7 @@ https://github.com/vidyasekaran/GCP/wiki/GCP-Solutions
 
 
 ***
+
 
 **Migrating From On-Prem to GCP: Storage (Cloud Store, Database, VMs (Velostrata), **
 
