@@ -23,3 +23,4 @@ https://bluemedora.com/migrating-from-on-prem-to-gcp-storage/
 Decision as to which service to use for storage
 
 https://cloud.google.com/architecture/data-lifecycle-cloud-platform
+
