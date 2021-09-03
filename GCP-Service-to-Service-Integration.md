@@ -5,14 +5,14 @@ Which GCP Service integrate with other service and how?
 
 
 ***
-      Source Service                |      Destination Service             |   Integration Method
+      Source            |      Destination    |   Integration Method
 ***
 
-      Cloud Storage                 |      BigQuery                            An app outputs batch CSV files 
-                                                                               to the object store of Cloud Storage.       
-                                                                               From there, the import function 
-                                                                               of BigQuery, an analytics data warehouse, 
-                                                                               can pull the data in for analysis and querying.
+      Cloud Storage     |      BigQuery       |   An app outputs batch CSV files 
+                                                  to the object store of Cloud Storage.       
+                                                  From there, the import function 
+                                                  of BigQuery, an analytics data warehouse, 
+                                                  can pull the data in for analysis and querying.
 ***
 Ref : https://cloud.google.com/architecture/data-lifecycle-cloud-platform
       https://cloud.google.com/bigquery
