@@ -91,9 +91,27 @@ API Reference : https://cloud.google.com/storage/docs/reference/libraries#client
 https://github.com/vidyasekaran/GCP/wiki/GCP-Solutions
 ***
 
+     Cloud Storage     |       Dataflow        | You can setup Dataflow pipeline to polls every 10 
+                                                 seconds for new text files stored in Cloud Storage 
+                                                 and outputs each line to a Pub/Sub topic. 
+                                                 (Using DataFlow - Create job from Template)
 
 
+***
 
+     Cloud Storage     |       PubSub/cloudsql | Write a cloud function by selecting bucket action 3 dots
+                                                 for event like file creation and code to put it on 
+                                                 pubsub or any other service.
+
+
+***
+
+      Cloud Storage     |      CloudScheduler/   | Write a cloud function by selecting bucket action 3 dots
+                               CloudFunction       for event like file creation and write cloud function 
+                                                   code to put it on pubsub or any other service.   
+
+
+***
 
 **Migrating From On-Prem to GCP: Storage (Cloud Store, Database, VMs (Velostrata), **
 
