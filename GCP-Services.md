@@ -4,8 +4,9 @@ GCP Compute when to use what compute services.
 
 Its based on Question answer type ?
 
-Reference :   https://repository-images.githubusercontent.com/222889627/468d8800-0b93-11ea-8c42-c8c137f589b0
-              https://user-images.githubusercontent.com/300046/102997720-fd6cdd80-44e2-11eb-836b-9ebdf3e19a7b.png
+ https://repository-images.githubusercontent.com/222889627/468d8800-0b93-11ea-8c42-c8c137f589b0
+              
+ https://user-images.githubusercontent.com/300046/102997720-fd6cdd80-44e2-11eb-836b-9ebdf3e19a7b.png
 
 
                 ComputeEngine,    GKE,     App Engine,   Cloud Run,   Cloud Functions 
