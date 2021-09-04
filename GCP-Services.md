@@ -1,21 +1,26 @@
+GCP Compute when to use what compute services.
 
-GCP Compute when to use what compute services
+**Below Compute Decision will help you choose the right compute service for you.**
 
-                    **Compute Engine** ** GKE**          ** AppEngine**   **CloudFunctions**
+Its based on Question answer type ?
 
-                          **Highly Customizable**                  ** Highly Managed**
-                   <-----------------------------------  ------------------------------------->
+Reference :   https://repository-images.githubusercontent.com/222889627/468d8800-0b93-11ea-8c42-c8c137f589b0
 
-Google Compute Engine - Compute Engine is our most flexible computing product, and allows you the most freedom to configure and manage your VMs however you like.
 
-If you're used to managing VMs and want a similar experience in the cloud, pick Compute Engine.
 
-**App Engine** -  If you want to focus on your code and avoid the infrastructure pieces entirely, use App Engine.
+                ComputeEngine,    GKE,     App Engine,   Cloud Run,   Cloud Functions 
+                
+                <----------**Container Deployments**---------------->
+               ------------------------------------------------------------------------
+                   IAAS        Hybrid       Paas          Stateless    Serverless Logic
+               ------------------------------------------------------------------------
 
-**Cloud Functions** - Are you already looking at “serverless” or “Functions as a Service” solutions? Look no further than Cloud Functions. 
-Also if you want to focus purely on code and build microservices that expose API endpoints for your applications use Cloud Functions.
 
-GKE - Are you looking to build a container-based system? Do you require orchestration? 
+
+**Below Compute Decision will help you choose the right Storage service for you.**
+
+
+
 
 What are all the different GCP Services we can use to provide a solution is the idea of this document?
 
