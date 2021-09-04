@@ -1,6 +1,11 @@
 
 GCP Compute when to use what compute services
 
+                    **Compute Engine** ** GKE**          ** AppEngine**   **CloudFunctions**
+
+                          **Highly Customizable**                  ** Highly Managed**
+                   <-----------------------------------  ------------------------------------->
+
 Google Compute Engine - Compute Engine is our most flexible computing product, and allows you the most freedom to configure and manage your VMs however you like.
 
 If you're used to managing VMs and want a similar experience in the cloud, pick Compute Engine.
@@ -49,4 +54,5 @@ Cloud Run is a managed compute platform that enables you to run containers that 
 
 
 UseCases : https://cloud.google.com/run/docs/#use-cases
+
 
