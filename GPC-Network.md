@@ -17,23 +17,22 @@ Benefits - VPN is a client server model and it established a VPN tunnel between 
            VPN uses Internet but data is encrypted/decrypted while travelling through the network.
 
 
-**Direct Peering ** --  Private Connection between you and Google for your hybrid cloud workloads
+**Direct Peering** --  Private Connection between you and Google for your hybrid cloud workloads
 https://www.polarsparc.com/xhtml/images/eci-conn-09.png
 https://www.polarsparc.com/xhtml/images/eci-conn-12.png
 https://www.polarsparc.com/xhtml/images/eci-conn-04.png
 
 
-
-**Carrier Peering  **-- Connection thru largest Partner network of Service Providers
+**Carrier Peering**-- Connection thru largest Partner network of Service Providers
 https://www.polarsparc.com/xhtml/images/eci-conn-12.png
 https://www.polarsparc.com/xhtml/images/eci-conn-11.png
 
 
-**Dedicated Interconnect **-- Provides direct interconnect to GCP VPN networks 
+**Dedicated Interconnect**-- Provides direct interconnect to GCP VPN networks 
 Connect N * 10 G for private cloud traffic to Google Cloud at Google Pops (10 gbps per link)
 https://www.youtube.com/watch?v=Xv5I324WMoo
   
-**Partner Interconnect **- ( 5 mb to 10 gbps per connection) 
+**Partner Interconnect**- ( 5 mb to 10 gbps per connection) 
 
 
 https://www.polarsparc.com/xhtml/images/interconnect-options.png
