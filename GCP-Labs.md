@@ -362,3 +362,10 @@ https://docs.spring.io/spring-boot/docs/2.5.4/maven-plugin/reference/htmlsingle/
 Complete GCP Code 
 -----------------
 https://github.com/GoogleCloudPlatform/spring-cloud-gcp
+
+
+**Deploy a website with Cloud Run (CodeLabs)**
+
+I was able to build and deploy to cloud run
+
+https://codelabs.developers.google.com/codelabs/cloud-run-deploy#4
