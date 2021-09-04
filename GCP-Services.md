@@ -8,13 +8,20 @@ Its based on Question answer type ?
               
  https://user-images.githubusercontent.com/300046/102997720-fd6cdd80-44e2-11eb-836b-9ebdf3e19a7b.png
 
+  https://user-images.githubusercontent.com/300046/102999844-0b246200-44e7-11eb-8b0e-ac87d722ab8c.png
 
-                ComputeEngine,    GKE,     App Engine,   Cloud Run,   Cloud Functions 
+
+                  ** ComputeEngine            GKE                  App Engine         Cloud Run           Cloud Functions **
                 
-                <----------**Container Deployments**---------------->
-               ------------------------------------------------------------------------
-                   IAAS        Hybrid       Paas          Stateless    Serverless Logic
-               ------------------------------------------------------------------------
+                 1 Container per VM     OnPrem Kubernetes          No Ops               Managed               No Ops
+              
+                Long Lived VM          Rich Adminstration        Container Run     Stateless Container
+                Physical Server       of Container Workload     by the Service
+
+                <----------**Container Deployments**-------------------------------------------->
+               -------------------------------------------------------------------------------------------------------------------
+                   IAAS                     Hybrid                    Paas          Stateless                     Serverless Logic
+               --------------------------------------------------------------------------------------------------------------------
 
 
 
