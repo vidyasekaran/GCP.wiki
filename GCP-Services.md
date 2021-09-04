@@ -27,13 +27,16 @@ Its based on Question answer type ?
 
 **Below Compute Decision will help you choose the right Storage service for you.**
 
-
+https://user-images.githubusercontent.com/300046/30033965-bd70b7a8-915b-11e7-9aba-9c2cbf5f62e8.png
 
 
 What are all the different GCP Services we can use to provide a solution is the idea of this document?
 
-Cloud Functions - Is a Server less service - Run code in response to events
- 
+**Cloud Functions** - Is a Server less service - Run code in response to events
+
+https://cdn.hashnode.com/res/hashnode/image/upload/v1569458612124/9xgprMBri.png
+https://miro.medium.com/max/1280/1*HZy0hGnKKlkNowGpnx1JmQ.png
+
 URL : https://cloud.google.com/functions/  &   https://cloud.google.com/functions/docs/
 
 UseCases - https://cloud.google.com/functions#section-6
