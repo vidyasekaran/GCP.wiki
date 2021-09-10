@@ -374,6 +374,8 @@ https://codelabs.developers.google.com/codelabs/cloud-run-deploy#4
 **Think and design series with Mahesh**
 -----------------------------------
 
+**Problem 1 #**
+
 You want to connect to BigQuery via compute engine which runs python code to read data from specific table. 
 You will run this query in adhoc basis, You need to build a cost effective solution which uses google 
 recommendation with respect to cloud IAM.
@@ -381,5 +383,24 @@ recommendation with respect to cloud IAM.
 Solution : Preemptable VM with service account
 Custom Service account with bigquery job user 
 
+1. Create Service account from IAM - Service Account - Click Create Service Account - myserviceaccount - continue provide
+bigquery service account - continue -- done 
+
+2. Create a compute engine - enable api - select machice type - in identity and api access select - "my service account" - in management
+set preemptive to on so that vm becomes preemptive to disable external ip (for cost effectivenss) - edit vm go to 
+network and select none in external ip.
+
+3. ssh into box create 
+
+NOTE: Quickstart: Using client libraries 
+
+(https://cloud.google.com/bigquery/docs/quickstarts/quickstart-client-libraries#bigquery_simple_app_all-python)
+
+https://www.youtube.com/watch?v=Wpek6iluY4I
 
 
+**Problem 2 #**
+
+Employee using compute and storage in GCP on weekends , how do you stop this?
+
+Solution : Go to IAM - select the user - edit - add conditions like > Sunday and < Saturday and provide time.
