@@ -16,6 +16,11 @@ Good SpringBoot GCP tutorials  -
 https://codelabs.developers.google.com/spring?hl=en
 
 
+Features
+Spring Cloud GCP offers a wide collection of libraries that make it easier to use Google Cloud Platform from Spring Framework applications.
+
+https://spring.io/projects/spring-cloud-gcp
+
 Spring Framework Support
 https://cloud.google.com/products/tools
 
