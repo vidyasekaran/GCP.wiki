@@ -370,3 +370,16 @@ I was able to build and deploy to cloud run
 
 https://codelabs.developers.google.com/codelabs/cloud-run-deploy#4
 
+
+**Think and design series with Mahesh**
+-----------------------------------
+
+You want to connect to BigQuery via compute engine which runs python code to read data from specific table. 
+You will run this query in adhoc basis, You need to build a cost effective solution which uses google 
+recommendation with respect to cloud IAM.
+
+Solution : Preemptable VM with service account
+Custom Service account with bigquery job user 
+
+
+
