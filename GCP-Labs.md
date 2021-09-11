@@ -36,6 +36,9 @@ you need to stop VM and then only you can create an Image.
 
 3. You can create  a template from this custom image already created in above steps..
 
+Build and launch a Spring Boot Java app from Cloud Shell
+---------------------------------------------------------
+https://codelabs.developers.google.com/codelabs/cloud-springboot-cloudshell?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#0
 
 Creating Managed Instance Group and use them in a load-balancing backend service.
 -------------------------------
