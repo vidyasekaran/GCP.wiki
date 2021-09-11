@@ -418,3 +418,5 @@ https://codelabs.developers.google.com/codelabs/cloud-spring-cache-memorystore?h
 
 https://codelabs.developers.google.com/codelabs/cloud-spring-petclinic-cloudsql?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#0
 
+**Retrieving Credentials/Secrets from Secret Manager with Spring Boot**
+https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-manager?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#4
