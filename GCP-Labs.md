@@ -407,3 +407,14 @@ https://www.youtube.com/watch?v=Wpek6iluY4I
 Employee using compute and storage in GCP on weekends , how do you stop this?
 
 Solution : Go to IAM - select the user - edit - add conditions like > Sunday and < Saturday and provide time.
+
+SpringBoot Apps development
+
+**Cache data from a Spring Boot app with Memorystore**
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-cache-memorystore?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#0
+
+**Connect a Spring Boot app to Cloud SQL**
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-petclinic-cloudsql?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#0
+
