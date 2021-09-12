@@ -1,1 +1,0 @@
-https://www.projectmanager.com/blog/7-problem-solving-skills
