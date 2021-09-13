@@ -94,6 +94,8 @@ was able view messages and pull from Pub/Sub Subscription.
 
 https://medium.com/posh-engineering/how-to-deploy-your-apache-beam-pipeline-in-google-cloud-dataflow-3b9fe431c7bb
 
+Reference to create a cloud dataflow template :  https://cloud.google.com/dataflow/docs/guides/templates/creating-templates
+
 You can Schedule Google Cloud Dataflow pipeline 
 https://cloud.google.com/community/tutorials/schedule-dataflow-jobs-with-cloud-scheduler
 
