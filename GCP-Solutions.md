@@ -72,6 +72,11 @@ set on the topic so i was able to view the message by clicking  Pull.
 
 NOTE: using Dataflow Create job from Template we can read data from N number of source to destination.
 
+
+You can Schedule Google Cloud Dataflow pipeline with help of cloud scheduler
+https://cloud.google.com/community/tutorials/schedule-dataflow-jobs-with-cloud-scheduler
+
+
 **IV. ** You can create a Bucket and Write a Cloud Function by selecting action 3 dots and "select process with Cloud function" - write code
 on specific event like file creation/deletion to put it on pub sub topic or process it and put in another bucket. (Refer Renga course - 192 session)
 
