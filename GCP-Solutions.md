@@ -87,5 +87,14 @@ I created a Cloud Scheduler job for every minute "* * * * *" , message body as "
 and set Type as Pub/Sub created topic and subscription to it. Ran the Cloud Scheduler job once and
 was able view messages and pull from Pub/Sub Subscription.
 
+**You can write a batch job using Apache Beam and run it using Cloud Dataflow and Schedule it to run at specific interval using**
+**cloud schedueler**
+
+**How to Deploy Your Apache Beam Pipeline in Google Cloud Dataflow**
+
+https://medium.com/posh-engineering/how-to-deploy-your-apache-beam-pipeline-in-google-cloud-dataflow-3b9fe431c7bb
+
+You can Schedule Google Cloud Dataflow pipeline 
+https://cloud.google.com/community/tutorials/schedule-dataflow-jobs-with-cloud-scheduler
 
 
