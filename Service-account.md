@@ -1,5 +1,15 @@
 Authenticating a service to access gcp resources such as data store. Service accounts are used in server side development 
 
+Ideally u create a service account and assign specific roles to it and assign it to compute service or app engine so that the app or code running inside will have the specific permissions.
+
+There are 3 types of permissions for service account 
+
+a. Primitive 
+
+b. Predefined roles 
+
+C. Custom roles
+
 https://youtu.be/gpAiUerUdEA
 
 Authenticating service to access gcp resources. 
