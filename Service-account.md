@@ -1,4 +1,4 @@
-Authenticating a service to access gcp resources such as data store. Service accounts are used in server side development. Service accounts belong to application or vm rather than an user.
+A service account is a special type of Google account intended to represent a non-human user that needs to authenticate and be authorized to access data in Google APIs. Authenticating and authorise a service to access gcp resources such as data store. Service accounts are used in server side development. Service accounts belong to application or vm rather than an user.
 
 Ideally u create a service account and assign specific roles to it and assign it to compute service or app engine so that the app or code running inside will have the specific permissions.
 
