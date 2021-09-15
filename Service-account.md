@@ -50,4 +50,7 @@ https://youtu.be/xH6hAW3EqLk
 
 https://cloud.google.com/docs/authentication/production
 
+Connect to google cloud from on prem using service accounts
+
+https://youtu.be/SJZk2b1cnP4
 
