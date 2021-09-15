@@ -1,6 +1,22 @@
-Authenticating a service to access gcp resources such as data store. Service accounts are used in server side development 
+Authenticating a service to access gcp resources such as data store. Service accounts are used in server side development. Service accounts belong to application or vm rather than an user.
 
 Ideally u create a service account and assign specific roles to it and assign it to compute service or app engine so that the app or code running inside will have the specific permissions.
+
+**Understanding service accounts**
+
+https://cloud.google.com/iam/docs/understanding-service-accounts
+
+**Creating and enabling service accounts for instances**
+
+https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances
+
+**Notes**
+
+https://drive.google.com/file/d/1H5jZMEpg_i2BfjTSJCyzMnMkiaphxLrK/view
+
+**gcloud compute instances set-service-account**
+
+https://cloud.google.com/sdk/gcloud/reference/compute/instances/set-service-account
 
 There are 3 types of permissions for service account 
 
