@@ -46,3 +46,7 @@ Quick start with emailid/password
 
 https://cloud.google.com/identity-platform/docs/quickstart-email-password
 
+
+Example code snippet to sign in users on app engine, email password,same etc
+
+https://cloud.google.com/identity-platform/docs/web/app-engine
