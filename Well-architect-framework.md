@@ -87,7 +87,26 @@ Use strict internal SLOs.
 
 Use error budgets to manage development velocity.
 
+Design for scale and high availability
 
+The high-level considerations for this section of the Architecture Framework include the following areas:
+
+Create redundancy for higher availability.
+
+Design a multi-region architecture for disaster recovery.
+
+Eliminate scalability bottlenecks.
+
+Degrade service levels gracefully when overloaded.
+
+Prevent and mitigate traffic spikes.
+
+Sanitize and validate inputs.
+
+Design API calls and operational commands to be retryable.
+
+For robustness, decouple parts of the system to contain the area of impact of failures, 
+and architect for defined degradation and downtime of parts.
 
 
 Performance and cost optimization
