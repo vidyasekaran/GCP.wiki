@@ -52,6 +52,37 @@ https://cloud.google.com/architecture/framework/reliability
 
 https://cloud.google.com/architecture/framework/reliability/principles
 
+Key terminology
+
+Service level indicator (SLI)
+
+A service level indicator (SLI) is a carefully defined quantitative measure of some aspect of the level of service that is being provided. It is a metric, not a target.
+
+Service level objective (SLO)
+
+A service level objective (SLO) specifies a target level for the reliability of your service. 
+
+
+Service level agreement (SLA)
+
+A service level agreement (SLA) is an explicit or implicit contract with your users that includes consequences if you meet, or miss, the SLOs they contain.
+
+Reliability is defined by the user
+
+For user-facing workloads, measure the user experience. The user must be happy with how your service performs. For example, query the success ratio of user requests, not just server metrics like CPU usage.
+
+For batch and streaming workloads, you might need to measure key performance indicators (KPIs), such as rows scanned per time window. This KPI might help ensure a quarterly report finishes on time, as opposed to server metrics such as disk usage.
+
+Define your reliability goals
+
+The high-level considerations for this section of the Architecture Framework include the following areas:
+
+Choose appropriate SLIs.
+Set SLOs based on the user experience.
+Iteratively improve SLOs.
+Use strict internal SLOs.
+Use error budgets to manage development velocity.
+
 
 
 
