@@ -1,4 +1,4 @@
-Authenticating a service to access gcp resources such as data store. 
+Authenticating a service to access gcp resources such as data store. Service accounts are used in server side development 
 
 https://youtu.be/gpAiUerUdEA
 
