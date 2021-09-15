@@ -6,7 +6,7 @@ There are 3 types of permissions for service account
 
 a. Primitive 
 
-b. Predefined roles ( ex: app to create a bucket and write and read docs)
+b. Predefined roles ( ex: app to create a bucket and write and read docs, if ur code runs outside gcp generate a key and use else u need user managed role ).
 
 C. Custom roles ( ex: app to read but not write docs in bucket)
 
