@@ -6,9 +6,9 @@ There are 3 types of permissions for service account
 
 a. Primitive 
 
-b. Predefined roles 
+b. Predefined roles ( ex: app to create a bucket and write and read docs)
 
-C. Custom roles
+C. Custom roles ( ex: app to read but not write docs in bucket)
 
 https://youtu.be/gpAiUerUdEA
 
