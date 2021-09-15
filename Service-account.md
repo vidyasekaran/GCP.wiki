@@ -14,3 +14,8 @@ You can use api keys + Oauth 2.0 client ids for front end applications and googl
 Just Oauth 2.0 client ids and service accounts are used for backend app development.
 
 https://youtu.be/j2ha_o3q4Ik
+
+Using Oauth in spring boot app 
+
+https://youtu.be/xH6hAW3EqLk
+
