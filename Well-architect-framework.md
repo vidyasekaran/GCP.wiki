@@ -23,6 +23,23 @@ Google Cloud provides fast and consistent performance across the range of comput
 
 Finally, Google has one of the largest and most advanced software-defined computer networks. Google's backbone uses advanced software-defined networking, and has edge caching services to deliver fast, consistent, and scalable performance.
 
+This Google Cloud architecture framework helps you evaluate the advantages and disadvantages of design choices and provides guidance on how to optimize, secure, and tune services while controlling the cost of deployment. The framework describes a foundation for building and improving your deployments using 4 principles:
 
+**Operational excellence**
+
+
+Security
+
+privacy 
+
+compliance
+
+Reliability
+
+
+Performance and cost optimization
+
+
+Each principle section provides details on strategies, best practices, design questions, recommendations, key Google Cloud services, and links to resources.
 
 
