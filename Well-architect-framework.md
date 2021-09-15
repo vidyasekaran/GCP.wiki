@@ -111,6 +111,9 @@ and architect for defined degradation and downtime of parts.
 
 Performance and cost optimization
 
+https://cloud.google.com/architecture/framework/performance-cost-optimization
+
+
 
 Each principle section provides details on strategies, best practices, design questions, recommendations, key Google Cloud services, and links to resources.
 
