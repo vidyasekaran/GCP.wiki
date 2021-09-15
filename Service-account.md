@@ -10,4 +10,7 @@ Api keys
 Oauth 2.0 client ids 
 Service accounts
 
+You can use api keys + Oauth 2.0 client ids for front end applications. 
+Just Oauth 2.0 client ids and service accounts are used for backend app development.
+
 https://youtu.be/j2ha_o3q4Ik
