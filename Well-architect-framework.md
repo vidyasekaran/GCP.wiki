@@ -1,0 +1,28 @@
+https://cloud.google.com/blog/products/cloud-migration/new-google-cloud-architecture-framework-guide
+
+
+**Google cloud architecture framework overview**
+
+https://cloud.google.com/architecture/framework
+
+
+**Security first** - Google has robust internal controls and auditing to protect against insider access to customer data. You receive near real-time logs of Google administrator access on Google Cloud. In addition to continuous security monitoring, all your data stored in Google Cloud is encrypted at rest and in transit by default. You can use Cloud Key Management Service (Cloud KMS) to manage your own encryption keys, using the customer-managed encryption keys (CMEK) feature.
+
+**Open cloud** - Google believes that being tied to a particular cloud shouldn't get in the way of achieving your goals. An open cloud gives you the power to deliver your apps to different clouds while using a common development and operations approach. For example, you can use Kubernetes to manage containers and TensorFlow to build machine learning models on-premises and on multiple clouds.
+
+Analytics and artificial intelligence - Google Cloud's fully managed serverless analytics empower your business while eliminating constraints of scale, performance, and cost. You gain real-time insights that improve your decision-making and accelerate innovation.
+
+You can use the powerful AI Platform capabilities to develop better product recommendations, improve customer service experience and efficiency, and develop more accurate marketing campaigns.
+
+
+**Global data centers and network**
+
+Choosing Google Cloud, you can build on the same future-proof infrastructure that allows Google to return billions of search results in milliseconds, serve 6 billion hours of YouTube video per month, and provide storage for more than 1 billion Gmail users. Our infrastructure is protected by more than 700 experts in information, application, and network security.
+
+Google Cloud provides fast and consistent performance across the range of computing, storage, and application services. With powerful processing, access to the memory you need, and high IOPS, your application delivers consistent performance to your users. You enjoy the benefits of reduced latency and avoid noisy-neighbor problems.
+
+Finally, Google has one of the largest and most advanced software-defined computer networks. Google's backbone uses advanced software-defined networking, and has edge caching services to deliver fast, consistent, and scalable performance.
+
+
+
+
