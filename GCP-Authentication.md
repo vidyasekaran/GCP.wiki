@@ -31,3 +31,7 @@ Identity provider app shows UI which has provision to use signing using SAML / O
 Go to providers and click on application setup where you have code snippet to be used in our code to be configured. Add this javascript code to index.html
 
 If u choose email as provider once you click login you get the token needed to use this token to backend your get authenticated.
+
+For tutorial and reference
+
+https://cloud.google.com/identity-platform/docs
