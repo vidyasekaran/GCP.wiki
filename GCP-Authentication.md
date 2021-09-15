@@ -39,3 +39,10 @@ Identity Platform provides backend services and works with the easy-to-use SDKs 
 Identity Platform integrates tightly with Google Cloud services, and it leverages industry standards like OAuth 2.0 and OpenID Connect, so it can be easily integrated with your custom backend.
 
 https://cloud.google.com/identity-platform/docs
+
+https://cloud.google.com/identity-platform/docs/quickstart-email-password
+
+Quick start with emailid/password
+
+https://cloud.google.com/identity-platform/docs/quickstart-email-password
+
