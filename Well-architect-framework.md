@@ -78,9 +78,13 @@ Define your reliability goals
 The high-level considerations for this section of the Architecture Framework include the following areas:
 
 Choose appropriate SLIs.
+
 Set SLOs based on the user experience.
+
 Iteratively improve SLOs.
+
 Use strict internal SLOs.
+
 Use error budgets to manage development velocity.
 
 
