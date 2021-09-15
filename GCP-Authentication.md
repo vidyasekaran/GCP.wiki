@@ -34,4 +34,6 @@ If u choose email as provider once you click login you get the token needed to u
 
 For tutorial and reference
 
+Identity Platform provides backend services and works with the easy-to-use SDKs and ready-made UI libraries to authenticate users to your app. It supports authentication using passwords, phone numbers, popular federated identity providers like Google, Facebook, Twitter, and any provider that supports SAML or OpenID Connect protocol.
+
 https://cloud.google.com/identity-platform/docs
