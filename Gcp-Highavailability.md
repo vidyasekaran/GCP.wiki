@@ -1,6 +1,8 @@
 
 https://youtu.be/ghdleRvGExg
 
+Http://showcase.with google.com/cloud-sql ( test do r&d )
+
 Cloud sql
 
 1. Cloud sql supports MySQL,Postgres and sqlserver.
@@ -38,6 +40,15 @@ High availability - usually involves replication, health check and workflow mana
 
 Ha involves setting redundancy also called cluster setup and required by gcp to comply with their SLA.
 
-We can setup ha at region wise we’re we get a redundant db created in another zone b and primary at zone a for synchronous replication
+When a high availability setup is enabled We setup region wise redundant standby db created in another zone b and primary at zone a for synchronous replication it automatically failover to another zone it uses static ip and just if application retries to reconnect it connects to failover dB so for app it may look like dB is down for few millisecond. As part of workflow the IP address and dB name of primary database is set to standby dB and all dbs operation the data is written to both primary and standby instances.
 
+5. Offers cross region replication - guard against regional failure, secure private network, global vpc, create rep,Inca in another region without much configuration.
 
+6. Offers asynchronous replication in multiple zones where primary returns txns before replica writes are complete, this is to help develop performant system, so replicas may be few milliseconds lag. This replicas can be used to generate reports or as reporting system.
+
+Recommendation -
+
+a. daily backups and millisecond point in time recovery.
+b. Consider taking more on demand backup during schema changes.
+C. Enable in region high availability (synchronous) configuration.
+D. Use in region and cross region replication (asynchronous). Helps to have near real-time standby db for reporting and accessible with less RTO.
