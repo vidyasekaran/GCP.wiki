@@ -1,3 +1,6 @@
+
+https://youtu.be/ghdleRvGExg
+
 Cloud sql
 
 1. Cloud sql supports MySQL,Postgres and sqlserver.
