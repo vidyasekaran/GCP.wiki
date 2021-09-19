@@ -33,3 +33,11 @@ RTO recovery time objective - how much does it take to bring up database from ba
 
 
 High availability
+
+High availability - usually involves replication, health check and workflow management to auto recover dB in an event of an incident.
+
+Ha involves setting redundancy also called cluster setup and required by gcp to comply with their SLA.
+
+We can setup ha at region wise we’re we get a redundant db created in another zone b and primary at zone a for synchronous replication
+
+
