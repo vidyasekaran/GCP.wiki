@@ -14,11 +14,11 @@ We can also order google to take a backup.
 RPO recovery point objective - time duration of data loss we are ok with 
 say 5mins of data loss we are fine. High critical systems need lesser RPO. 
 
-**Cloud sql offers us to 2 types of recovery **
+**Cloud sql offers us to 2 types of mechanisms for disaster recovery **
 
 a. Time stamp based recovery
 
-Allow to set RPO IN MILLISECONDS upto 7 days to recover database hit by a disaster.
+Allows to set RPO IN MILLISECONDS upto 7 days to recover database hit by a disaster. Meaning from backup we can expect to get recovered upto few milliseconds before a disaster took place.
 
 b. Transactions based recovery 
 
