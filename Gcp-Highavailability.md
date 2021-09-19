@@ -2,6 +2,8 @@ Cloud sql
 
 1. Cloud sql supports MySQL,Postgres and sqlserver.
 
+
+Support for data protection (backups) and disaster recovery (RPO settings during dB config)
 Offers Automated /Manual backups
 
 2. Automated backups are taken everyday as per the time set by end user and 
@@ -26,3 +28,5 @@ Allows us to set number of transactions based recovery.
 
 RTO recovery time objective - how much does it take to bring up database from backup.
 
+
+High availability
