@@ -2,6 +2,8 @@ Cloud sql
 
 1. Cloud sql supports MySQL,Postgres and sqlserver.
 
+Offers Automated /Manual backups
+
 2. Automated backups are taken everyday as per the time set by end user and 
 We can also order google to take a backup.
 
@@ -10,7 +12,17 @@ We can also order google to take a backup.
 4. Offers synchronous and asynchronous replication.
 
 RPO recovery point objective - time duration of data loss we are ok with 
-say 5mins of data loss we are fine. High critical systems need lesser RPO.
+say 5mins of data loss we are fine. High critical systems need lesser RPO. 
+
+**Cloud sql offers us to 2 types of recovery **
+
+a. Time stamp based recovery
+
+Allow to set RPO IN MILLISECONDS upto 7 days to recover database hit by a disaster.
+
+b. Transactions based recovery 
+
+Allows us to set number of transactions based recovery.
 
 RTO recovery time objective - how much does it take to bring up database from backup.
 
