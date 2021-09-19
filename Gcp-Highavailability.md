@@ -3,6 +3,11 @@ https://youtu.be/ghdleRvGExg
 
 Http://showcase.with google.com/cloud-sql ( test do r&d )
 
+https://cloud.withgoogle.com/next (data modernization) 
+
+https://cloud.withgoogle.com/next (data modernization) 
+
+
 Cloud sql
 
 1. Cloud sql supports MySQL,Postgres and sqlserver.
