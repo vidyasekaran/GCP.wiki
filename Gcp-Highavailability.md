@@ -136,6 +136,11 @@ Healthy Threshold :  2 consecutive sucesses
 
 Unhealthy threshold :  3 consecutive failure
 
+Now go to  Instance Group - edit - go to autohealing health check - set 90 seconds delay and select health check named
+"health-check" which you created before and setup.
+
+Now test by going to VM instance and simulate failure.
+
 
 
 
