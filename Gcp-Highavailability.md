@@ -91,11 +91,11 @@ App Engine Flexible -  We can enable autoscaling or manual scaling where we get 
 https://www.youtube.com/watch?v=MHNKzdFPfTg
 
 
-**BigTable **- For HA ; setup replication cluster - create 2 clusters in different regions or zone. We are setting up replication in different zones or regions to achieve  High Availablity.
+**BigTable**- For HA ; setup replication cluster - create 2 clusters in different regions or zone. We are setting up replication in different zones or regions to achieve  High Availablity.
 
 **Below services are  Serverless so   HA is managed by CGP**
 
-**DataStore - ** - Serverless NOSQL - HA managed by GCP.
+**DataStore** - Serverless NOSQL - HA managed by GCP.
 
 **FireStore** - its datastores next gen - serverless and HA is managed by GCP.
 
