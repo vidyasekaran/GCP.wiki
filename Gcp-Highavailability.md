@@ -8,10 +8,9 @@ https://cloud.withgoogle.com/next (data modernization)
 https://cloud.withgoogle.com/next (data modernization) 
 
 
-Cloud sql
+**Cloud sql**
 
 1. Cloud sql supports MySQL,Postgres and sqlserver.
-
 
 Support for data protection (backups) and disaster recovery (RPO settings during dB config)
 Offers Automated /Manual backups
@@ -39,7 +38,7 @@ Allows us to set number of transactions based recovery.
 RTO recovery time objective - how much does it take to bring up database from backup.
 
 
-High availability
+**High availability**
 
 High availability - usually involves replication, health check and workflow management to auto recover dB in an event of an incident.
 
@@ -51,7 +50,7 @@ When a high availability setup is enabled We setup region wise redundant standby
 
 6. Offers asynchronous replication in multiple zones where primary returns txns before replica writes are complete, this is to help develop performant system, so replicas may be few milliseconds lag. This replicas can be used to generate reports or as reporting system.
 
-Recommendation -
+**Recommendation -**
 
 a. daily backups and millisecond point in time recovery.
 b. Consider taking more on demand backup during schema changes.
