@@ -75,4 +75,42 @@ meaning we get 3 worker nodes in every zone.  By selecting region we are restric
 "a multi cluster" ingress by this we can have 2 clusters in 2 regions with this multi cluster ingress setup we can have 
 2 clusters in different regions so even if one region goes down we still can  serve from another region.
 
+**App Engine (PAAS)** - Its a regional resource - **but only selective locations by default offer multi regional support. **
+example : us-central (iowa) and europe-west   so it has High Availablity. Autoscaling is also enabled for these regions.
+
+If you configure app engine to run in a zone closer to your place the you need to select autoscaling so that if one instance
+goes down still its served from other zone.
+
+Cloud Functions - its serverless so google takes care of HA
+
+App Engine Flexible -  We can enable autoscaling or manual scaling where we get 2 instances.
+
+
+**HA and Failover design for GCP Storage**
+
+https://www.youtube.com/watch?v=MHNKzdFPfTg
+
+
+**BigTable **- For HA ; setup replication cluster - create 2 clusters in different regions or zone. We are setting up replication in different zones or regions to achieve  High Availablity.
+
+**Below services are  Serverless so   HA is managed by CGP**
+
+**DataStore - ** - Serverless NOSQL - HA managed by GCP.
+
+**FireStore** - its datastores next gen - serverless and HA is managed by GCP.
+
+**FileStore** -  NO HA - Zonal in nature 
+
+**cloud storage **- Already replication is in built - its serverless.
+
+**CloudSQL - **  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
+                 enable - Automate backups - Create failover replica - 
+
+**Spanner **- Regional resource - you can choose regional or multi regional - If you select regional you will get
+              replication in 3 zones - whereas if you choose multi region you get multi regional replication support.
+
+**MemoryStore** - Instance tier (basic (no HA) , Standard (Includes a failover replica in seperate zone for HA, cannot downgrade later.
+                  Replication is within same zone - if entire zone goes down - no HA).
+
+
 
