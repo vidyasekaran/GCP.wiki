@@ -93,6 +93,15 @@ https://www.youtube.com/watch?v=MHNKzdFPfTg
 
 **BigTable**- For HA ; setup replication cluster - create 2 clusters in different regions or zone. We are setting up replication in different zones or regions to achieve  High Availablity.
 
+**CloudSQL**  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
+                 enable - Automate backups - Create failover replica - 
+
+**Spanner**- Regional resource - you can choose regional or multi regional - If you select regional you will get
+              replication in 3 zones - whereas if you choose multi region you get multi regional replication support.
+
+**MemoryStore** - Instance tier (basic (no HA) , Standard (Includes a failover replica in seperate zone for HA, cannot downgrade later.
+                  Replication is within same zone - if entire zone goes down - no HA).
+
 **Below services are  Serverless so   HA is managed by CGP**
 
 **DataStore** - Serverless NOSQL - HA managed by GCP.
@@ -102,15 +111,6 @@ https://www.youtube.com/watch?v=MHNKzdFPfTg
 **FileStore** -  NO HA - Zonal in nature 
 
 **cloud storage**- Already replication is in built - its serverless.
-
-**CloudSQL**  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
-                 enable - Automate backups - Create failover replica - 
-
-**Spanner**- Regional resource - you can choose regional or multi regional - If you select regional you will get
-              replication in 3 zones - whereas if you choose multi region you get multi regional replication support.
-
-**MemoryStore** - Instance tier (basic (no HA) , Standard (Includes a failover replica in seperate zone for HA, cannot downgrade later.
-                  Replication is within same zone - if entire zone goes down - no HA).
 
 
 
