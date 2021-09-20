@@ -61,6 +61,8 @@ Helps to have near real-time standby db for reporting and accessible with less R
 
 **HA for Compute (Learn with Mahesh : GCP Professional cloud architect certification)**
 
+https://youtu.be/cAo--7CzYmI
+
 **Compute Engine **- Workload to be deployed in 2 different zones so if 1 goes down another can serve.
 
 
@@ -87,7 +89,7 @@ App Engine Flexible -  We can enable autoscaling or manual scaling where we get 
 
 **HA and Failover design for GCP Storage**
 
-https://www.youtube.com/watch?v=MHNKzdFPfTg
+https://youtu.be/MHNKzdFPfTg
 
 
 **BigTable**- For HA ; setup replication cluster - create 2 clusters in different regions or zone. We are setting up replication in different zones or regions to achieve  High Availablity.
