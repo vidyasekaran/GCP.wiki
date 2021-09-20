@@ -56,4 +56,23 @@ Recommendation -
 a. daily backups and millisecond point in time recovery.
 b. Consider taking more on demand backup during schema changes.
 C. Enable in region high availability (synchronous) configuration.
-D. Use in region and cross region replication (asynchronous). Helps to have near real-time standby db for reporting and accessible with less RTO.
+D. Use in region and cross region replication (asynchronous). 
+Helps to have near real-time standby db for reporting and accessible with less RTO.
+
+
+**HA for Compute (Learn with Mahesh : GCP Professional cloud architect certification)**
+
+**Compute Engine **- Workload to be deployed in 2 different zones so if 1 goes down another can serve.
+
+
+**Solution** : Create a Managed instance group - select multi zone option so that it deploys in multiple zones.
+               Also enable auto scaling and have 3 zones minimum.
+
+
+**Kubernetes Engine -**  Containerized by default - location type in zonal - if we select zonal - we get 1 master and 3 nodes. 
+so no HA if master goes down however if we  select "Regional here so that we get 3 masters and can select number of nodes ==3 
+meaning we get 3 worker nodes in every zone.  By selecting region we are restricted to one region however we can setup 
+"a multi cluster" ingress by this we can have 2 clusters in 2 regions with this multi cluster ingress setup we can have 
+2 clusters in different regions so even if one region goes down we still can  serve from another region.
+
+
