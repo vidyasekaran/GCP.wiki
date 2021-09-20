@@ -101,12 +101,12 @@ https://www.youtube.com/watch?v=MHNKzdFPfTg
 
 **FileStore** -  NO HA - Zonal in nature 
 
-**cloud storage **- Already replication is in built - its serverless.
+**cloud storage**- Already replication is in built - its serverless.
 
-**CloudSQL **  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
+**CloudSQL**  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
                  enable - Automate backups - Create failover replica - 
 
-**Spanner **- Regional resource - you can choose regional or multi regional - If you select regional you will get
+**Spanner**- Regional resource - you can choose regional or multi regional - If you select regional you will get
               replication in 3 zones - whereas if you choose multi region you get multi regional replication support.
 
 **MemoryStore** - Instance tier (basic (no HA) , Standard (Includes a failover replica in seperate zone for HA, cannot downgrade later.
