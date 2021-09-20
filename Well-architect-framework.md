@@ -28,13 +28,13 @@ This Google Cloud architecture framework helps you evaluate the advantages and d
 **Operational excellence**
 
 
-Security
+**Security**
 
-privacy 
+**privacy **
 
-compliance
+**compliance**
 
-Reliability 
+**Reliability **
 
 To run a reliable service, your architecture must include the following:
 
