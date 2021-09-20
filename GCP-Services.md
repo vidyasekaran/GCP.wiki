@@ -1,5 +1,5 @@
 
-**Cloud SQL **
+**Cloud SQL**
 
 1. Fully managed PAAS
 2. Supports Mysql, Postgres, SQL Server
