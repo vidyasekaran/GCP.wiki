@@ -43,3 +43,6 @@ is writtern to a standby instance cloud sql also.
 when master fails the DB connectivity is switched to standby cloud sql instance
 and to switch connectivity back to master we need to manually initiate 
 another failover, in this case perform a failback.
+
+NOTE: You can create a read replica from master database screen
+      and you have option to failover  in master db screen.
