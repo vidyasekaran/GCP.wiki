@@ -27,14 +27,14 @@ Connect using    mysql client,           psql client              SQLServer Mgmt
                                          external app etc
 
 
-Architecture :  CloudSQL with read replicas
+**Architecture :  CloudSQL with read replicas**
 
 Have a read replica in same zone as Master DB   or in another Region (cross region replication)
 for good performance of replication better to have read replicas in same region but
 different zone.
 
 
-High Availablity arch
+**High Availablity arch**
 
 Have a read replica along with primary instance of cloud sql.
 once u enable HA data is persisted to a regional disk and it is 
