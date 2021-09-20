@@ -103,7 +103,7 @@ https://www.youtube.com/watch?v=MHNKzdFPfTg
 
 **cloud storage **- Already replication is in built - its serverless.
 
-**CloudSQL - **  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
+**CloudSQL **  Enable HA during creation setup and automated backups - come under "Enable auto backup & HA" 
                  enable - Automate backups - Create failover replica - 
 
 **Spanner **- Regional resource - you can choose regional or multi regional - If you select regional you will get
