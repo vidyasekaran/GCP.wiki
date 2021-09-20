@@ -69,6 +69,42 @@ https://youtu.be/cAo--7CzYmI
 **Solution** : Create a Managed instance group - select multi zone option so that it deploys in multiple zones.
                Also enable auto scaling and have 3 zones minimum.
 
+**Achieving HA in Managed Instance Group**
+
+https://youtu.be/RE-0oNgeOOw
+
+We can setup LB for distributing load evenly and auto scaling to cater to constantly raising traffic and 
+for High Availability  Managed instance group allows Auto healing and Auto updating configurations.
+
+**Auto healing **- observe and replace unhealthy with healthy instances.
+**Auto Updating** - Update instance software or patches without downtime.
+
+To Configure MIG with HA we need to setup health check which help achieve Autohealing so that MIG probes instances to observe for failures such as 500 and replace non healthy instance with healthy instance.
+
+Create a health check named - "health-check" in Compute Engine -with health criteria shown below
+
+Name           :    health-check
+
+Check Interval :  10 sec ;  Time out - 5 sec (wait for 5 seconds for response to probe)
+
+Healthy Threshold :  2 consecutive sucesses
+
+Unhealthy threshold :  3 consecutive failure
+
+Now go to  Instance Group - edit - go to autohealing health check - set 90 seconds delay and select health check named
+"health-check" which you created before and setup.
+
+Now test by going to VM instance and simulate failure.
+
+For **Auto Updating** -  Applying updates to instance without downtime - MIG provides speed and scope to auto update 
+without affecting server downtime. Partial rollouts are also possible via canary testing. 
+
+**Instance Group **--> edit - select rolling update (meaning gradual update) and provide 20% so this much traffic goes
+to newly created instances - change update mode from proactive (too disruptive) which proactively deletes and creates instance - you
+can also choose opportunistic meaning - updates occur as we manually restart server or a new server is auto started by MIG 
+
+Maximum surge - Max number of temporary instances to add while updating 
+
 
 **Kubernetes Engine -**  Containerized by default - location type in zonal - if we select zonal - we get 1 master and 3 nodes. 
 so no HA if master goes down however if we  select "Regional here so that we get 3 masters and can select number of nodes ==3 
@@ -113,33 +149,6 @@ https://youtu.be/MHNKzdFPfTg
 
 **cloud storage**- Already replication is in built - its serverless.
 
-
-**Achieving HA in Managed Instance Group**
-
-https://youtu.be/RE-0oNgeOOw
-
-We can setup LB for distributing load evenly and auto scaling to cater to constantly raising traffic and 
-for High Availability  Managed instance group allows Auto healing and Auto updating configurations.
-
-**Auto healing **- observe and replace unhealthy with healthy instances.
-**Auto Updating** - Update instance software or patches without downtime.
-
-To Configure MIG with HA we need to setup health check which help achieve Autohealing so that MIG probes instances to observe for failures such as 500 and replace non healthy instance with healthy instance.
-
-Create a health check named - "health-check" in Compute Engine -with health criteria shown below
-
-Name           :    health-check
-
-Check Interval :  10 sec ;  Time out - 5 sec (wait for 5 seconds for response to probe)
-
-Healthy Threshold :  2 consecutive sucesses
-
-Unhealthy threshold :  3 consecutive failure
-
-Now go to  Instance Group - edit - go to autohealing health check - set 90 seconds delay and select health check named
-"health-check" which you created before and setup.
-
-Now test by going to VM instance and simulate failure.
 
 
 
