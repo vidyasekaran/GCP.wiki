@@ -36,12 +36,13 @@ Deployment Manager
                                                                            
 **Storage**            
 
-HA               
+**HA**  
+             
 Regional Persistent Disk  
 Regional GCS Bucket
 
 
-Backup
+**Backup**
 
 Persistent Disk Snapshot
 Persistent Disk Clone 
