@@ -14,9 +14,10 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
               
               ---------------------------------- Complexity / Cost ---------------------------------------->
 
-**Protect IAAS Workload**
+Protect IAAS Workload
 
-                     Compute                 |        Storage             |  App
+-----------------------------------------------------------------------------------------------------
+                     Compute                   |        Storage             |  App
 -----------------------------------------------------------------------------------------------------
   HA            Regional MIG                   | Regional Persistent Disk   |
                 Regional GKE Cluster           | Regional GCS Bucket        |
