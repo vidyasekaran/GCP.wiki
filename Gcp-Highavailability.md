@@ -94,7 +94,11 @@ Backing Agent for Sap hana
 
 ### HA/DR                         
 
-**CloudSQL**-       CloudSQL HA                     
+**CloudSQL**-       CloudSQL HA     
+   https://cloud.google.com/sql/docs/mysql/high-availability#normal    
+
+  https://cloud.google.com/sql/docs/mysql/configure-ha
+       
 
 **CloudSpanner**-   MultiZone/Region Cloud Spanner                                    
 
