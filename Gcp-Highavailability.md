@@ -14,20 +14,24 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
               
               ---------------------------------- Complexity / Cost ---------------------------------------->
 
-                                               Protect IAAS Workload
+                                              
+** Protect IAAS Workload**
+ 
+**Compute**                  
 
-                     Compute                  
+**HA**                               
+  
+Regional MIG                   
+Regional GKE Cluster                                                                        
 
-  HA            Regional MIG                   
-                Regional GKE Cluster                    
-                                                                           
+**Backup**        
 
-  Backup        VM machine images                                            
-                Anthos data protection for     
-                GKE Cluster                               
-                                                       
+VM machine images                                            
+Anthos data protection for GKE Cluster                               
+                                                   
+**DR **          
 
-  DR           Deployment Manager                      
+Deployment Manager                      
                                                                     
                                                                            
                                                                            
