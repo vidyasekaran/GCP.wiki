@@ -15,9 +15,9 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
               ---------------------------------- Complexity / Cost ---------------------------------------->
 
                                               
-### Protect IAAS Workload
+# Protect IAAS Workload
  
-**Compute**                  
+### Compute                  
 
 **HA**                               
   
@@ -34,7 +34,7 @@ Anthos data protection for GKE Cluster
 Deployment Manager                      
                                                                     
                                                                            
-**Storage**            
+### Storage            
 
 **HA**  
              
@@ -55,7 +55,7 @@ GCS Object Versioning
 Geo Redundant Cloud Storage   
 
 
-**App**
+### App
 
 **Backup**        
 
