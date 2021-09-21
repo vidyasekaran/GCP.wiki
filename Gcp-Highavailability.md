@@ -57,12 +57,17 @@ Geo Redundant Cloud Storage
 
 **App**
 
-**Backup **        
+**Backup**        
 
 Persistent disk app -
+
 Consistent Snapshot - hooks
+
 SAP Certified cloud storage
+
 Backing Agent for Sap hana
+
+-------------------------------------------------------------------------------------------------
 
 https://youtu.be/ghdleRvGExg
 
