@@ -16,23 +16,47 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
 
                                                Protect IAAS Workload
 
-                     Compute                   |        Storage             |  App
+                     Compute                  
 
-  HA            Regional MIG                   | Regional Persistent Disk   |
-                Regional GKE Cluster           | Regional GCS Bucket        |
-                                               |                            |
+  HA            Regional MIG                   
+                Regional GKE Cluster                    
+                                                                           
 
-  Backup        VM machine images              | Persistent Disk Snapshot   | Persistent disk app - 
-                Anthos data protection for     | Persistent Disk Clone      | Consistent Snapshot - hooks
-                GKE Cluster                    | FileStore backup           | SAP Certified cloud storage
-                                               | GCS Object Versioning      | Backing Agent for Sap hana
+  Backup        VM machine images                                            
+                Anthos data protection for     
+                GKE Cluster                               
+                                                       
 
-  DR           Deployment Manager              | Geo Redundant Cloud        |
-                                               | Storage                    |
-                                               |                            |
-                                               |                            |
+  DR           Deployment Manager                      
+                                                                    
+                                                                           
+                                                                           
+**Storage**            
+
+HA               Regional Persistent Disk  
+                 Regional GCS Bucket
 
 
+Backup
+
+                 Persistent Disk Snapshot
+                 Persistent Disk Clone 
+                 FileStore backup
+                 GCS Object Versioning
+
+
+ DR
+                 Geo Redundant Cloud Storage   
+
+
+
+**App**
+
+  Backup         
+                  Persistent disk app -
+                  Consistent Snapshot - hooks
+                  SAP Certified cloud storage
+                  Backing Agent for Sap hana
 
 https://youtu.be/ghdleRvGExg
 
