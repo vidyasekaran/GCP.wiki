@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
               ---------------------------------- Complexity / Cost ---------------------------------------->
 
                                               
-** Protect IAAS Workload**
+**Protect IAAS Workload**
  
 **Compute**                  
 
