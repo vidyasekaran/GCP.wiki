@@ -1,3 +1,23 @@
+**High Availability and Data Protection on Google Cloud**
+
+https://www.youtube.com/watch?v=VG5LV-ad2I0
+
+              Implement biz continuity aligned to the needs of your business
+
+              **Backup**                     **Cross Zone HA**                  **Cross Region HA** 
+              
+              Protect data from              Ensure continuous data               Ensure data replication and 
+              accidental deletion,           and app availability                 app recoverability with minimal 
+              corruption or other            in case of zone failure.             downtime in case of region failure.
+              unintended loss.            
+              
+              
+
+ 
+
+
+
+
 
 https://youtu.be/ghdleRvGExg
 
