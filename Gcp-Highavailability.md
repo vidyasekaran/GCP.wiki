@@ -98,7 +98,8 @@ Backing Agent for Sap hana
    https://cloud.google.com/sql/docs/mysql/high-availability#normal    
 
   https://cloud.google.com/sql/docs/mysql/configure-ha
-       
+
+https://cloud.google.com/sql/docs/mysql/replication#cross-region-read-replicas
 
 **CloudSpanner**-   MultiZone/Region Cloud Spanner                                    
 
