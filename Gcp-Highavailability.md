@@ -14,25 +14,24 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
               
               ---------------------------------- Complexity / Cost ---------------------------------------->
 
-Protect IAAS Workload
+                                               Protect IAAS Workload
 
------------------------------------------------------------------------------------------------------
                      Compute                   |        Storage             |  App
------------------------------------------------------------------------------------------------------
+
   HA            Regional MIG                   | Regional Persistent Disk   |
                 Regional GKE Cluster           | Regional GCS Bucket        |
                                                |                            |
--------------------------------------------------------------------------------------------------------
+
   Backup        VM machine images              | Persistent Disk Snapshot   | Persistent disk app - 
                 Anthos data protection for     | Persistent Disk Clone      | Consistent Snapshot - hooks
                 GKE Cluster                    | FileStore backup           | SAP Certified cloud storage
                                                | GCS Object Versioning      | Backing Agent for Sap hana
--------------------------------------------------------------------------------------------------------
+
   DR           Deployment Manager              | Geo Redundant Cloud        |
                                                | Storage                    |
                                                |                            |
                                                |                            |
---------------------------------------------------------------------------------------------------------
+
 
 
 https://youtu.be/ghdleRvGExg
