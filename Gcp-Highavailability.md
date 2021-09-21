@@ -101,7 +101,9 @@ Backing Agent for Sap hana
 
 https://cloud.google.com/sql/docs/mysql/replication#cross-region-read-replicas
 
-**CloudSpanner**-   MultiZone/Region Cloud Spanner                                    
+**CloudSpanner**-   MultiZone/Region Cloud Spanner   
+
+https://cloud.google.com/blog/topics/developers-practitioners/demystifying-cloud-spanner-multi-region-configurations                               
 
 **CloudBigTable**-  Cloud bigtable multizone/region replication
 
