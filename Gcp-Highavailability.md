@@ -1,4 +1,4 @@
-**High Availability and Data Protection on Google Cloud**
+High Availability and Data Protection on Google Cloud
 
 https://www.youtube.com/watch?v=VG5LV-ad2I0
 
