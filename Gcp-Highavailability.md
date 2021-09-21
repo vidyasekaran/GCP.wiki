@@ -12,11 +12,11 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
               unintended loss.            
               
               
-              ---------------------------------- **Complexity / Cost**  ---------------------------------------->
+              ---------------------------------- Complexity / Cost ---------------------------------------->
 
 **Protect IAAS Workload**
 
-                     **Compute                 |        Storage             |  App**
+                     Compute                 |        Storage             |  App
 -----------------------------------------------------------------------------------------------------
 **HA **         Regional MIG                   | Regional Persistent Disk   |
                 Regional GKE Cluster           | Regional GCS Bucket        |
