@@ -74,21 +74,23 @@ Backing Agent for Sap hana
 
 # Protect PAAS Workload
 
-                 ### HA/DR                         
+### HA/DR                         
 
-CloudSQL -       CloudSQL HA                     
-CloudSpanner -   MultiZone/Region Cloud Spanner                                    
-CloudBigTable -  Cloud bigtable multizone/region 
-                 replication                        
-Google BigQuery - Bigquery regional instances       
+**CloudSQL **-       CloudSQL HA                     
+**CloudSpanner **-   MultiZone/Region Cloud Spanner                                    
+**CloudBigTable **-  Cloud bigtable multizone/region replication
+**Google BigQuery** - Bigquery regional instances       
 
 
-## Backup
+### Backup
 
-CloudSQL - CloudSQL(Mysql,postgres,sqlserver automated backups),CloudSQL Import/Export,Pointintime recovery
-CloudSpanner - Cloud Spanner Backups, Cloud Spanner Exports 
-CloudBigTable - Cloud Bigtable managed backups, cloud bigtable exports
-Google BigQuery - BiqQuery cross region dataset copy
+**CloudSQL -** CloudSQL(Mysql,postgres,sqlserver automated backups),CloudSQL Import/Export,Pointintime recovery
+
+**CloudSpanner - **Cloud Spanner Backups, Cloud Spanner Exports 
+
+**CloudBigTable - **Cloud Bigtable managed backups, cloud bigtable exports
+
+**Google BigQuery -** BiqQuery cross region dataset copy
 
 ------------------------------------------
 
