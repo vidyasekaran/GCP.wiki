@@ -17,7 +17,8 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
                                               
 # Protect IAAS Workload
  
-### Compute                  
+### Compute
+------------                  
 
 **HA**                               
   
@@ -35,6 +36,7 @@ Deployment Manager
                                                                     
                                                                            
 ### Storage            
+------------
 
 **HA**  
              
@@ -56,6 +58,7 @@ Geo Redundant Cloud Storage
 
 
 ### App
+--------
 
 **Backup**        
 
