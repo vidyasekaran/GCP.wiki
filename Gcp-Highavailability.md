@@ -4,7 +4,7 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
 
               Implement biz continuity aligned to the needs of your business
 
-              **Backup**                     **Cross Zone HA**                  **Cross Region HA** 
+               Backup                        Cross Zone HA                        Cross Region HA 
               
               Protect data from              Ensure continuous data               Ensure data replication and 
               accidental deletion,           and app availability                 app recoverability with minimal 
