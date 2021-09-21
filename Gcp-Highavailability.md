@@ -29,38 +29,39 @@ Regional GKE Cluster
 VM machine images                                            
 Anthos data protection for GKE Cluster                               
                                                    
-**DR **          
+**DR**          
 
 Deployment Manager                      
                                                                     
                                                                            
-                                                                           
 **Storage**            
 
-HA               Regional Persistent Disk  
-                 Regional GCS Bucket
+HA               
+Regional Persistent Disk  
+Regional GCS Bucket
 
 
 Backup
 
-                 Persistent Disk Snapshot
-                 Persistent Disk Clone 
-                 FileStore backup
-                 GCS Object Versioning
+Persistent Disk Snapshot
+Persistent Disk Clone 
+FileStore backup
+GCS Object Versioning
 
 
- DR
-                 Geo Redundant Cloud Storage   
+**DR**
 
+Geo Redundant Cloud Storage   
 
 
 **App**
 
-  Backup         
-                  Persistent disk app -
-                  Consistent Snapshot - hooks
-                  SAP Certified cloud storage
-                  Backing Agent for Sap hana
+**Backup **        
+
+Persistent disk app -
+Consistent Snapshot - hooks
+SAP Certified cloud storage
+Backing Agent for Sap hana
 
 https://youtu.be/ghdleRvGExg
 
