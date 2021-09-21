@@ -16,6 +16,9 @@ https://www.youtube.com/watch?v=VG5LV-ad2I0
 
                                               
 # Protect IAAS Workload
+
+Compute Engine offers several types of storage options for your instances. Each of the following storage options has unique price and performance characteristics:
+
  
 ### Compute
 ------------                  
@@ -40,8 +43,23 @@ Deployment Manager
 
 **HA**  
              
-Regional Persistent Disk  
-Regional GCS Bucket
+**Regional Persistent Disk** (https://cloud.google.com/compute/docs/disks#repds)
+ 
+ Regional persistent disks provide durable storage and replication of data between two zones in the same region.
+If you are designing robust systems or high availability services on Compute Engine, use regional persistent disks combined with other best practices such as backing up your data using snapshots. Regional persistent disks are also designed to work with regional managed instance groups.
+
+
+**Regional GCS Bucket**
+
+https://cloud.google.com/storage/
+
+Standard Storage: Good for “hot” data that’s accessed frequently, including websites, streaming videos, and mobile apps.
+
+Nearline Storage: Low cost. Good for data that can be stored for at least 30 days, including data backup and long-tail multimedia content.
+
+Coldline Storage: Very low cost. Good for data that can be stored for at least 90 days, including disaster recovery.
+
+Archive Storage: Lowest cost. Good for data that can be stored for at least 365 days, including regulatory archives.
 
 
 **Backup**
