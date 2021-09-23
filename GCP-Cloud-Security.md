@@ -132,3 +132,23 @@ get access.
 From on prem (LDAP/Active Directory) you want to migrate your user to Google cloud Identity provider you can use GCDS. 
 
 https://tools.google.com/dipage/dirsync/thankyou.html
+
+
+### SAML
+
+Security assertion markup language
+
+Google Authentication
+ 
+- Credential stored at google server
+- Password, user info, etc
+- Google behaves like service provider + identity provider
+
+SAML - SSO Based authentication
+
+ -- use our organization or some 3rd party as identity provider
+ -- Google as service provider
+
+You can configure  SAML in  Google Admin by providing 
+3rd party Identity provider 
+
