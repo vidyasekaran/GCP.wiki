@@ -225,3 +225,15 @@ very_unlikely, unlikely, possible, likely, very_likely
 
 
 ### Data Encryption at Rest
+
+-Encryption 
+ - 
+
+
+**Google-managed encryption keys**
+**Customer-managed encryption keys**
+**Customer-supplied encryption keys**
+**Object Lifecycle policy for cloud storage object**
+**Secrets Manager**
+**Application Secrets**
+**App Secrets inside Cloud Functions**
