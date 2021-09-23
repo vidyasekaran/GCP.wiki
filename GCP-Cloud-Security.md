@@ -76,19 +76,55 @@ Google Workspace  = Paid Apps + Cloud Identity Domain.
 5. Cloud Identity domain - For multiple users same like  Google Workspace but without its applications. We get a verified domain (example.com). 
 Complete user management in example.com. 
 
+### Cloud Identity domain 
+
 Subscription =   Free/ Paid (14 days free) - 
 
 admin = admin.google.com (for user management)
 
 You can create your cloud identity domain from here - https://gsuite.google.com/signup/gcpidentity/welcome
 
-Buy domain from https://www.znetlive.com/
+Buy domain from https://www.znetlive.com/   or  https://domains.google/
+
+Once you added  TXT Record in your domain www.znetlive.com you can check domain status @ https://www.whatsmydns.net/
+
+Once our domain is reflected in all countries  we can now Verify it  in admin.google.com after which you can create all users and manage it.
+Complete admin of this Google Admin, related to managment of users,apps, billing and attaching this identity with google cloud.
+
+Now we have successfully setup our cloud identity domain account
+and we have attached this domain account with our Google cloud platform.
+Let us now explore the google admin console and see about 
+what are the features being offered which eventually we are going to 
+use for our google cloud platform.
+
+You can add an user and add permission, some account level setting,
+some security level setting and some reports,
+
+Directory --> Users, Groups, Org units, Directory settings
+
+Devices --> Chrome, Mobile & endpoints , networks
+
+Apps --> 
+
+Security - passwd mgmt, setup strong password, single sign on setup
+
+Reorting - reports, audit, email log seach
+
+billing - u can add and use different google apps.
+
+Account - whole account level setup
+
+You can create multiple organizational unit under root and have multiple users under each of it.
+
+You can create multiple organizational unit under root and have multiple
+users under each of it.
+
+Create Group to manage multiple users as a one entity
+
+You can create users and create a group and add users to the group from google admin.
+Now in Google console under Iam you can add user and roles permission or
+add group(group email ) and add roles/permissions so all users in the group
+get access. 
 
 
 
-
-
-
-
-
-5. 
