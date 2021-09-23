@@ -324,3 +324,14 @@ Transfer Appliance
                                    image, virtual disk, cold storage file (snapshot with dependent library),
  
 
+**Database Backup**
+
+If your database is at on-premise or Other public cloud
+
+For each vendor, method to export data varies
+
+   Upload to GCS
+   Import data to Database Instance
+   Cloud SQL instance – Inside GCP
+   on-demand backup
+   Scheduled backup
