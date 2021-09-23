@@ -218,3 +218,7 @@ very_unlikely, unlikely, possible, likely, very_likely
 **Create DLP Template to analyze words**
 
 **Create Job for Inspection** - analyze words as per template and store it in Biq Query, you have multiple options here
+
+**Create DLP Template to deidentify words**
+
+**Create job to deidentify words**
