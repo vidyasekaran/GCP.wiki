@@ -255,7 +255,7 @@ CiperText  -->Key2 -->Decryption Algorithm --> PlainText
 Symmetric Key Encryption - same keys
 Asymmetric Key Encryption - different keys
 
-When Encryption
+**When Encryption**
 
 Data at Rest - stored in DB
 
@@ -264,4 +264,16 @@ Data in motion - Data transfer from one network to another
 
 Data in use   - Data situated in RAM.
                        Memory Store, In memory data processing
+
+
+**What are the things need to encrypt**
+
+-Data
+
+-Keys (Envelope Encryption)
+
+
+Client Side (Encryption occur before data is sent to cloud storage)
+
+Server Side (Encryption that occurs after google cloud receives your data)
      
