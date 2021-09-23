@@ -4,6 +4,8 @@ Course PDF Reference - file:///C:/Users/shant/Downloads/GCP-pse.pdf
 
 https://cloud.google.com/certification/guides/cloud-security-engineer/
 
+**GCP Security references**
+https://ethoughts.medium.com/gcp-security-architecture-whitepaper-da19fc9b4ba2
 
 **Udemy Course**
 
