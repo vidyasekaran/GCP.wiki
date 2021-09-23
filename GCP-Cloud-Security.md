@@ -296,4 +296,5 @@ Server Side (Encryption that occurs after google cloud receives your data)
 Google-managed encryption keys
 Customer-managed encryption keys
 Customer-supplied encryption keys
-     
+
+# 4. Managing operations within a cloud solution environment
