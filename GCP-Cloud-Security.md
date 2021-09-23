@@ -245,3 +245,23 @@ Persistent Disk,
 SSD (wont work in isolation; need VM),
 File Server, 
 Database file
+
+
+**Encryption/Decryption**
+
+PlainText  --->Key1 --> Encryption Algorithm --> CiperText
+CiperText  -->Key2 -->Decryption Algorithm --> PlainText
+
+Symmetric Key Encryption - same keys
+Asymmetric Key Encryption - different keys
+
+When Encryption
+
+Data at Rest - stored in DB
+
+Data in motion - Data transfer from one network to another
+                           Within GCP or Outside of GCP
+
+Data in use   - Data situated in RAM.
+                       Memory Store, In memory data processing
+     
