@@ -215,6 +215,6 @@ likelihood_unspecified - default value; same as possible
 very_unlikely, unlikely, possible, likely, very_likely
 
 
-**Create DLP Template**
+**Create DLP Template to analyze words**
 
-**Create Job for Inspection**
+**Create Job for Inspection** - analyze words as per template and store it in Biq Query, you have multiple options here
