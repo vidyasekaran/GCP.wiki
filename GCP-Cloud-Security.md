@@ -276,4 +276,12 @@ Data in use   - Data situated in RAM.
 Client Side (Encryption occur before data is sent to cloud storage)
 
 Server Side (Encryption that occurs after google cloud receives your data)
+
+
+** Manage encryption keys on Google Cloud.**
+
+ 3 ways of managing keys
+ Google-managed encryption keys
+ Customer-managed encryption keys
+ Customer-supplied encryption keys
      
