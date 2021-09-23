@@ -237,3 +237,11 @@ very_unlikely, unlikely, possible, likely, very_likely
 **Secrets Manager**
 **Application Secrets**
 **App Secrets inside Cloud Functions**
+
+**In GCP Data is stored in **
+
+GCS, 
+Persistent Disk, 
+SSD (wont work in isolation; need VM),
+File Server, 
+Database file
