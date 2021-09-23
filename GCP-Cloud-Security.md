@@ -182,3 +182,36 @@ What to do with this data
 Google has more than 128 built in type to identify and deidentication of data
 
 
+Templates - config which define for inspection of jobs and deidentification of jobs
+
+once template defined, can be reused for other jobs
+
+
+                                                Templates Types
+                                                          |
+                                                          |
+                        -------------------------------------------------
+                        |                                                                    |
+           Identification:                                             De-identification
+           Find Sensitive Data                                  Remove Sensitive Data
+
+
+**INFOTYPES**
+
+what to scan for like credit card, ssn, age
+
+Types of InfoTypes  -  Built in  -- SSN, EMAIL_ADDRESS
+                                                -- Such Types of 120 built-in infotype defined
+
+                        Stored -- Custom Infotype, Based on fixed words, Regular expression,custom dictionary      
+
+
+
+Match likelihood  - how much confidence DLP has 
+
+likelihood_unspecified - default value; same as possible
+very_unlikely, unlikely, possible, likely, very_likely
+
+
+
+
