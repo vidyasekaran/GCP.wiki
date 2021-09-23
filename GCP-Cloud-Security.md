@@ -127,4 +127,6 @@ add group(group email ) and add roles/permissions so all users in the group
 get access. 
 
 
+### GCDS (Google Cloud Directory Sync)
 
+From on prem (LDAP/Active Directory) you want to migrate your user to Google cloud you can use GCDS. 
