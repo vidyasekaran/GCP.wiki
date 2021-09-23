@@ -298,3 +298,29 @@ Customer-managed encryption keys
 Customer-supplied encryption keys
 
 # 4. Managing operations within a cloud solution environment
+
+RTO – Recovery Time objective - Maximum time for which system can be down
+RPO - Recovery Point objective - Maximum time for which organization can tolerate Dataloss
+
+**Data backup**
+
+**Data at On-Premises**
+
+Cloud Storage
+Cloud Interconnect
+Transfer Services
+Transfer Appliance
+
+
+**Data at Public Cloud**
+
+**Storage Transfer Service**  (From different cloud or online service or from one gcp bucket to another gcp bucket you can transfer data to GCP)
+     Support for Amazon S3, Azure Storage to Google Cloud Storage
+
+  a. from within gcp one bucket to another - Use object lifecycle rule to move the data from one tier to another
+
+  b. Persistent Disk / VM backup - Take a snapshot 
+                                 - Build custom image by creating image from disk, another snapshot, 
+                                   image, virtual disk, cold storage file (snapshot with dependent library),
+ 
+
