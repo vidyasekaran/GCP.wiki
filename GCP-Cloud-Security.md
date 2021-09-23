@@ -61,14 +61,28 @@ Different identities to connect to google cloud are
 
 3. Service Account 
 
-4. Cloud Identity domain
 
-5. Google Workspace (Gsuite - old name) - For Multiple Users, Organizations. Its a collection of cloud computing, productivity and collaboration tools, software and products developed and marketed by Google. Google Workspace consists of Gmail, Contacts, Calendar, Meet and Chat for communication; Currents for employee engagement; Drive for storage; and the Google Docs suite for content creation. An Admin Panel is provided for managing users and services.
+
+4. Google Workspace (Gsuite - old name) - For Multiple Users, Organizations. Its a collection of cloud computing, productivity and collaboration tools, software and products developed and marketed by Google. Google Workspace consists of Gmail, Contacts, Calendar, Meet and Chat for communication; Currents for employee engagement; Drive for storage; and the Google Docs suite for content creation. Its a paid subscription for all apps. An Admin Panel is provided for managing users and services.
 https://admin.google.com
 
 Google Workspace (G Suite) tutorial - Adding Users and Changing Details | G suite Productivity
 
 https://www.youtube.com/watch?v=89yq-j37qAo
+
+Google Workspace  = Paid Apps + Cloud Identity Domain.
+
+
+5. Cloud Identity domain - For multiple users same like  Google Workspace but without its applications. We get a verified domain (example.com). 
+Complete user management in example.com. 
+
+Subscription =   Free/ Paid (14 days free) - 
+
+admin = admin.google.com (for user management)
+
+You can create your cloud identity domain from here - https://gsuite.google.com/signup/gcpidentity/welcome
+
+Buy domain from https://www.znetlive.com/
 
 
 
