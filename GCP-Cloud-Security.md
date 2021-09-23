@@ -53,6 +53,8 @@ Cloud Storage
 
 # Cloud Identity 
 
+# 1. Configuring access within a cloud solution environment
+
 Cloud Identity is an Identity as a Service (IDaas) solution that centrally manages users and groups.
 
 Different identities to connect to google cloud are
@@ -154,6 +156,15 @@ SAML - SSO Based authentication
 You can configure  SAML in  Google Admin by providing 
 3rd party Identity provider 
 
+
+
+
+
+# 2. Configuring network security
+
+
+
+# 3. Ensuring data protection
 
 Data Loss Prevention API (DLP)
 
