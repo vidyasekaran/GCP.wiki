@@ -152,3 +152,33 @@ SAML - SSO Based authentication
 You can configure  SAML in  Google Admin by providing 
 3rd party Identity provider 
 
+
+Data Loss Prevention API (DLP)
+
+Fully managed service designed to help you discover, classify 
+and protect your most sensitive data.
+
+PII data
+
+-- person's name, credit card number, ssn
+
+Apply API on Cloud Storage, Big Query data
+
+DLP work upon free from text, structured and unstructered data(image)
+
+What to do with this data
+
+--> Identify sensitive data
+
+--> De- identify data
+       --> masking and Encryption
+      --> Redacation - remove sensitive data
+      --> Replacement - replace with some tokens(like info_type)
+      --> Masking - Replace one/more character with some other char
+      --> Encryption - Encrypt Sensitive data
+
+--> Re-identify (incase want to recover original data)
+
+Google has more than 128 built in type to identify and deidentication of data
+
+
