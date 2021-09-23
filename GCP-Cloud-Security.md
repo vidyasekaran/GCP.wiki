@@ -222,3 +222,6 @@ very_unlikely, unlikely, possible, likely, very_likely
 **Create DLP Template to deidentify words**
 
 **Create job to deidentify words**
+
+
+### Data Encryption at Rest
