@@ -1,5 +1,7 @@
 **Professional Cloud Security Engineer**
 
+Course PDF Reference - file:///C:/Users/shant/Downloads/GCP-pse.pdf
+
 https://cloud.google.com/certification/guides/cloud-security-engineer/
 
 
@@ -213,5 +215,6 @@ likelihood_unspecified - default value; same as possible
 very_unlikely, unlikely, possible, likely, very_likely
 
 
+**Create DLP Template**
 
-
+**Create Job for Inspection**
