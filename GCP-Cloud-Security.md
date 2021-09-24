@@ -187,7 +187,22 @@ Auto - with auto default vpc can be created. fixed subnetwork ranges per region.
 Custom - No subnets automatically created. Subnets created manually. custom ip allocation. not necessary to create VPC in each region.
 
 
+**Firewall rules**
 
+  Trust nothing by default
+
+  Some default rule:
+     Allow all outgoing traffic - egress
+     Allow all incoming traffic - ingress
+
+Common port/protocol
+
+ 22 - ssh, 3389 - rdp
+
+ icmp - ping
+
+ 80 - HTTP/HTTPS
+    
 
 
 
