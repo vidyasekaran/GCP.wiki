@@ -204,12 +204,16 @@ Use strict internal SLOs.
 Use error budgets to manage development velocity.
 
 # Build observability into your infrastructure and applications 
+https://cloud.google.com/architecture/framework/reliability/observability-infrastructure-applications
 
 Observability includes monitoring, logging, tracing, profiling, debugging, and similar systems.
 
 # Design for scale and high availability 
 
 ### Create redundancy for higher availability
+
+https://cloud.google.com/architecture/framework/reliability/design-scale-high-availability
+
 
 The following examples provide for redundancy and might be part of your system architecture:
 
@@ -298,3 +302,51 @@ Design the application to degrade gracefully under overload. Serve partial respo
 Establish a data-driven process for capacity planning, and use load tests and traffic forecasts to determine when to provision resources.
 
 Establish disaster recovery procedures and test them periodically.
+
+# Create reliable operational processes and tools 
+
+https://cloud.google.com/architecture/framework/reliability/create-operational-processes-tools
+
+**Implement progressive rollouts with canary testing**
+
+**Spread out traffic for timed promotions and launches**
+
+**Automate build, test, and deployment**
+
+**Defend against operator error**
+
+**Test failure recovery**
+
+**Conduct disaster recovery tests**
+
+**Practice chaos engineering**
+
+# Build efficient alerts
+
+
+# Optimize the alert delay
+
+There's a balance between alerts that are sent too soon that stress the operations team and alerts that are too late and cause long service outages. Tune the alert delay before the monitoring system notifies humans of a problem to minimize time to detect, while maximizing signal versus noise. Use the error budget consumption rate to derive the optimal alert configuration.
+
+# Alert on symptoms rather than causes
+
+Trigger alerts based on the direct impact to user experience. Noncompliance with global or per-customer SLOs indicates a direct impact. Don't alert on every possible root cause of a failure, especially when the impact is limited to a single replica. A well-designed distributed system recovers seamlessly from single-replica failures.
+
+
+# Build a collaborative incident management process
+
+Incident management overview
+
+Assign clear service ownership
+
+Reduce mean time to detect (MTTD) with well tuned alerts
+
+Reduce mean time to mitigate (MTTM) with incident management plans and training
+
+
+Design dashboard layouts and content to minimize MTTM
+
+Use blameless postmortems to learn from outages and prevent recurrences
+
+Incident management plan example
+
