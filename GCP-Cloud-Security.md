@@ -627,4 +627,96 @@ Firewall @ Google Cloud is within a subnetwork
 VM #1  ---- Firewall rules  ----- VM #3
 
 
-Start from 15:16
+# Attaching firewall rules to VMS 
+
+Tags and Service acounts 
+
+Use Service accounts to apply firewall rule
+
+Tags : An instance admin may add/remove firewall tags as needed. While an instance
+admin cannot define firewall rules, some org require further restrictions. (NOT ACL)
+
+Service A/c - An instance admin requires a specific IAM permissioon on the service account in
+order to be able to create VM instances with tha service account.
+
+Service account firewall rule :  ties a firewall rule to a specific service account. thus restricting who
+may use specific firewall rules and the application of those rules.
+
+
+Firewall rule ---rule applied to service account --> Service account -->service account compute identiry --> compute instance
+
+
+# VPC Service controls (Securing the connectivity/ Network - network level acccess control) 
+
+
+Define a security perimeter with VPC Service controls - Define security perimeters around sensitive
+data in google cloud platform services.
+
+VPC Service controls allows customer to address threats such as data theft accidental data loss
+and excessive access to data stored in GCP using multi tenant services it enables client to control
+what entities can access and what in order to reduce both intentionally and unintentionally
+losess.
+
+VPC Service control addreses the issue of protecting data ingress and egress of gcp 
+which are accessed via api's. this is efficient in masking all your services away from 
+external network , it is enabled by Service perimeter which creates a security bounding a 
+boundary around your gcp resources and you can configure these service parameter 
+to control communication from your vms to your gcp service api 
+
+**VPC Service control feature**
+
+Control VM to service and service to service paths.
+
+Ingress: Prevent access from the unauthorized networks.
+
+Egress : prevent copying of data to unauthorized GCP projects.
+
+Project level granualarity.
+
+
+
+Mitigate data exfiltration risks
+
+Privately access GCP services from on-premises
+
+Enforce context aware access from the internet
+
+Centrally manage security policies
+
+
+
+# Identity aware proxy (Network security - application level access control)
+
+- For customers running apps on GCP, they can now add access controls to those
+applications based on an end users identity.
+
+- allow you to shift access controls from the network perimeter to individual 
+devices and users.
+
+-Identity-Aware proxy enabes a central, manageable layer where authorizations checks
+can be applied.
+
+
+# Cloud Armour : DDOS  protect & WAF
+
+cloud armour is nothing but your protection against those ddos and WAF
+protection, it is delivered at google's edge network and block
+all the atacks so obviously the 1st level of trust is by your load balancers
+so cloud armour is extra protection to guard against layer 7 application
+and access control some of the back end traffic that comes from
+ip and 
+
+Defense against L3/L3 volumetric and protocol DDOS attacks
+
+1st level of 
+
+HTTPS -->  HTTP LOAD BALANCER  --> CLOUD ARMOUR [ip allow/deny, Geo, WAF, custom rules (L3- L7)]
+--------------------------------------------------------------
+                                          |
+                                          |
+                                          |
+                    ------------------------------------
+              App instance        App instance    App instance  
+    [Firewalls shoud be configured to only allow traffic from HTTPS LB, no direct internet traffice]
+
+
