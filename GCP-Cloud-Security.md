@@ -449,7 +449,9 @@ d. helps you prevent unwanted traffic from consuming resources or entering your 
 **Features**
 
 IP-based and geo based acess control
+
 Adaptive Protection
+
 Pre configured web application firewall rules
 
 
