@@ -17,6 +17,7 @@ This Google Cloud architecture framework helps you evaluate the advantages and d
 
 ### Security, privacy, and compliance
 
+
 ### Reliability
 
 ### Performance and cost optimization
@@ -160,6 +161,38 @@ Components that self-heal where possible, and code that includes instrumentation
 Operational procedures that run the service with minimal manual work and cognitive load on operators, and that let you rapidly mitigate failures.
 
 # In this Architecture Framework category, you learn how to do the following:
+
+# Security, privacy, and compliance
+
+https://cloud.google.com/architecture/framework/security-privacy-compliance
+
+This section of the architecture framework discusses how to plan your security controls, approach privacy, and how to work with Google Cloud compliance levels.
+
+Strategies
+
+Use these strategies to help achieve security, privacy, and compliance.
+
+Implement least privilege with identity and authorization controls. Use centralized identity management to implement the principle of least privilege and to set appropriate authorization levels and access policies.
+
+Build a layered security approach. Implement security at each level in your application and infrastructure, applying a defence-in-depth approach. Use the features in each product to limit access. Use encryption.
+
+Automate deployment of sensitive tasks. Take humans out of the workstream by automating deployment and other admin tasks.
+
+Implement security monitoring. Use automated tools to monitor your application and infrastructure. Use automated scanning in your continuous integration and continuous deployment (CI/CD) pipelines, to scan your infrastructure for vulnerabilities and to detect security incidents.
+
+Three control areas focus on mitigating risk:
+
+Technical controls refer to the features and technologies that you use to protect your environment. These include native cloud security controls, such as firewalls and enabling logging, and can also encompass third-party tools and vendors to reinforce or support your security strategy.
+
+**Contractual protections refer to the legal commitments made by the cloud vendor around Google Cloud services.**
+
+**Third-party verifications or attestations refer to having a third party audit the cloud provider to ensure that the provider meets compliance requirements. For example, Google was audited by a third party for ISO 27017 compliance.**
+
+**You need to assess all three control areas to mitigate risk when you adopt new public cloud services.**
+
+
+
+
 
 ### Reliability principles 
 
