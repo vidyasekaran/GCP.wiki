@@ -457,5 +457,25 @@ Pre configured web application firewall rules
 
 **GCP identity and access management**
 
+Identity and access management (IAM) lets adminstrators authorize who
+can take action on a specific resources.
+
+How it works
+
+1. With IAM, you manage access control by defining 
+who (identity) has what access (role) for which resource.
+
+2. Permissions are grouped into roles, and roles are granted to authenticated members.
+
+3. When an authenticated member attempts to access
+a resource. IAM checks the resource's policy to determine
+whether the action is permitted or not.
+
+4. Only if the actions are premitted then it lets the user
+access the resources.
+
+
+
+
 **Gcp Security best practices**
 
