@@ -400,3 +400,39 @@ For each vendor, method to export data varies
    Cloud SQL instance – Inside GCP
    on-demand backup
    Scheduled backup
+
+
+
+-----------------
+
+# From Youtube- Edureka 
+https://www.youtube.com/watch?v=UaQf4Uw7iO4&list=RDCMUCkw4JCwteGrDHIsyIIKo4tQ&start_radio=1
+
+
+**Security command center** - is an intelligent risk dashboard and analytics system for 
+surfacing, understanding, and remediating google cloud security and data risks across
+an organization.
+
+Security command center provides a single, centralized dashboad so you can:
+
+View/monitor an inventory of your cloud assets.
+Scan storage systems for the sensitive data.
+Detect common web vulnerabilities and anamalous behaviour.
+Review the access rights to the critical or important resources in your org
+follow the recommended actions to resolve the vulnerabilities present.
+
+Features
+
+1. Gain centralized visibility and control.
+2. Fix misconfigurations and compliance violations
+3. Threat detection
+4. Threat Prevention
+5. Sensitive data identification
+
+
+**Cloud Armor**
+
+**GCP identity and access management**
+
+**Gcp Security best practices**
+
