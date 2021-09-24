@@ -191,6 +191,117 @@ Technical controls refer to the features and technologies that you use to protec
 **You need to assess all three control areas to mitigate risk when you adopt new public cloud services.**
 
 
+**Manage authentication and authorization**
+
+**Grant appropriate roles**
+
+A role is a collection of permissions applied to a user. Permissions determine what actions are allowed on a resource and usually correspond with REST methods. For example, a user or a group of users can be granted the compute admin role which allows them to view and edit Compute Engine instances.
+
+
+**Understand when to use service accounts**
+
+A service account is a special Google account that belongs to your application or a virtual machine (VM), instead of to an individual end user. Your application uses the service account to call the Google API of a service, so that the users aren't directly involved.
+
+**Use Organization Policy Service**
+
+IAM focuses on who, and lets the administrator authorize who can take action on specific resources based on permissions. Organization Policy Service focuses on what, and lets the administrator set restrictions on specific resources to determine how they can be configured.
+
+**Use Cloud Asset Inventory**
+
+This service provides an organization-wide snapshot of your inventory for a wide variety of Google Cloud resources and policies with a single API call. Automation tools can then use the snapshot for monitoring or policy enforcement, or archived for compliance auditing. If you want to analyze changes to the assets, asset inventory also supports exporting metadata history.
+
+**Use Policy Intelligence**
+
+The recommender, troubleshooter, and validator tools provide helpful recommendations for IAM role assignment, monitor and prevent overly permissive IAM policies, and assist with troubleshooting access control related issues.
+
+
+**Auditing**
+
+Use Cloud Audit Logs to regularly audit changes to your IAM policy.
+
+Export audit logs to Cloud Storage to store your logs for long periods of time.
+
+Audit who has the ability to change your IAM policies on your projects.
+
+Restrict access to logs using logging roles.
+
+Apply the same access policies to the Google Cloud resource that you use to export logs as applied to the logs viewer.
+
+Use Cloud Audit Logs to regularly audit access to service account keys.
+
+**Key services**
+
+IAM authorizes who can access and take action on specific Google Cloud resources, and gives you full control and visibility to centrally manage Google Cloud resources.
+
+BeyondCorp Enterprise provides a zero-trust solution that enables an organization's workforce to access web applications securely from anywhere and without the need for VPN, while reducing the threats of malware, phishing, and data loss.
+
+Cloud Asset Inventory provides inventory services based on a time series database. This database keeps a five week history of Google Cloud asset metadata. The service allows you to export all asset metadata at a certain timestamp or export event change history during a timeframe.
+
+Cloud Audit Logs answers the questions of "who did what, where, and when?" within your Google Cloud resources.
+
+
+# Implement compute security controls
+
+**Private IPs**
+
+You can disable External IP access to your production VMs using organization policies. You can deploy private clusters with Private IPs within GKE to limit possible network attacks. You can also define network policy to manage pod-to-pod communication in the cluste
+
+**Compute instance usage**
+
+It's also important to know who can spin up instances and access control using IAM because you can incur significant cost if there is a break-in. Google Cloud lets you define custom quotas on projects to limit such activity. VPC Service Controls can help remediate this, for details, see the section on network security.
+
+**Compute OS images**
+
+Google provides you with curated OS images that are maintained and patched regularly. Although you can bring your own custom images and run them on Compute Engine, you still have to patch, update, and maintain them. Google Cloud regularly updates new vulnerabilities found through security bulletins and provides remediation to fix vulnerabilities for existing deployments.
+
+**GKE and Docker**
+
+App Engine flexible runs application instances within Docker containers, letting you run any runtime. You can also enable SSH access to the underlying instances, we do not recommend this unless you have a valid business use case.
+
+Cloud Audit Logs is enabled for GKE, letting you automatically capture all activities with your cluster and monitor for any suspicious activity.
+
+To provide infrastructure security for your cluster, GKE provides the ability to use IAM with role-based access control (RBAC) to manage access to your cluster and namespaces.
+
+We recommend that you enable node auto-upgrade to have Google update your cluster nodes with the latest patch. Google manages GKE masters, and they are automatically updated and patched regularly. In addition, use Google-curated container-optimized images for your deployment. These are also regularly patched and updated by Google.
+
+GKE Sandbox is a good candidate for deploying multi-tenant applications that need an extra layer of security and isolation from their host kernel.
+
+# Design questions
+
+How do you manage security of your computing nodes?
+
+Do you need host-based protection?
+
+Do you maintain curated hardened images?
+
+How do you control who can create or delete compute nodes in your production environment?
+
+How frequently do you audit compute creation and deletion.
+
+Do you perform security testing on your deployments in a sandboxed environment? How frequently do you perform and monitor these and update compatibility with the current version of deployment nodes?
+
+# Recommendations
+
+Isolate VM communication using service accounts when possible.
+
+Disable external IP addresses at organization level, unless explicitly required.
+
+Use Google-curated images.
+
+Track security bulletins for new vulnerabilities and remediate your instances.
+
+Use private master deployment when using GKE.
+
+Use Workload Identity to access control Cloud API access from your GKE clusters.
+
+Enable GKE node auto upgrade.
+
+
+
+# Runtime security
+
+GKE integrates with various partner solutions for runtime security to provide you with robust solutions to monitor and manage your deployment. All these solutions can be built to integrate with Security Command Center, providing you with a single pane of glass.
+
 
 
 
