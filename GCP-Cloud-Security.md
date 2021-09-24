@@ -615,8 +615,16 @@ and the policy inherited from its parent.
 #Set less permissive policies at org level and build stricter policies as you go 
 down the resource hierarchy
 
-Start from 15:16
-
     Dev                     Test                  Prod
 
 Resources
+
+
+Firewall @ DataCenter its between  subnets
+
+Firewall @ Google Cloud is within a subnetwork
+
+VM #1  ---- Firewall rules  ----- VM #3
+
+
+Start from 15:16
