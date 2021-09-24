@@ -485,3 +485,21 @@ Single access control interface -
 
 **Gcp Security best practices**
 
+Cloud Security - Shared Responsibility
+
+Platform Security - Google takes care of Platform security which is manage physical machines and datacenter, application and data it uses.
+
+Application Security - Users need to take care proper authentication, authorization and identification of users
+in their systems.
+
+Infra Security - both user and google has to take care of this.
+
+1. Apply Least Previlege Access Controls - assign minimum access to allow user to do their jobs.
+
+2. Manage Unrestricted traffic and firewalls - limit ip ranges to each firewall and only allow the network that need 
+access to those resources. we can assign targets to tags and service accounts at firewall level which will 
+allow traffic is it comes from specific tags and service accounts.
+
+3. ensure bucket names are unique - 
+
+4. Setup Google Cloud Organizational Structure - so that assigning permission to group reflects to all resources
