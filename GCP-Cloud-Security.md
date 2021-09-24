@@ -204,7 +204,25 @@ Common port/protocol
  80 - HTTP/HTTPS
     
 
+**Create Firewall Rule - SSH**
 
+You can create firewall rule to allow / deny traffic inside your VPC
+
+Allow incoming traffic to all instances in the network
+
+Source filter - ip ranges
+
+source ip/ranges - 0.0.0.0/0
+
+Second source filter - none (can be  IP ranges, Source tags, Service account)
+
+Protocols and Ports
+
+allow all
+
+specific protocols and ports
+
+tcp - 22
 
 
 # 3. Ensuring data protection
