@@ -503,3 +503,52 @@ allow traffic is it comes from specific tags and service accounts.
 3. ensure bucket names are unique - 
 
 4. Setup Google Cloud Organizational Structure - so that assigning permission to group reflects to all resources
+
+
+Google cloud security: Getting Started and Best Practices
+
+https://www.youtube.com/watch?v=2WdTU0f8QRg
+
+
+How Google Approaches Security
+
+Organizing your resources
+
+Identity and Access Management
+
+Network Security
+
+Operational Monitoring
+
+Data Security
+
+Zero Trust 
+
+
+# Google infrastructure security
+
+**Operational Security **
+
+     Intrusion Detection     |   Reducing Insider risk   | Safe Employee 				                                                                 devices and Credentials
+
+**Internet Communication**
+
+    Google Front end         |  Dos protection
+
+**Storage Services**
+
+    Encryption at rest         |  Deletion of Data
+
+**User Identity**
+
+    Authentication             |  Login Abuse Protection
+
+
+**Service Deployment**
+
+   Access Mgmt of end user data  | encryption of interservice communication |   Inter service access mgmt | Service identity, integrity, isolation
+
+**Hardware infra**
+
+   Secure boot stack and machine identity   |  H/w design and provenance  |  Security of Physical premises.
+
