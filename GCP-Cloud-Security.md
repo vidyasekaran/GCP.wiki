@@ -224,6 +224,10 @@ specific protocols and ports
 
 tcp - 22
 
+**DNSSEC**
+
+The Domain Name System Security Extensions (DNSSEC) is a feature of the Domain Name System (DNS) that authenticates responses to domain name lookups. It does not provide privacy protections for those lookups, but prevents attackers from manipulating or poisoning the responses to DNS requests.
+
 
 # 3. Ensuring data protection
 
