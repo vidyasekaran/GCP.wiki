@@ -720,3 +720,41 @@ HTTPS -->  HTTP LOAD BALANCER  --> CLOUD ARMOUR [ip allow/deny, Geo, WAF, custom
     [Firewalls shoud be configured to only allow traffic from HTTPS LB, no direct internet traffice]
 
 
+# Data monitoring
+
+Gcp data is encrypted at rest and in transit, we can manage security using security 
+encryption keys that are provided by google and also you can have your own
+managed encryption key 
+
+Cloud Data Loss Prevention - masks  your pii data into hash or stars and make your data
+more secure 
+
+Tip # Give access to your data based on least privilege principle
+eg. Data in storage buckets using signed urls.
+
+
+
+# Google Cloud Encryption in Transit
+
+
+https://www.youtube.com/watch?v=Dzju5aALHRQ
+https://cloud.google.com/security/encryption-in-transit
+
+Google front end encrypts traffice from user to Google and provides
+load balancing and DDOS attack prevention. 
+
+Google front ent protects your data using 
+
+1. authentication 
+
+2. integrity (data comes unaltered ).
+
+3. Encryption - any data sent to gcp is encrypted by default 
+from user to gcp using transport layer security. 
+
+
+Once your data is inside google what hapens?
+
+
+
+
