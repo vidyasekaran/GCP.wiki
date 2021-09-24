@@ -474,7 +474,13 @@ whether the action is permitted or not.
 4. Only if the actions are premitted then it lets the user
 access the resources.
 
+**Features**
 
+Smart access control - Recommeder
+
+Fine-grained control - applies at org level, folder, project and resource level
+
+Single access control interface - 
 
 
 **Gcp Security best practices**
