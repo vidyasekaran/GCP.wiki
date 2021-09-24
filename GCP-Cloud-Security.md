@@ -432,6 +432,27 @@ Features
 
 **Cloud Armor**
 
+Google Cloud Armor protects your applications and websites against denial of service and other web attacks.
+
+DDOS - A distributed denial-of-service (DDoS) attack is a malicious attempt to disrupt the normal traffic of a targeted server, service or network by overwhelming the target or its surrounding infrastructure with a flood of Internet traffic.
+
+How it works
+
+a. Armors DDOS protection is always-on inline, scaling to the capacity of Google's global network.
+
+b. it is able to instantly detect and reduce network attacks in order to allow only web formed requests through the load balancing proxies.
+
+c. Armors security policies eanble you to allow or deny access to your external HTTPS load balancer at google cloud edge.
+
+d. helps you prevent unwanted traffic from consuming resources or entering your VPC networks.
+
+**Features**
+
+IP-based and geo based acess control
+Adaptive Protection
+Pre configured web application firewall rules
+
+
 **GCP identity and access management**
 
 **Gcp Security best practices**
