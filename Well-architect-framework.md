@@ -208,3 +208,93 @@ Use error budgets to manage development velocity.
 Observability includes monitoring, logging, tracing, profiling, debugging, and similar systems.
 
 # Design for scale and high availability 
+
+### Create redundancy for higher availability
+
+The following examples provide for redundancy and might be part of your system architecture:
+
+Set up storage systems to replicate data across zones to permit failover.
+
+To enable disaster recovery if there's a regional outage, archive or replicate data to a remote region.
+
+To isolate failures in DNS registration to individual zones, use zonal DNS names for instances on the same network to access each other.
+
+
+If your service needs to run even when an entire region is down, design the service to use pools of compute resources spread across different regions.
+
+Use data replication across regions and automatic failover when a region goes down. Some Google Cloud services have multi-regional variants, such as BigQuery and Cloud Spanner. To be resilient against regional failures, use these multi-regional services in your design where possible.
+
+# Eliminate scalability bottlenecks
+
+Identify system components that can't grow beyond the resource limits of a single VM or a single zone. If possible, redesign these components to scale horizontally such as with sharding, or partitioning, across VMs or zones. To handle growth in traffic or usage, you add more shards. Use standard VM types that can be added automatically to handle increases in per-shard load.
+
+If you can't redesign the application, you can replace components with managed services that are designed to scale horizontally with no user action.
+
+# Degrade service levels gracefully when overloaded
+
+Design your services to tolerate overload. Services should detect overload and return lower quality responses to the user or partially drop traffic, not fail completely under overload.
+
+For example, a service can respond to user requests with static web pages and temporarily disable dynamic behavior that's more expensive to process. Or, the service can allow read-only operations and temporarily disable data updates.
+
+Operators should be notified to correct the error condition when a service degrades.
+
+# Prevent and mitigate traffic spikes
+
+Implement spike mitigation strategies on the server side such as throttling, queueing, load shedding or circuit breaking, graceful degradation, and prioritizing critical requests.
+
+Mitigation strategies on the client include client-side throttling and exponential backoff with jitter.
+
+# Sanitize and validate inputs
+
+To prevent erroneous, random, or malicious inputs that cause service outages or security breaches, sanitize and validate input parameters for APIs and operational tools.
+
+
+# Fail safe in a way that preserves function
+
+If there's a failure due to a problem, the system components should fail in a way that allows the overall system to continue to function. These problems might be a software bug, bad input or configuration, an unplanned instance outage, or human error. What your services process helps to determine whether you should be overly permissive or overly simplistic, rather than overly restrictive
+
+# Design API calls and operational commands to be retryable
+
+APIs and operational tools must make invocations retry-safe as far as possible. A natural approach to many error conditions is to retry the previous action, but you might not know whether the first try was successful.
+
+Your system architecture should make actions idempotent - if you perform the identical action on an object two or more times in succession, it should produce the same results as a single invocation. Non-idempotent actions require more complex code to avoid a corruption of the system state.
+
+# Identify and manage service dependencies
+
+Service designers and owners must maintain a complete list of dependencies on other system components. The service design must also include recovery from dependency failures. Include external dependencies, such as third-party service APIs. Minimize the number of critical dependencies whose failure might cause service outages.
+
+To render failures in your service less harmful to other components that depend on it, consider the following example design techniques and principles:
+
+Use request queues.
+
+Cache responses from other services to convert them into non-critical dependencies.
+
+Fail safe in a way that preserves function.
+
+Degrade gracefully when there's a traffic overload.
+
+# Startup dependencies
+
+Services behave differently when they start up compared to their steady-state behavior. Startup dependencies can differ significantly from steady-state runtime dependencies.
+
+For example, at startup, a service may need to load user or account information from a user metadata service that it rarely invokes again. When many service replicas restart after a crash or routine maintenance, the replicas can sharply increase load on startup dependencies, especially when caches are empty and need to be repopulated.
+
+Test service startup under load, and provision startup dependencies accordingly. Consider a design to gracefully degrade by saving a copy of the data it retrieves from critical startup dependencies. This behavior allows your service to restart with potentially stale data rather than being unable to start when a critical dependency has an outage. Your service can later load fresh data, when feasible, to revert to normal operation.
+
+Startup dependencies are also important when you bootstrap a service in a new environment. Design your application stack with a layered architecture, with no cyclic dependencies between layers. Cyclic dependencies may seem tolerable because they don't block incremental changes to a single application. However, cyclic dependencies can make it difficult or impossible to restart after a disaster takes down the entire service stack.
+
+# Ensure that every change can be rolled back
+
+To apply the guidance in the Architecture Framework to your own environment, follow these recommendations:
+
+Implement exponential backoff with randomization in the error retry logic of client applications.
+
+Implement a multi-region architecture with automatic failover for high availability.
+
+Use load balancing to distribute user requests across shards and regions.
+
+Design the application to degrade gracefully under overload. Serve partial responses or provide limited functionality rather than failing completely.
+
+Establish a data-driven process for capacity planning, and use load tests and traffic forecasts to determine when to provision resources.
+
+Establish disaster recovery procedures and test them periodically.
