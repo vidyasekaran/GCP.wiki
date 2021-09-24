@@ -159,3 +159,52 @@ Components that self-heal where possible, and code that includes instrumentation
 
 Operational procedures that run the service with minimal manual work and cognitive load on operators, and that let you rapidly mitigate failures.
 
+# In this Architecture Framework category, you learn how to do the following:
+
+### Reliability principles 
+
+# Design and operational principles
+
+To maximize system reliability, the following design and operational principles apply. Each of these principles is discussed in detail in the rest of the Architecture Framework reliability category.
+
+Define your reliability goals
+https://cloud.google.com/architecture/framework/reliability/define-goals
+
+The high-level considerations for this section of the Architecture Framework include the following areas:
+
+# Choose appropriate SLIs.
+
+The type of service you run also determines what SLIs to monitor, as shown in the following examples.
+Refer this for more detail : https://cloud.google.com/architecture/framework/reliability/define-goals
+
+The following SLIs are typical in systems that serve data: Availability, Latency, Quality.
+
+The following SLIs are typical in systems that Data processing systems: Coverage, Correctness, Freshness, Throughput.
+
+The following SLIs are typical in systems that Storage systems: Durability, Throughput and latency are also common SLIs for storage systems.
+
+# Choose SLIs and set SLOs based on the user experience
+
+If possible, instrument the mobile or web client.
+
+If that's not possible, instrument the load balancer.
+
+A measure of reliability at the server should be the last option.
+
+If you can't measure the customer experience and define goals around it, you can run a competitive benchmark analysis. If there's no comparable competition, measure the customer experience, even if you can't define goals yet.
+
+# Iteratively improve SLOs
+
+SLOs shouldn't be set in stone. Revisit SLOs quarterly, or at least annually, and confirm that they continue to accurately reflect user happiness and correlate well with service outages. Make sure that they cover current business needs and new critical user journeys. Revise and augment your SLOs as needed after these periodic reviews.
+
+Iteratively improve SLOs.
+
+Use strict internal SLOs.
+
+Use error budgets to manage development velocity.
+
+# Build observability into your infrastructure and applications 
+
+Observability includes monitoring, logging, tracing, profiling, debugging, and similar systems.
+
+# Design for scale and high availability 
