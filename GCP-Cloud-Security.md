@@ -552,3 +552,71 @@ Zero Trust
 
    Secure boot stack and machine identity   |  H/w design and provenance  |  Security of Physical premises.
 
+
+Planning and setting our organization
+
+Organization hierarchy
+
+Structure your org so that you can manage resources efficiently and effectively.
+
+Map  our physical organization to  Google cloud platform Organization structure
+
+Organization  - is created using domain (example.com)  -
+
+Central control of all resources
+
+- View and manage all of your company's projects - no shadow projects or rogue admins.
+
+- Projects belong to your organization instead of the employee who created the project.
+
+- Cloud identify & Access management (Cloud IAM) controls the users access to 
+resources, including critical components such as networking, billing, org admin.
+
+- Org policies constrain what can be done with resources.
+
+
+
+Folders  - nodes can contain projects, folders up to 10 levels deep
+
+Folders can be used to control access to the resources in the folder through
+folder-level IAM policies.
+
+Enforce constraints on allowed resource configurations thru  the org policy service
+
+
+
+Projects
+
+Trust boundary of all your resources.
+
+Iam enforcement point
+
+Projects are completely seperate from one another
+
+Resources ar part of a project
+
+Projects can be part of an organization
+
+Billling accounts are mapped to the projects.
+
+You can map projects to your team.
+
+
+Recommended project organization
+
+- One project per application or service for each environment
+- Consistent naming scheme for all company projects
+
+Implementing guard rails
+
+The effective policy for a resource is the union of the policy set at that resource
+and the policy inherited from its parent.
+
+#Set less permissive policies at org level and build stricter policies as you go 
+down the resource hierarchy
+
+Start from 15:16
+
+    Dev                     Test                  Prod
+
+Resources
