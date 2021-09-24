@@ -164,6 +164,32 @@ You can configure  SAML in  Google Admin by providing
 
 # 2. Configuring network security
 
+CIDR Notation -  Way to assign ip to a specific range. 
+
+123.52.36.0/28  -  28 bits are fixed - (32 - 28) 4 bits are variable - 2 power 4 = 16 ip addresses you will get.
+123.52.36.0/31  -  31 bits are fixed - (32 - 31) 1 bit is variable   - 2 power 1 = 2 ip addreses you will get.
+123.52.36.0/32  -  32 bits are fixed - (32 - 32) 1 bit is variable   - 2 power 0 = 1 ip addreses you will get.
+0.0.0.0/0       -   0 bits are fixed - 32 bits are variable
+
+
+
+VPC and SubNetworks - its a global resource which is Virtual version of physical n/w which are part of a project which is a placeholder to keep all 
+your resources. Maximum 5 networks per project allowed and no ip address assigned. VPC network contain subnetworks which are used to segregate resources. Subnetworks has IP range expressed in CIDR notation, we will assign ip address to subnetworks and if we assign a resouce in subnetwork it will get an IP address from the assigned range. VPC must have one subnetwork in a region. subnet belong to a region. 
+
+If we have many resources in a VPC we segregate it in different subnets which belongs to different region. 
+
+types of VPC
+
+Default - created when compute engine api is enabled. every project has default vpc. there is 1 subnet per region.
+
+Auto - with auto default vpc can be created. fixed subnetwork ranges per region. Can expand from /20 to /16. Default firewall can be added easily.
+
+Custom - No subnets automatically created. Subnets created manually. custom ip allocation. not necessary to create VPC in each region.
+
+
+
+
+
 
 
 # 3. Ensuring data protection
