@@ -52,7 +52,27 @@ Use GPU and TPUs to increase performance.
 Identify apps to tune
 Analyze your cost and optimize
 
+### Compute Engine autoscaling - https://cloud.google.com/architecture/framework/performance-cost-optimization#autoscaling
 
+### Google Kubernetes Engine autoscaling - https://cloud.google.com/architecture/framework/performance-cost-optimization#gke_autoscaling
+
+Use cluster autoscaler 
+
+### Serverless autoscaling - https://cloud.google.com/architecture/framework/performance-cost-optimization#serverless_autoscaling
+
+Serverless compute options include Cloud Run, App Engine, and Cloud Functions, each of which provides autoscaling capabilities. Use these serverless options to scale your microservices or functions.
+
+### Data processing https://cloud.google.com/architecture/framework/performance-cost-optimization#data_processing
+
+Dataproc and Dataflow offer autoscaling options to scale your data pipelines and data processing. Use these options to allow your pipelines to access more computing resources based on the processing load.
+
+# Use GPUs and TPUs to increase performance - https://cloud.google.com/architecture/framework/performance-cost-optimization#use_gpus_and_tpus_to_increase_performance
+
+# Identify apps to tune - https://cloud.google.com/architecture/framework/performance-cost-optimization#identify_apps_to_tune
+
+Application Performance Management (APM) includes tools to help you reduce latency and cost, so that you can run more efficient applications. With Cloud Trace, Cloud Debugger, and Cloud Profiler, you gain insight into how your code and services function, and you can troubleshoot if needed.
+
+# Instrumentation - 
 
 **Google cloud architecture framework overview**
 
