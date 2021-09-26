@@ -70,9 +70,49 @@ Dataproc and Dataflow offer autoscaling options to scale your data pipelines and
 
 # Identify apps to tune - https://cloud.google.com/architecture/framework/performance-cost-optimization#identify_apps_to_tune
 
-Application Performance Management (APM) includes tools to help you reduce latency and cost, so that you can run more efficient applications. With Cloud Trace, Cloud Debugger, and Cloud Profiler, you gain insight into how your code and services function, and you can troubleshoot if needed.
+Application Performance Management (APM) includes tools to help you reduce latency and cost, so that you can run more efficient applications. With **Cloud Trace, Cloud Debugger, and Cloud Profiler**, you gain insight into how your code and services function, and you can troubleshoot if needed.
 
-# Instrumentation - 
+**Cloud Trace** - Cloud Trace is a distributed tracing system for Google Cloud that **collects latency data from applications** and displays it in near real-time in the Google Cloud Console. 
+
+https://cloud.google.com/trace/docs
+
+**Debugging**- Cloud Debugger helps you inspect and analyze your production code behavior in real time without affecting its performance or slowing it down.
+
+**Profiling** - Poorly performing code increases the latency and cost of applications and web services. Cloud Profiler helps you identify and address performance by continuously analyzing the performance of CPU or memory-intensive functions executed across an application.
+
+https://cloud.google.com/architecture/framework/performance-cost-optimization#profiling
+
+# Instrumentation - https://cloud.google.com/architecture/framework/performance-cost-optimization#instrumentation
+
+Latency plays a big role in determining your users' experience. When your application backend starts getting complex or you start adopting microservice architecture, it's challenging to identify latencies between inter-service communication or identify bottlenecks. **Cloud Trace and OpenTelemetry tools** help you scale collecting latency data from deployments and quickly analyze it.
+
+
+# Debugging - Cloud Debugger helps you inspect and analyze your production code behavior in real time without affecting its performance or slowing it down.
+
+# Profiling - https://cloud.google.com/architecture/framework/performance-cost-optimization#profiling
+
+Poorly performing code **increases the latency and cost of applications and web services**. Cloud Profiler helps you identify and address performance by continuously analyzing the performance of CPU or memory-intensive functions executed across an application.
+
+
+# Analyze your costs and optimize - https://cloud.google.com/architecture/framework/performance-cost-optimization#analyze_your_costs_and_optimize
+
+Google Cloud provides an Export Billing to BigQuery feature that provides a detailed way to analyze your billing data. You can connect BigQuery to Google Data Studio or Looker, or to third-party business intelligence (BI) tools like Tableau or Qlik. Use the programmatic notifications feature to send notifications when your budget exceeds a certain threshold. You can use budget notifications with third-party solution providers as well as customized applications.
+
+Sustained use discounts are automatic discounts for running specific Compute Engine resources for a significant portion of the billing month. Sustained use discount is granted for prolonged usage of certain Compute Engine virtual machine (VM) types.
+
+Committed use discounts are ideal for workloads with predictable resources needs. When you purchase a committed use contract, you purchase a certain amount of vCPUs, memory, GPUs, and local SSDs at a discounted price in return for committing to paying for those resources for 1 year or 3 years.
+
+A Preemptible VM is an instance that you can create and run at a much lower price than normal instances. However, Compute Engine might terminate (that is, preempt) these instances if it requires access to those resources for other tasks. Preemptible instances are excess Compute Engine capacity, so their availability varies with usage.
+
+
+
+
+
+
+
+********************************************************
+
+
 
 **Google cloud architecture framework overview**
 
