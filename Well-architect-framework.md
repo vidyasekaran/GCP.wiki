@@ -1,5 +1,13 @@
 https://cloud.google.com/blog/products/cloud-migration/new-google-cloud-architecture-framework-guide
 
+# GCP Architectural Framework
+
+GCP Architectural framework provides 
+
+1) The **architecture best practices**
+2 **Guidance **on **product and service** to aid in** application design process**. 
+
+Also this framework provides a foundation for building and improving your google cloud deployments **using 4 principles**: 
 
 **Google cloud architecture framework overview**
 
