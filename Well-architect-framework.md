@@ -9,6 +9,20 @@ GCP Architectural framework provides
 
 Also this framework provides a foundation for building and improving your google cloud deployments **using 4 principles**: 
 
+**Operational Excellence** - Provides design choices as to how to improve your operational excellence. These include approaches for 
+automating the build process, implementing the monitoring, and disaster recovery plan.
+
+**Security, privacy and compliance** - Guidance on various security controls you can use and list of products and services best suited
+to support security needs of your deployment.
+
+**Reliability** - How to build reliable and highly available solutions. Recommendation include define reliability goals, improve on 
+observability (including monitoring) establish incident management functions and techniques to measure and reduce operational burden
+on your teams.
+
+**Performance Cost Optimization** - Suggestions to tune your application for better user experience and analyse cost on google cloud
+while maintaining acceptable level of service.
+
+
 **Google cloud architecture framework overview**
 
 https://cloud.google.com/architecture/
