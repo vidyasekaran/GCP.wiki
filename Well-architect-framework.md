@@ -37,13 +37,20 @@ We recommend reviewing the “System Design Considerations” first and then div
 
 The framework is modular so you can pick and choose sections most relevant to you, but we recommend reading all of the sections, because why not! 
 
-# Performance Cost Optimization
+# Performance Cost Optimization - https://cloud.google.com/architecture/framework/performance-cost-optimization
 
 **Evaluate performance requirement -** identify what min perf is required
 
 **Use scalable design -** improve scalability and performance with auto scaling, compute choices and storage.
 
 **Identify and implement cost-saving approaches -** Evaluate cost of each running services while associating priority for service availability and cost.
+
+# Best Practices 
+
+Use auto scaling and data processing
+Use GPU and TPUs to increase performance.
+Identify apps to tune
+Analyze your cost and optimize
 
 
 
