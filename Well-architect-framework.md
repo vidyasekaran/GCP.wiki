@@ -22,6 +22,23 @@ on your teams.
 **Performance Cost Optimization** - Suggestions to tune your application for better user experience and analyse cost on google cloud
 while maintaining acceptable level of service.
 
+Each section provide you strategies, best practices, design questions and recommendations you can use this while evaluating design choices across
+various product to implement security and reliability into your design. 
+
+# How to use the framework 
+
+We recommend reviewing the “System Design Considerations” first and then dive into other specific sections based on your needs. 
+
+**Discover**: Use the framework as a **discovery guide for GCP offerings** and learn how various pieces fit together to build solutions.  
+
+**Evaluate**: Use design questions outlined in each section to guide your thought process while thinking about your system design. If you’re unable to answer the design question, you can review the highlighted Google Cloud services and features to address them.
+
+**Review:**  If you’re already on Google Cloud, use the recommendations section to verify if you are following best practices or as a pulse check to review before deploying to production.
+
+The framework is modular so you can pick and choose sections most relevant to you, but we recommend reading all of the sections, because why not! 
+
+
+
 
 **Google cloud architecture framework overview**
 
