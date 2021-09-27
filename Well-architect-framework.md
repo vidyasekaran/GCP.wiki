@@ -15,11 +15,11 @@ automating the **build process**, implementing the **monitoring**, and **disaste
 **Security, privacy and compliance** - Guidance on various security controls you can use and list of products and services best suited
 to support security needs of your deployment.
 
-**Reliability** - How to build **reliable **and **highly available** solutions. Recommendation include define reliability goals, improve on 
-**observability **(including monitoring) establish incident management functions and techniques to measure and reduce operational burden
+**Reliability** - How to build **reliable** and **highly available** solutions. Recommendation include define **reliability goals**, improve on 
+**observability** (including monitoring) establish incident management functions and techniques to measure and reduce operational burden
 on your teams.
 
-**Performance Cost Optimization** - Suggestions to tune your application for better user experience and analyse cost on google cloud
+**Performance Cost Optimization** - Suggestions to tune your application for better user experience and analyze cost on google cloud
 while maintaining acceptable level of service.
 
 Each section provide you strategies, best practices, design questions and recommendations you can use this while evaluating design choices across
