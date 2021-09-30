@@ -2,9 +2,9 @@
             Reliability                      Security               Op Excel        Perf/cost
 
 Compute    
-            live migration 
-
             Create MIG
+
+            live migration
 
             Create instances across 
             more than one region and zone
