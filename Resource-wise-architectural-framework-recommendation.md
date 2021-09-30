@@ -32,6 +32,13 @@ Compute
             and gracefully closing connections 
             before you stop an instance.
 
+            Back up your data regularly and 
+            in multiple locations. You can 
+            back up your files to Cloud Storage, 
+            create persistent disk snapshots, 
+            or replicate your data to a persistent 
+            disk in another region or zone.
+
             
             https://cloud.google.com/
             compute/docs/tutorials
