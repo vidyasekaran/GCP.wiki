@@ -16,6 +16,20 @@ Compute
             to resolve even if there are 
             failures in other locations.
 
+            Use load balancing
+
+            Use startup and shutdown scripts
+
+            Startup scripts run whenever the 
+instance is rebooted or restarted due to failures,
+ and can be used to install software and updates, 
+and to ensure that services are running within the VM. 
+
+            Shutdown scripts can perform last minute 
+            tasks like backing up data, saving logs,
+            and gracefully closing connections 
+            before you stop an instance.
+
             
             https://cloud.google.com/
             compute/docs/tutorials
