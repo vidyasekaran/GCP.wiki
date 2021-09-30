@@ -2,6 +2,7 @@
             Reliability                      Security               Op Excel        Perf/cost
 
 Compute    
+
             Create MIG
 
             live migration
