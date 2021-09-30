@@ -1,7 +1,21 @@
 
+            Reliability                      Security               Op Excel        Perf/cost
 
-https://cloud.google.com/compute/docs/tutorials/robustsystems
+Compute     Configure live 
+            migration 
 
-            Reliability           Security               Operational Excellence          Performance / cost
+            Create MIG
 
-Compute  
+            Create instances across 
+            more than one region and zone
+
+            Use Internal DNS servers are 
+            distributed across all zones, 
+            so you can rely on zonal DNS names 
+            to resolve even if there are 
+            failures in other locations.
+
+            
+            https://cloud.google.com/
+            compute/docs/tutorials
+            /robustsystems
