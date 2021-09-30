@@ -20,10 +20,12 @@ Compute
 
             Use startup and shutdown scripts
 
-            Startup scripts run whenever the 
-instance is rebooted or restarted due to failures,
- and can be used to install software and updates, 
-and to ensure that services are running within the VM. 
+            Startup scripts run whenever 
+            the instance is rebooted or 
+            restarted due to failures,
+            and can be used to install 
+            software and updates,and to ensure 
+            that services are running within the VM. 
 
             Shutdown scripts can perform last minute 
             tasks like backing up data, saving logs,
