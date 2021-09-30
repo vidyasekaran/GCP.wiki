@@ -43,3 +43,14 @@ Compute
             https://cloud.google.com/
             compute/docs/tutorials
             /robustsystems
+
+            You can create snapshots from disks 
+            even while they are attached to 
+            running instances. Snapshots are 
+            global resources, so you 
+            can use them to restore data to a new disk 
+            or instance within the same project. 
+            You can also share snapshots across projects.
+
+            https://cloud.google.com/compute/
+            docs/disks/create-snapshots
