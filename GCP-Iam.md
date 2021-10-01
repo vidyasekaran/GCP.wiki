@@ -5,3 +5,22 @@ GCP resources -
 IAM Fundamentals - https://cloud.google.com/iam/docs/overview
 IAM How-To Guide  - https://cloud.google.com/iam/docs/how-to
 IAM Hands -on - https://cloud.google.com/iam/docs/quickstart
+
+
+Good to understand IAM
+https://www.youtube.com/watch?v=PjBhIDOdLM0
+
+**cloud IAM**
+
+**Identity & Access Management (3 parts)**
+
+WHO?               	         CAN DO                                       ON WHICH 
+                                  WHAT?
+Google Account                    
+Service Account               Role -> Primitive,                             RESOURCES  
+Groups                                Predefined                             Resources?  Org -> Folder -> Project ->VM
+Cloud Identity                        Custom
+
+Ex: scott@gmail.com ----> Compute Instance Admin --> Resources?  Org -> Folder -> Project ->VM
+
+PLP - Principle of Least Privilege
