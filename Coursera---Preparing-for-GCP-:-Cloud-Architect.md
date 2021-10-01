@@ -40,3 +40,17 @@ Google was the first major Cloud provider to deliver per second billing for its 
 
 Compute Engine offers automatically applied sustained use discounts which are automatic discounts that you get for running a virtual machine instance for a significant portion of the billing month. Specifically, when you run an instance for more than **25 percent of a month**, Compute Engine automatically gives you a **discount for every incremental minute** you use for that instance. Compute Engines Custom Virtual Machine types lets you fine-tune virtual machines for their applications, which in turn lets you tailor your pricing for your workloads. Try the online pricing calculator to help estimate your costs.
 
+### Open APIs and open source mean customers can leave
+
+ Google gives customers the ability to run their applications elsewhere, if Google becomes no longer the best provider for their needs. 
+
+Here are some examples of how Google helps its customers avoid feeling locked in. GCP services are compatible with open source products. 
+
+For example, take Cloud Bigtable, a database we'll discuss later. Bigtable uses the interface of the **open source database Apache HBase**, which gives customers the benefit of code portability. 
+
+Another example, Cloud Dataproc offers the open source big data environment Hadoop, as a managed service. 
+
+Google publishes key elements of technology using open source licenses to create ecosystems that provide customers with options other than Google. For example, TensorFlow, an open source software library for machine learning developed inside Google, is at the heart of a strong open source ecosystem. 
+
+Many GCP technologies provide interoperability. Kubernetes gives customers the ability to mix and match microservices running across different clouds, and **Google Stackdriver **lets c**ustomers monitor workload across multiple cloud providers**.
+
