@@ -77,3 +77,41 @@ Google also enables hardware encryption support in hard drives and SSDs. **That'
 Google services that want to make themselves available on the Internet register themselves with an infrastructure service called the **Google Front End**, which checks incoming network connections for correct certificates and best practices. The GFE also additionally, applies protections against **denial of service attacks**. The sheer scale of its infrastructure, enables Google to simply **absorb many denial of service attacks**, even behind the GFEs. Google also has multi-tier, multi-layer denial of service protections that further reduce the risk of any denial of service impact. 
 
 Inside Google's infrastructure, machine intelligence and rules warn of possible incidents. Google conducts Red Team exercises, simulated attacks to improve the effectiveness of its responses. Google aggressively limits and actively monitors the activities of employees who have been granted administrative access to the infrastructure. To guard against phishing attacks against Google employees, employee accounts including mine require use of U2F compatible security keys. I don't forget my keys as much as I used to. To help ensure that code is as secure as possible Google stores its source code centrally and requires **two-party review of new code**. Google also gives its developers libraries that keep them from introducing certain classes of security bugs. Externally, Google also runs a vulnerability rewards program, where we pay anyone who is able to discover and inform us of bugs in our infrastructure or applications.
+
+
+### Budgets and Billing 
+
+How do you ensure not to overrun you cost in GCP. GCP Provides 5 ways to protect
+
+a. Budgets and Alerts  - we can configure Budgets @ billing account or  per GCP Project. budget can be fixed limit or tie to another metric 
+Example:  tie to a % of previous month spend to notify cost approaching our limit we can create an alert. If a budget is 20k and alert set at
+90% we get an alert when expense reaches 18k.
+
+NOTE: **Search for Budgets and Alerts  in GCP and set it up. **
+
+b. Billing Exports - Allows us to store detailed billing information to Bigquery for detailed analysis.
+
+c. Reports - available in GCP under Billing which is a visual tool to monitor 
+
+d. Quotos - to prevent over comsuption 2 types of quotoes at GCP Project level 
+            
+            Rate quota - GKE Api 1000 requests per 100 seconds.
+            Allocation Quotos - 5 n/w per project.
+
+
+### Interacting with GCP
+
+cloud Platform console
+
+Cloud Shell and Cloud SDK (Available as Docker image also) - gcloud, gsutil (storage), bq (big query) 
+
+Cloud Console Mobile App
+
+REST Based API - use API Explorer - We can use 2 libraries to invoke services in GCP -
+
+ i) Cloud Client libraries 
+
+ii) Google API client lib
+
+If some new services and features are missing in cloud client libraries we can use google api client library in that case.
+
