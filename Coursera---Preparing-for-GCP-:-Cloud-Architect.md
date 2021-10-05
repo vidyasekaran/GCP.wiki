@@ -105,7 +105,7 @@ cloud Platform console
 
 Cloud Shell and Cloud SDK (Available as Docker image also) - gcloud, gsutil (storage), bq (big query) 
 
-Cloud Console Mobile App
+Cloud Console Mobile App - we can use GCP thru this APP too.
 
 REST Based API - use API Explorer - We can use 2 libraries to invoke services in GCP -
 
@@ -114,4 +114,58 @@ REST Based API - use API Explorer - We can use 2 libraries to invoke services in
 ii) Google API client lib
 
 If some new services and features are missing in cloud client libraries we can use google api client library in that case.
+
+### Virtual Private Cloud (VPC) Network
+
+VPC is global Scope. You can create Subnets in any region globally and in the subnets create resource in any zones. We can develop
+resilient app by utilizing this different instances of apps in different zones.
+
+compute Engines - you have GPU for performance (machine learning) and you can have persistent disks such as Standard, SDD, and 
+local (high performance) but if VM terminates data in persistent disk is lost.  Can use boot image for a compute engine, define custom startup script for installing softwares etc,
+we can take backup of compute even when running this we can use take snapshot as backups to migrate to different region.
+we can have upto 96 virtual cpus in a compute engine and memory of 624 gb. You can scale up a compuete engine or autoscale for resilient 
+ap. otherwise you can also use Load Balancer to distribute traffic to different Compute Engines. 
+
+
+VPC have implicit routing table we need not manage it GCP uses routing table to route traffic within a subnet, zones or across subnets too.
+GCP provide global distributed firewall - we need not manage it too - Use firewall rules to control incoming/outgoing traffic.
+You can expand more ip addresses in a subnet to expand it and it doesnot affect already created VMs. 
+
+You can tag firewall rules to metadata too - say you have created 10 webservers and have a label "web" - we can write firewall rule 
+to allow traffic on port 80 for "web" tag which allows incoming traffic on port 80 for all these servers.
+
+
+
+Allow VPCs to talk?
+
+VPC Peering - to interconnect networks in GCP projects.
+
+Shared VPC - who in one vpc do what in another then use this.
+
+### Load Balancers
+
+Global HTTPS - layer 7 load balancing based on load - can route different URLs to different backends.
+
+Global SSL Proxy - Layer 4 non http ssl based on load - supported on specific port numbers.
+
+Global TCP Proxy - non ssl tcp traffic 
+
+Regional  - load balancing of any traffic - 
+
+Regional Internal - load balancing of traffic inside GCP
+
+Cloud DNS - 8.8.8.8 free provided by GCP
+
+Cloud CDN  - 
+
+
+### Interconnect OPtions
+
+VPN - 
+
+Direct Peering - for private connection b/w you and google for your hybrid cloud workloads. 
+
+Carrier Peering - connection thru largest partner n/w of service providers.
+
+Dedicated Interconnect - connect N * 10 G transport circuits for private cloud traffic to google cloud pops. 
 
