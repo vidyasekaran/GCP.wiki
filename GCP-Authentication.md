@@ -1,3 +1,6 @@
+### Different ways to Authenticate a Web Application
+
+https://medium.com/@vivekmadurai/different-ways-to-authenticate-a-web-application-e8f3875c254a
 
 **Authentication overview**
 
