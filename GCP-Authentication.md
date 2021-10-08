@@ -2,6 +2,8 @@
 
 https://www.youtube.com/watch?v=SvppXbpv-5k
 
+SAML is used SSO and authentication and authorisation as well. 
+
 ### Identity and Access Management: Technical Overview
 
 https://www.youtube.com/watch?v=Tcvsefz5DmA
