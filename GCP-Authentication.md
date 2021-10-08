@@ -1,3 +1,7 @@
+### SAML 2.0: Technical Overview
+
+https://www.youtube.com/watch?v=SvppXbpv-5k
+
 ### Identity and Access Management: Technical Overview
 
 https://www.youtube.com/watch?v=Tcvsefz5DmA
