@@ -8,3 +8,8 @@ https://cloud.google.com/architecture/microservices-architecture-refactoring-mon
 ### Design an optimal storage strategy for your cloud workload
 
 https://cloud.google.com/architecture/storage-advisor?hl=en#decision_tree
+
+
+### Cloud NAT lets certain resources without external IP addresses create outbound connections to the internet.
+
+https://cloud.google.com/nat/docs/overview
