@@ -17,3 +17,7 @@ https://cloud.google.com/nat/docs/overview
 ### App Engine and Cloud Endpoints
 
 https://cloud.google.com/architecture/app-engine-and-cloud-endpoints?hl=en
+
+### Deploy a cold recoverable application server with persistent disk snapshots
+
+https://cloud.google.com/architecture/cold-recoverable-apps-persistent-disk-snapshots?hl=en
