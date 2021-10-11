@@ -17,6 +17,25 @@
 (Cloud Armour) - can setup allow/deny list, built in cross site scripting attaching , sql injection and Rate-based rules help you protect your applications from a large volume of requests that flood your instances and block access for legitimate users. You can configure cloud armour
 with load balancer and setup rules to restrict access to your load balancer.
 
+### Security Command Center
+
+Security Command Center provides a single centralized dashboard, so you can view
+and monitor an inventory of your cloud assets. It also gives enterprises that consolidated 
+view on their Google Cloud assets across their organization. You can quickly see the 
+number of projects you have, what results are deployed, where sensitive data is 
+located and how firewall rules are configured.
+
+Anomaly detection from Google which is integrated with security command center identifies threats 
+like botnets, cryptocurrency mining, anomalous reboots, and suspicious network traffic.
+
+When a threat is detected, event threat detection also integrated with security command center 
+surfaces that information so you can quickly take corrective action.
+
+Cloud data loss prevention API integrated with security command center scans and reports on which storage 
+buckets contained vulnerable data, such as personally identifiable information or PII. Whenever threats are found, 
+you can get real time alerts triggered by pub sub which sends pertinent information to Gmail or SMS. So quick 
+action can be taken to protect your information.
+
 
 **Professional Cloud Security Engineer**
 
