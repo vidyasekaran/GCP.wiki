@@ -13,3 +13,7 @@ https://cloud.google.com/architecture/storage-advisor?hl=en#decision_tree
 ### Cloud NAT lets certain resources without external IP addresses create outbound connections to the internet.
 
 https://cloud.google.com/nat/docs/overview
+
+### App Engine and Cloud Endpoints
+
+https://cloud.google.com/architecture/app-engine-and-cloud-endpoints?hl=en
