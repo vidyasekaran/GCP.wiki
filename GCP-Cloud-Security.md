@@ -1,3 +1,21 @@
+**Mitigating Security Vulnerabilities on Google Cloud -- Coursera**
+
+**DDoS Mitigation and Prevention on Google Cloud**
+
+**Load Balancing ** - Using proxy-based load balancing to distribute load across resources
+
+**Attack surface **- Reducing the attack surface on by reducing externally facing resources
+
+**Internal traffic** - Isolating internal traffic from the outside world by restricting access firewall rules (Ingress/Egress)
+
+**API Management** - Monitor and manage APIs to **spot and throttle DDoS atttacks**
+
+**CDN Offloading** - Offloading static content to a CDN to minimize impact
+
+**Specialized DDos Protection** - Deploying apps tha specifically provide deeper DDoS protection 
+(Cloud Armour)
+
+
 **Professional Cloud Security Engineer**
 
 Course PDF Reference - file:///C:/Users/shant/Downloads/GCP-pse.pdf
@@ -754,6 +772,7 @@ from user to gcp using transport layer security.
 
 
 Once your data is inside google what hapens?
+
 
 
 
