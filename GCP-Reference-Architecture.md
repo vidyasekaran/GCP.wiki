@@ -25,3 +25,7 @@ https://cloud.google.com/architecture/cold-recoverable-apps-persistent-disk-snap
 ### Deploy a cold recoverable application server with regional persistent disks 
 
 https://cloud.google.com/architecture/cold-recoverable-apps-regional-persistent-disks?hl=en
+
+### Architecture decision records overview 
+
+https://cloud.google.com/architecture/architecture-decision-records?hl=en
