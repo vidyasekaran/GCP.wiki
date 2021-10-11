@@ -14,7 +14,8 @@
 
 **Specialized DDos Protection** - Deploying apps tha specifically provide deeper DDoS protection 
 
-(Cloud Armour) - can setup allow/deny list, built in cross site scripting attaching , sql injection and Rate-based rules help you protect your applications from a large volume of requests that flood your instances and block access for legitimate users.
+(Cloud Armour) - can setup allow/deny list, built in cross site scripting attaching , sql injection and Rate-based rules help you protect your applications from a large volume of requests that flood your instances and block access for legitimate users. You can configure cloud armour
+with load balancer and setup rules to restrict access to your load balancer.
 
 
 **Professional Cloud Security Engineer**
