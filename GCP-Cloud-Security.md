@@ -13,7 +13,8 @@
 **CDN Offloading** - Offloading static content to a CDN to minimize impact
 
 **Specialized DDos Protection** - Deploying apps tha specifically provide deeper DDoS protection 
-(Cloud Armour)
+
+(Cloud Armour) - can setup allow/deny list, built in cross site scripting attaching , sql injection and Rate-based rules help you protect your applications from a large volume of requests that flood your instances and block access for legitimate users.
 
 
 **Professional Cloud Security Engineer**
