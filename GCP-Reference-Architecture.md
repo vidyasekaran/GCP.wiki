@@ -21,3 +21,7 @@ https://cloud.google.com/architecture/app-engine-and-cloud-endpoints?hl=en
 ### Deploy a cold recoverable application server with persistent disk snapshots
 
 https://cloud.google.com/architecture/cold-recoverable-apps-persistent-disk-snapshots?hl=en
+
+### Deploy a cold recoverable application server with regional persistent disks 
+
+https://cloud.google.com/architecture/cold-recoverable-apps-regional-persistent-disks?hl=en
