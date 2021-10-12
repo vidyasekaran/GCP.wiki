@@ -7,7 +7,10 @@ https://cloud.google.com/blog/products/application-development/13-popular-applic
 ### Hybrid and multi-cloud architecture patterns
 
 https://cloud.google.com/hybrid-connectivity
+
 https://cloud.google.com/iap (Identity-Aware Proxy) - Control access to your cloud-based and on-premises applications and VMs running on Google Cloud.
+End users point their web browser to an internet-accessible URL to access IAP-secured applications. No VPN client required.
+
 https://cloud.google.com/architecture/hybrid-and-multi-cloud-architecture-patterns
 
 ### Hybrid and multi-cloud network topologies
