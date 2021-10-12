@@ -1,6 +1,10 @@
 Read and completed below 
 
-Refactoring a monolith into microservices 
+### 13 sample architectures to kickstart your Google Cloud journey
+
+https://cloud.google.com/blog/products/application-development/13-popular-application-architectures-for-google-cloud
+
+### Refactoring a monolith into microservices 
 
 https://cloud.google.com/architecture/microservices-architecture-refactoring-monoliths?hl=en
 
