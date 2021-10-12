@@ -4,6 +4,10 @@ Read and completed below
 
 https://cloud.google.com/blog/products/application-development/13-popular-application-architectures-for-google-cloud
 
+### Hybrid and multi-cloud architecture patterns
+
+https://cloud.google.com/architecture/hybrid-and-multi-cloud-architecture-patterns
+
 ### Refactoring a monolith into microservices 
 
 https://cloud.google.com/architecture/microservices-architecture-refactoring-monoliths?hl=en
