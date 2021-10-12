@@ -8,6 +8,13 @@ https://cloud.google.com/blog/products/application-development/13-popular-applic
 
 https://cloud.google.com/architecture/hybrid-and-multi-cloud-architecture-patterns
 
+### Hybrid and multi-cloud network topologies
+
+https://cloud.google.com/architecture/hybrid-and-multi-cloud-network-topologies
+
+Connecting private computing environments to Google Cloud in a secure and reliable manner is key 
+to any successful hybrid or multi-cloud deployment.
+
 ### Refactoring a monolith into microservices 
 
 https://cloud.google.com/architecture/microservices-architecture-refactoring-monoliths?hl=en
