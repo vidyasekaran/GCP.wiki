@@ -59,7 +59,7 @@ https://github.com/GoogleCloudPlatform/spring-cloud-gcp
 ### Scripting with gcloud: a beginner’s guide to automating GCP tasks
 https://cloud.google.com/blog/products/management-tools/scripting-with-gcloud-a-beginners-guide-to-automating-gcp-tasks
 
-@ShellComponent - That informs Spring that we want to use this class as a source for CLI commands. The methods annotated with @ShellMethod will be exposed as CLI commands in our application.
+**@ShellComponent** - That informs Spring that we want to use this class as a source for CLI commands. The methods annotated with @ShellMethod will be exposed as CLI commands in our application.
 
 https://codelabs.developers.google.com/codelabs/cloud-spring-datastore?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#7
 
