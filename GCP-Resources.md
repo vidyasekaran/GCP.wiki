@@ -88,3 +88,8 @@ find-by-author-year: Loads books by author and year: find-by-author-year <author
 find-by-year-after: Loads books published after a given year: find-by-year-after <year>
 remove-all-books: Removes all books
 save-book: Saves a book to Cloud Datastore: save-book <title> <author> <year>
+
+
+### Retrieving Credentials/Secrets from Secret Manager with Spring Boot
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-manager?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#0
