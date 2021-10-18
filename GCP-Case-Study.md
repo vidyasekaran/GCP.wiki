@@ -15,5 +15,21 @@ Existing Technical Environment -
 2. Customer facing apps are web based containerized to run in GCK in multiple clusters.
 3. Data is stored in MYSQL, MYSQL Server, Redis and MongoDB.
 4. EHR is hosting multiple legacy interfaces with insurance providers on prem. No plan to upgrade to new system now. 
-5. 
+5. Users are managed in MS Active Directory and monitoring done via opensource tools.
 
+Business Requirement
+
+1. On-board new insurance providers as quickly as possible.
+2. Provide minimum 99.9% availability for all customer facing systems.
+3. Provide centralized visibility and proactive action on system performance and usage. 
+4. Increase ability to provide insights into healthcare trends.
+5. Reduce latency to all customers.
+6. Maintain Regulatory compliance.
+7. Decrease infra admin cost.
+8. Make predictions and generate report on industry trends based on provider data.
+
+Technical Requirements
+
+
+
+ 
