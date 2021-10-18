@@ -30,6 +30,40 @@ Business Requirement
 
 Technical Requirements
 
+1. Maintain Legacy interface with insurance providers with connectivity to on prem systems and cloud providers.
+2. Provide consistent way to manage customer facing apps that are container based. 
+3. Provide Secure and high performance connection between on prem and gcp cloud.
+4. Provide consistent logging, log retention, monitoring and alerting capabilities.
+5. Maintain and manage multiple container based environments.
+6. Dynamically scale and provision new environments
+7. Create interfaces to ingest and process data from new providers.
+
+Executive statement
+
+Their on prem worked well for years but major investment and training team on distinctly different systems, managing 
+similar but separate environments, and responding to outages have been result of misconfigured systems, inadequate 
+capacity to manage spikes in traffic, and inconsistent monitoring practices. they want to use GCP to leverage
+scalability, resilient platform that can span multiple environments and provide consistent stable user experience
+that positions for future growth.
+
+
+Solution
+--------
+
+Let me start from technical requirement first 
+
+1. Maintain Legacy interface with insurance providers with connectivity to on prem systems and cloud providers.
+
+--> Its a hybrid architecture having systems and platforms in on prem and also in GCP. We can have Cloud Interconnect with backup connectivity
+between  onprem and GCP.
+
+2. Provide consistent way to manage customer facing apps that are container based. 
+
+--> We can use Cloud Run 
+
+Refer : https://repository-images.githubusercontent.com/222889627/468d8800-0b93-11ea-8c42-c8c137f589b0
+
+
 
 
  
