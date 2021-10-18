@@ -1,12 +1,12 @@
 
-Architecting Systems in the Cloud
+### Architecting Systems in the Cloud
 https://www.roitraining.com/course-838-architecting-systems-in-the-cloud/
 
-Create Architecture diagrams using draw.io
+### Create Architecture diagrams using draw.io
 
 https://www.youtube.com/watch?v=N_tFyuQw0Ws  
 
-Login using gmail account and access below url
+### Login using gmail account and access below url
 
 https://cloud.google.com/icons/  (click on draw.io at the bottom which opens  draw.io in screen)
 https://app.diagrams.net/?splash=0&libs=gcp
@@ -16,41 +16,35 @@ https://app.diagrams.net/?splash=0&libs=gcp
 draw.io code and windows/linux installers (you can install in windows as desktop version)
 https://github.com/jgraph/drawio-desktop
 
-Good SpringBoot GCP tutorials  -
+### Good SpringBoot GCP tutorials  -
 https://codelabs.developers.google.com/spring?hl=en
-
 
 Features
 Spring Cloud GCP offers a wide collection of libraries that make it easier to use Google Cloud Platform from Spring Framework applications.
 
 https://spring.io/projects/spring-cloud-gcp
 
-Spring Framework Support
+### Spring Framework Support
 https://cloud.google.com/products/tools
-
 
 The repository also contains code samples to help you develop your application.
 https://github.com/GoogleCloudPlatform/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples
 
-
-Tutorials 
+### Tutorials 
 https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app#cloud-shell_1
 
 
-Gke key components
-
+### GKE key components
 https://youtu.be/lbCn0EGZ9Io
 
-Create give cluster and deploy sample website
-
+### Create give cluster and deploy sample website
 https://youtu.be/vIKy3pDz3jM
 
 
-Deploy Spring Boot App in  AppEngine
+### Deploy Spring Boot App in  AppEngine
 
 Downloaded App Engine and installed - https://cloud.google.com/sdk/docs/install
 youtube link follwed - https://www.youtube.com/watch?v=0zJUK-SwPqQ
-
 
 ### The gcloud tool cheat sheet
 https://cloud.google.com/sdk/docs/cheatsheet
@@ -62,5 +56,5 @@ https://stackoverflow.com/questions/51358617/upload-a-file-to-google-cloud-stora
 ### Spring Cloud Code Samples for all GCP Services
 https://github.com/GoogleCloudPlatform/spring-cloud-gcp
 
-
-
+### Scripting with gcloud: a beginner’s guide to automating GCP tasks
+https://cloud.google.com/blog/products/management-tools/scripting-with-gcloud-a-beginners-guide-to-automating-gcp-tasks
