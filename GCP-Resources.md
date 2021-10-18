@@ -107,4 +107,5 @@ https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-trace?hl=
 ### Deploy a Spring Boot Java app to Kubernetes on Google Kubernetes Engine
 
 Use Jib to create the container image and push it to the Container Registry
+
 ./mvnw -DskipTests com.google.cloud.tools:jib-maven-plugin:build \-Dimage=gcr.io/$GOOGLE_CLOUD_PROJECT/hello-java:v1
