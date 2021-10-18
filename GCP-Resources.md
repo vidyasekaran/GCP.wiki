@@ -55,3 +55,12 @@ youtube link follwed - https://www.youtube.com/watch?v=0zJUK-SwPqQ
 ### The gcloud tool cheat sheet
 https://cloud.google.com/sdk/docs/cheatsheet
 
+### Upload a file to Google Cloud Storage (Java)
+
+https://github.com/GoogleCloudPlatform/spring-cloud-gcp/tree/main/spring-cloud-gcp-data-datastore
+
+https://stackoverflow.com/questions/51358617/upload-a-file-to-google-cloud-storage-java
+
+
+
+
