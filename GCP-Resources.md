@@ -49,7 +49,9 @@ https://youtu.be/vIKy3pDz3jM
 Deploy Spring Boot App in  AppEngine
 
 Downloaded App Engine and installed - https://cloud.google.com/sdk/docs/install
-
 youtube link follwed - https://www.youtube.com/watch?v=0zJUK-SwPqQ
 
+
+### The gcloud tool cheat sheet
+https://cloud.google.com/sdk/docs/cheatsheet
 
