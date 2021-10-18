@@ -97,3 +97,8 @@ https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-ma
 ### Cache data from a Spring Boot app with Memorystore
 
 https://codelabs.developers.google.com/codelabs/cloud-spring-cache-memorystore?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#0
+
+
+### Distributed tracing with Spring Cloud Sleuth and Cloud Trace
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-trace?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#0
