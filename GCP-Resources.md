@@ -113,3 +113,8 @@ Use Jib to create the container image and push it to the Container Registry
 ### Deploy a Spring Boot Java app to Kubernetes on Google Kubernetes Engine
 
 https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#11
+
+### Spring Boot application with Cloud Spanner
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-spanner?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#0
+
