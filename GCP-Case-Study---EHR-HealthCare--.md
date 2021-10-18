@@ -3,6 +3,11 @@ am taking notes from below links for case studies in an intention to provide sol
 https://cloud.google.com/certification/guides/professional-cloud-architect/
 https://services.google.com/fh/files/blogs/master_case_study_ehr_healthcare.pdf
 
+Compute Selection /Storage / decision refer
+
+Refer : https://github.com/vidyasekaran/GCP/wiki/GCP-Services---Compute,-Storage-decision
+
+
 
 EHR HealthCare - Provides electronic health record software to the medical industry. Its a SAS to multinational medical offices, hospitals etc.
 
@@ -59,9 +64,34 @@ between  onprem and GCP.
 
 2. Provide consistent way to manage customer facing apps that are container based. 
 
---> We can use Cloud Run 
+--> We can use Cloud Run (its a managed service so scalablity, HA is built in and taken care by GCP)
 
-Refer : https://repository-images.githubusercontent.com/222889627/468d8800-0b93-11ea-8c42-c8c137f589b0
+3. Provide Secure and high performance connection between on prem and gcp cloud.
+
+--> Use Cloud Interconnect to connect onprem and gcp
+--> We can use Loading Balancer (Unified interface, built in DDOS Support) and  CDN for quickly loading static pages.
+--> We can configure Cloud Armour @ GCP Side for protecting gcp resource from cross site scripting, sql injection, ddos and
+    provision to have allow/deny list. You can see vulnerablities in  security command center and also in cloud monitoring dashboard.
+--> I also suggest to use Apigee API Gateway or cloud run so that front end can consume the apis.
+
+4. Provide consistent logging, log retention, monitoring and alerting capabilities.
+
+  --> Cloud Logging, Cloud Monitoring and Health checks to be setup
+
+
+5. Maintain and manage multiple container based environments.
+ 
+   --> Anthos can be leveraged to manage multiple container environements.
+
+  
+6. Dynamically scale and provision new environments
+   
+   --> Frontends are deployed in Cloud run and backends in Anthos so scalibility is covered.
+   --> For provisioning new environments we can use terraforms scripts to create new environments
+
+7. Create interfaces to ingest and process data from new providers.
+
+
 
 
 
