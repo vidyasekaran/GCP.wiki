@@ -93,3 +93,7 @@ save-book: Saves a book to Cloud Datastore: save-book <title> <author> <year>
 ### Retrieving Credentials/Secrets from Secret Manager with Spring Boot
 
 https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-manager?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#0
+
+### Cache data from a Spring Boot app with Memorystore
+
+https://codelabs.developers.google.com/codelabs/cloud-spring-cache-memorystore?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#0
