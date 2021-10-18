@@ -61,3 +61,30 @@ https://cloud.google.com/blog/products/management-tools/scripting-with-gcloud-a-
 
 @ShellComponent - That informs Spring that we want to use this class as a source for CLI commands. The methods annotated with @ShellMethod will be exposed as CLI commands in our application.
 
+https://codelabs.developers.google.com/codelabs/cloud-spring-datastore?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#7
+
+Example Code:
+
+@ShellComponent
+@SpringBootApplication
+public class DemoApplication {
+
+@ShellMethod("Saves a book to Cloud Datastore: save-book <title> <author> <year>")
+  public String saveBook(String title, String author, int year) {
+     Book savedBook = this.bookRepository.save(new Book(title, author, year));
+     return savedBook.toString();
+  }
+
+When you run the code you will get Shell 
+
+$ ./mvnw spring-boot:run
+
+shell:>
+
+shell:> help  (list all commands for the java source code)
+find-all-books: Loads all books
+find-by-author: Loads books by author: find-by-author <author>
+find-by-author-year: Loads books by author and year: find-by-author-year <author> <year>
+find-by-year-after: Loads books published after a given year: find-by-year-after <year>
+remove-all-books: Removes all books
+save-book: Saves a book to Cloud Datastore: save-book <title> <author> <year>
