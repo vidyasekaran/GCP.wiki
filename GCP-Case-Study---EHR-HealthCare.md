@@ -97,17 +97,17 @@ BR1. On-board new insurance providers as quickly as possible.
 
    --> 2. Create backend microservice and deployed in cloudrun which will be triggered once the data file is uploaded in cloud store or PubSub.
        Reference : https://cloud.google.com/blog/topics/developers-practitioners/cloud-run-story-serverless-containers
+                   https://storage.googleapis.com/gweb-cloudblog-publish/images/Cloud-Run_v4-12-21bookVersion.max-1600x1600.jpeg
 
    
-
-
-
 BR2. Provide minimum 99.9% availability for all customer facing systems.
 
     --> Frontends are deployed in Cloud run (automatic redundancy is implicitly builtin) so high availability is automatically taken care.
         https://cloud.google.com/blog/topics/developers-practitioners/cloud-run-story-serverless-containers
 
-BR3. Provide centralized visibility and proactive action on system performance and usage. 
+BR3. Provide centralized visibility and proactive action on system performance and usage.
+     --> Setup Cloud Monitoring to gain visibility into the performance, availability, and health of your applications and infrastructure.
+ 
 BR4. Increase ability to provide insights into healthcare trends.
 BR5. Reduce latency to all customers.
 BR6. Maintain Regulatory compliance.
