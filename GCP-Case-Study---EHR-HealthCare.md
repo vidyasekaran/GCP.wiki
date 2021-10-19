@@ -57,16 +57,16 @@ Solution
 
 Let me start from technical requirement first 
 
-1. Maintain Legacy interface with insurance providers with connectivity to on prem systems and cloud providers.
+TR1. Maintain Legacy interface with insurance providers with connectivity to on prem systems and cloud providers.
 
 --> Its a hybrid architecture having systems and platforms in on prem and also in GCP. We can have Cloud Interconnect with backup connectivity
 between  onprem and GCP.
 
-2. Provide consistent way to manage customer facing apps that are container based. 
+TR2. Provide consistent way to manage customer facing apps that are container based. 
 
 --> We can use Cloud Run (its a managed service so scalablity, HA is built in and taken care by GCP)
 
-3. Provide Secure and high performance connection between on prem and gcp cloud.
+TR3. Provide Secure and high performance connection between on prem and gcp cloud.
 
 --> Use Cloud Interconnect to connect onprem and gcp
 --> We can use Loading Balancer (Unified interface, built in DDOS Support) and  CDN for quickly loading static pages.
@@ -74,26 +74,38 @@ between  onprem and GCP.
     provision to have allow/deny list. You can see vulnerablities in  security command center and also in cloud monitoring dashboard.
 --> I also suggest to use Apigee API Gateway or cloud run so that front end can consume the apis.
 
-4. Provide consistent logging, log retention, monitoring and alerting capabilities.
+TR4. Provide consistent logging, log retention, monitoring and alerting capabilities.
 
   --> Cloud Logging, Cloud Monitoring and Health checks to be setup
 
 
-5. Maintain and manage multiple container based environments.
+TR5. Maintain and manage multiple container based environments.
  
-   --> Anthos can be leveraged to manage multiple container environements.
+   --> Anthos can be leveraged to manage multiple container environments.
 
   
-6. Dynamically scale and provision new environments
+TR6. Dynamically scale and provision new environments
    
-   --> Frontends are deployed in Cloud run and backends in Anthos so scalibility is covered.
+   --> Frontends are deployed in Cloud run and backends in Anthos so scalability is covered.
    --> For provisioning new environments we can use terraforms scripts to create new environments
 
-7. Create interfaces to ingest and process data from new providers.
+TR7. Create interfaces to ingest and process data from new providers.
+BR1. On-board new insurance providers as quickly as possible.
+   --> Create backend service and expose it via cloud endpoints. This service to process and ingest data into bigquery db.
 
 
 
+BR2. Provide minimum 99.9% availability for all customer facing systems.
 
+    --> Frontends are deployed in Cloud run (automatic redundancy is implicitly builtin) so high availability is automatically taken care.
+        https://cloud.google.com/blog/topics/developers-practitioners/cloud-run-story-serverless-containers
+
+BR3. Provide centralized visibility and proactive action on system performance and usage. 
+BR4. Increase ability to provide insights into healthcare trends.
+BR5. Reduce latency to all customers.
+BR6. Maintain Regulatory compliance.
+BR7. Decrease infra admin cost.
+BR8. Make predictions and generate report on industry trends based on provider data.
 
 
  
