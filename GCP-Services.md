@@ -46,3 +46,7 @@ another failover, in this case perform a failback.
 
 NOTE: You can create a read replica from master database screen
       and you have option to failover  in master db screen.
+
+
+*** CloudRun ***
+https://cloud.google.com/blog/topics/developers-practitioners/cloud-run-story-serverless-containers
