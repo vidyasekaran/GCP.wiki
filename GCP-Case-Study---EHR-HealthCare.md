@@ -91,7 +91,14 @@ TR6. Dynamically scale and provision new environments
 
 TR7. Create interfaces to ingest and process data from new providers.
 BR1. On-board new insurance providers as quickly as possible.
-   --> Create backend service and expose it via cloud endpoints. This service to process and ingest data into bigquery db.
+
+   --> 1. Create backend microservice and deployed in cloudrun and expose it via cloud endpoints. 
+          This service to process and ingest data into bigquery db.
+
+   --> 2. Create backend microservice and deployed in cloudrun which will be triggered once the data file is uploaded in cloud store or PubSub.
+       Reference : https://cloud.google.com/blog/topics/developers-practitioners/cloud-run-story-serverless-containers
+
+   
 
 
 
