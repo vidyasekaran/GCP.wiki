@@ -109,14 +109,18 @@ BR3. Provide centralized visibility and proactive action on system performance a
      --> Setup Cloud Monitoring to gain visibility into the performance, availability, and health of your applications and infrastructure.
  
 BR4. Increase ability to provide insights into healthcare trends.
+     --> Cloud Monitoring and Cloud Logging can be setup.
 
 BR5. Reduce latency to all customers.
+     --> CDN and Cloud MemoryStore can be setup 
 
 BR6. Maintain Regulatory compliance.
 
 BR7. Decrease infra admin cost.
+     --> We can develop IAAS provisioning script written in terraform.
 
 BR8. Make predictions and generate report on industry trends based on provider data.
-
+     --> For Predictions using ML you can process the data using services like **Cloud Datalab**, 
+        **Cloud ML Engine** and store the refined data in BigTable/BigQuery.
 
  
