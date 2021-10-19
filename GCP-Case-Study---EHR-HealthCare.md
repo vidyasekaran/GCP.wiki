@@ -109,9 +109,13 @@ BR3. Provide centralized visibility and proactive action on system performance a
      --> Setup Cloud Monitoring to gain visibility into the performance, availability, and health of your applications and infrastructure.
  
 BR4. Increase ability to provide insights into healthcare trends.
+
 BR5. Reduce latency to all customers.
+
 BR6. Maintain Regulatory compliance.
+
 BR7. Decrease infra admin cost.
+
 BR8. Make predictions and generate report on industry trends based on provider data.
 
 
