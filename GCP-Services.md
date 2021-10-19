@@ -50,3 +50,5 @@ NOTE: You can create a read replica from master database screen
 
 *** CloudRun ***
 https://cloud.google.com/blog/topics/developers-practitioners/cloud-run-story-serverless-containers
+
+CloudRun can be invoked via HTTPS, gRPC, WebSockets, Trigger from Pub/Sub, Running services on a schedule: You can use Cloud Scheduler to securely trigger a Cloud Run service on a schedule. 
