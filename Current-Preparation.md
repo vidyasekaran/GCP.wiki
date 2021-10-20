@@ -65,13 +65,36 @@ Automatic - scale based on cpu utilization, throughput utilization, max concurre
 basic (supported by standard only) - recommended for adhoc workload, tries to keep cost low, high latency is possible
 Manual - configure specific number of instances to run, adjust number of instances manually based on load.
 
-c. Cloud Functions -
+c. Cloud Functions - U want to execute code when an event happens ex: file uploaded to cloud storage, log written to cloud logging
+error message arrives to pub/sub. 
 
-d. Cloud Run -
+Run code in response to events, no need to worry about scalability and availability. 
+
+Pay only for what you use - number of invocations, compute time of invocation, amount of memory and cpu provisioned. 
+
+Time Bound - default 1 min and max 9 minutes (540 sec)
+
+Each execution runs in a separate instance.
+
+**Event** - Upload object to Cloud Storage
+
+**Trigger** - which function to trigger when this event occured
+
+**Function** - Take event data and perform action.
+
+Events can be triggered from CloudStorage, FireStore, Firebase, pub/sub, HTTP GET, PUT,POST, Stack driver logging.
+
+
+d. Cloud Run - Fully managed server less platform for containerized apps, 
+               Pay per use (CPU, Memory, Request and Network), easily portable to any containerized platforms, no limitation in binary,
+               dependencies, and language, you can maintain multiple versions of service, check logs, setup ingress requests, can split
+               traffic to different services.
+
+Cloud Run for Anthos - Deploy your workload to anthos cluster
 
 2. GCP Storage Services
 
-Cloud Storage (Object Storage) -
+Cloud Storage (Object Storage) - 
 
 Block Storage (Persistend disk) - 
 
