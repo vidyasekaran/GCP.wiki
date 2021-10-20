@@ -14,7 +14,36 @@ a. Compute Engine -
 
                3rd select OS 
 
-b. App Engine -
+WebServer Setup with Compute engine Startup - Management - put in startup script
+
+Simplify VM Creation with instance template - You mention VM Instance details (Machine type, image, labels, startup script and other properties)
+                                            - We can create a single VM instance or Group (Managed Instance Group)
+                                            - can be used to create vm or mig in different regions/zones.
+
+Reduce launch time with custom image - installing softwares via startup script at launch of VM instances increases boot time. so we can use custom image.
+
+We can create custom image from vm instance, a persistent disk, a snapshot, another image or file in cloud storage.
+
+Best practice is to create an image with all corporate security standards inbuilt and create an image.
+
+Prefer custom image compared to startup script.
+
+Once image is created then go ahead create an instance from the image. You can create instance template from the image also.
+
+Select disk attached to vm and click on 3 dots to select create image (others are create snapshot, clone disk, create instance). we need to 
+stop the instance and create image. we need not install softwares now as its already part of the image.
+
+
+
+b. App Engine - its PAAS, serverless, support preconfigured runtimes, connects to variety of gcp storage, auto LB and Scaling, 
+Managed platform updates and App Health Monitoring, App versioning and traffic splitting.
+
+Standard - When you want to run app in language specific sandboxes (Java, Go, PHP, Python etc).
+           App within sandbox is completely isolated from OS,VM and other apps.
+
+Flexible - Runs within docker container, it uses virtual machines, support any runtime, provide access to background processes and local disks.
+
+
 c. Cloud Functions -
 d. Cloud Run -
 
