@@ -133,6 +133,21 @@ Important features :
 
 Enables: HA, AutoScaling, Resiliency.
 
+Cloud Load Balancing - Choosing Load Balancer
+
+https://cloud.google.com/load-balancing/images/choose-lb.svg
+
+External - HTTP/HTTPS - HTTP(S) LB
+External - TCP traffic - SSL Offload Yes - SSL Proxy
+External - TCP Traffic - SSL Offload No  - Global LB or IPV6 - yes - Tcp proxy
+External - TCP Traffic - SSL Offload No  - Global LB or IPV6 - No - Preserve client ip - No - Tcp proxy
+External - TCP Traffic - SSL Offload No  - Global LB or IPV6 - No - Preserve client ip - Yes - Network TCP/UDP LB
+
+
+Internal - TCP traffic --Internal TCP/UDP LB
+Internal - UDP traffic --Internal TCP/UDP LB
+Internal - HTTP or HTTPS --Internal HTTPS LB
+
 
 3. GCP Storage Services
 
