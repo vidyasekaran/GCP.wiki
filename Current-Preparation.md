@@ -148,12 +148,25 @@ Internal - TCP traffic --Internal TCP/UDP LB
 Internal - UDP traffic --Internal TCP/UDP LB
 Internal - HTTP or HTTPS --Internal HTTPS LB
 
+Configuring Https LB
+
+HTTPS LB has 3 parts:
+
+1. Backend config - Directs incoming traffic to an instance group. You can use a storage bucket to serve content.
+
+  Backend Service - Group of backends 
+  Backend         - MIG 
+
+2. Host and path rules - Determine how your traffic will be directed. if you dont specify any rules, traffic
+will be sent to default backend service. 
+
+3. Frontend config - Your ip address, protocal and port. This is the IP to which your client requests will come in to.
 
 3. GCP Storage Services
 
 Cloud Storage (Object Storage) - 
 
-Block Storage (Persistend disk) - 
+Block Storage (Persistent disk) - 
 
 Local SSD -
 
