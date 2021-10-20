@@ -59,8 +59,14 @@ max timeout        1 to 10 mins               60 mins
 local disk         mostly. can write to disk  yes, ephermal new disk on each start
 SSH for debug      No                         Yes
 
+Scaling - 
+
+Automatic - scale based on cpu utilization, throughput utilization, max concurrent request
+basic (supported by standard only) - recommended for adhoc workload, tries to keep cost low, high latency is possible
+Manual - configure specific number of instances to run, adjust number of instances manually based on load.
 
 c. Cloud Functions -
+
 d. Cloud Run -
 
 2. GCP Storage Services
