@@ -43,6 +43,22 @@ Standard - When you want to run app in language specific sandboxes (Java, Go, PH
 
 Flexible - Runs within docker container, it uses virtual machines, support any runtime, provide access to background processes and local disks.
 
+Application Component hierarchy - One project can contain multiple services (microservices also) and each service can have multiple versions.
+option to rollback and split traffic available. Application is a container that holds all services and its versions.
+
+App Engine Comparision
+
+Feature            Standard                   Flexible
+
+Pricing            Instance                   vcpu, memory and persistent disk
+scaling            Manual/Basic/Automatic     Manual/Automatic
+Scaling to 0       Yes                        No. Min 1 instance
+Instance startup   seconds                    Minutes
+Rapid scaling      yes                        no
+max timeout        1 to 10 mins               60 mins
+local disk         mostly. can write to disk  yes, ephermal new disk on each start
+SSH for debug      No                         Yes
+
 
 c. Cloud Functions -
 d. Cloud Run -
