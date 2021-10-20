@@ -17,7 +17,7 @@ their software at a fast pace.
 Existing Technical Environment - 
 
 1. Currently hosted in multiple colocation facilities. 
-2. Customer facing apps are web based containerized to run in GCK in multiple clusters.
+2. Customer facing apps are web based containerized to run in GKE in multiple clusters.
 3. Data is stored in MYSQL, MYSQL Server, Redis and MongoDB.
 4. EHR is hosting multiple legacy interfaces with insurance providers on prem. No plan to upgrade to new system now. 
 5. Users are managed in MS Active Directory and monitoring done via opensource tools.
@@ -122,5 +122,4 @@ BR7. Decrease infra admin cost.
 BR8. Make predictions and generate report on industry trends based on provider data.
      --> For Predictions using ML you can process the data using services like **Cloud Datalab**, 
         **Cloud ML Engine** and store the refined data in BigTable/BigQuery.
-
  
