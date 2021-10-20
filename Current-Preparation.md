@@ -92,7 +92,49 @@ d. Cloud Run - Fully managed server less platform for containerized apps,
 
 Cloud Run for Anthos - Deploy your workload to anthos cluster
 
-2. GCP Storage Services
+Instance Groups
+
+Managed Instance Group - Idential VMs created using an instance template.
+
+Important Features:
+
+Maintain certain number of instances if an instance crashes, MIG launches another.
+
+Detect App failures using health checks (Self Healing) 
+
+Increase and decrease instances based on load (AutoScaling)
+
+Add load balancer to distribute load
+
+Create instances in multiple zones (regional MIGs)
+  - Regional MIGs provide higher availablity compared to zonal MIGs
+
+Release new app versions without downtime
+  - Rolling updates 
+  - Canary Deployment
+
+UnManaged Instance Group 
+
+No Self healing, autoscaling support but can have different VM config.
+
+2. Cloud Load Balancers -
+
+Cloud Load Balancing
+
+Distributes user traffic across instances of an application in single region or multiple regions
+
+-> Fully distributed, s/w defined managed service
+
+Important features : 
+
+   Health check - route to healthy instances (recover from failures)
+   Auto Scaling 
+   Global load balancing with single anycast ip (also supports internal load balancing)
+
+Enables: HA, AutoScaling, Resiliency.
+
+
+3. GCP Storage Services
 
 Cloud Storage (Object Storage) - 
 
@@ -102,7 +144,7 @@ Local SSD -
 
 FileStore - 
 
-3. GCP Database 
+4. GCP Database 
 
 Cloud SQL -
 
