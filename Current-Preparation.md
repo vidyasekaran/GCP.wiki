@@ -356,14 +356,14 @@ Provide connection speed to 10 Gbps or 100 Gbps
 
 GCP (Compute + Cloud Router) ---Colocation (Google peer edge (BGP)) ---Onprem router
 
-Partner Interconnect -
+**Partner Interconnect -**
 
 Your n/w might not meet Google cloud dedicated interconnect facility
 Communication happens through service provider network, not via public internet
 Preferred to use for very low latency app
 Provide connection speed 50 mbps gbps or 50 gbps
 
-Direct Peering - 
+**Direct Peering -** 
 
 Direct connection b/w on prem n/w and GCP
 
@@ -382,7 +382,7 @@ Need to contact Google for change in destination IP range
 Standard egress charges for other destination
 
 
-Carrier Peering -
+**Carrier Peering -**
 
 Connection b/w on prem n/w and Google cloud via 3rd party carrier
 
@@ -393,13 +393,34 @@ No upfront setup cost
 Need to pay for both egress traffic and service provider fee
 
 
-Direct Peering  	
+**Direct Peering ** 	
 
-Cloud VPN
+**Cloud VPN**
 
 IPSec VPN connection is established between networks
 Data is encrypted
 Data travels over internet
 HA VPN provides 99.99% availablity
 classic VPN provides 99.9% availablity
-2 pair of connection is establishes with Peer VPN Gateway @ onprem and  Cloud VPN Gateway and Cloud Router on GCP Side
+2 pair of connection is establishes with Peer VPN Gateway @ onprem and  Cloud VPN Gateway and Cloud Router on GCP Side.
+
+**Cloud Router**
+
+Fully manged gcp service that manages dynamic routes and scales with network traffic. 
+Cloud router works with legacy and vpc network. Cloud router can be used in GCP side
+where hybrid connectivity is made between  onprem and GCP.
+
+Cloud router can be used with Cloud VPN and Cloud interconnect option. 
+Cloud router is not supported for direct peering or carrier peering options.
+
+In a hybrid connectivty between onprem and GCP CloudRouter connects Google VPN Gateway on GCP 
+side and Peer Gateway on on prem sideand it uses  VPN tunnel, BGP session to publish the new 
+IP addresses to on prem.
+
+Default and subnet routers are static routes...in Auto VPC these are automatically created.
+These routes determine how data packets travel from source to destination. Static routes
+need to be updated manually in routing table. its suitable for smaller network and it
+is also not fault tolerant.
+
+
+
