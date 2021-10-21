@@ -187,7 +187,7 @@ NoSQL
 
 Cloud Datastore - Managed Serverless nosql document database, support ACID transactions, sql like queries, indexes
 
-Cloud firestore  (next version of datastore) - Serverless managed nosql document db, supports ACID txns, consistency mobile and web client libs.
+Cloud firestore  (next version of datastore) - Serverless managed nosql document db,  consistency mobile and web client libs.
 
 Both Datastore and Firestore are for apps that need 0 to few TBs.
 
