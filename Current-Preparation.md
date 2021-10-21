@@ -174,13 +174,26 @@ FileStore -
 
 4. GCP Database 
 
-Cloud SQL -
+Cloud SQL - Regional RDBMS DB for upto few TBs, it scales vertically only.
 
-Cloud Spanner -
+Cloud Spanner - Global RDBMS for upto multiple PBs and 99.999% availability with horizontal scaling. 
 
-Cloud BigTable -
+Cloud BigQuery - OLAP db use columnar storage, high compression, distributes data to multiple cluster nodes, execute single query across multiple nodes
 
-FireStore -
+
+NoSQL 
+
+
+
+Cloud Datastore - Managed Serverless nosql document database, support ACID transactions, sql like queries, indexes
+
+Cloud firestore  (next version of datastore) - Serverless managed nosql document db, supports ACID txns, consistency mobile and web client libs.
+
+Both Datastore and Firestore are for apps that need 0 to few TBs.
+
+Cloud BigTable - NOT Serverless but Managed Nosql wide column db, Recommended for data size > 10 tb to several petabytes, not suitable
+for transaction workload as it only supports single row transactions only and not multiple row transactions. 
+
 
 MemoryStore -
 
