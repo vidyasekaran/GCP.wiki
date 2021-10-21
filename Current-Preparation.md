@@ -423,4 +423,35 @@ need to be updated manually in routing table. its suitable for smaller network a
 is also not fault tolerant.
 
 
+**Cloud DNS**
 
+kinda DB which stores IP Address and other data, it provides to query ip address based on name.
+Authoritative server holds DNS records like A,AAAA,CNAME
+Non Authoritative server construct a cache file based on previous query
+
+A records - is a mapping between a DNS resource and a domain name. Each individual DNS record
+has a type (name and number), an expiration time (time to live) and type-specific data.
+Some of the commonly used record types are:
+
+A     : Address record, which maps host names to their IPV4 address.
+AAAA  : IPV6 Address record, which maps host names to their IPV6 Address.
+CNAME : Cannonical name record which specifies alias name.
+
+
+**Cloud CDN**
+
+What is CDN (Content delivery network) - Say video streaming - all user request should be
+served in minimum latency. Suppose a user is far way from server then latency is too large
+this is where CDN can help. In CDN we have Origin Server and Google Edge location.
+Data from origin server is cached in the Edge location and its servered, if data is not
+present in edge location then another edge location is invoked and if no data returned
+then orgin server is contacted.
+
+Features
+
+Global Presence
+Any cast single IP address
+Highly optimized
+Supports Cloud monitoring
+SSL Supported
+Support for signed cookie 
