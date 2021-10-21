@@ -198,13 +198,13 @@ MemoryStore - in memory db, 2 options redis and memcache, used to store persiste
 
 MongoDB Atlas -
 
-GCP Networking
+### GCP Networking
 
-4. VPC - Virtual Private Cloud - its our own isolated network in GCP, we can secure resource from unauthorized access, and secure
+4. **VPC** - Virtual Private Cloud - its our own isolated network in GCP, we can secure resource from unauthorized access, and secure
 communication between your cloud resources, its a global resource, it contains multiple subnets each subnet belong
 to a specific region.
 
-VPC Subnets - 
+**VPC Subnets -** 
 
 private ip address 
 
@@ -232,3 +232,77 @@ vpc n/w peering allows connecting with other vpc in different project or organiz
 for hybrid connectivity we need to use Cloud VPN / Cloud interconnect / partner interconnect
 Flow log enables monitoring of traffic in VPC
 Firewall audit logs enable monitoring and debugging of VPC Firewall rules
+
+
+Smaller n/w within VPC - it cannot go beyond a single region, each subnet has a route
+we can have subnet for dev or testing environments. You can control traffic for each
+subnets independently. Say if 10.20.0.0/24 is assigned to a subnet then the resources
+within the subnet will get ip address within the CIDR range.
+
+For high availablity you can create a resource say compute engine in 2 different 
+zones within a subnet.
+
+**Custom VPC **
+
+created explicitly, 2 modes - automode & custom mode
+auto mode is like a template to create subnet in your vpc & create subnets in all regions
+In auto mode subnets are assigned IP address range from predefined IP address range 10.128.0.0/9
+Default firewall rules can also be created using auto mode VPC
+Auto mode VPC also has default subnet routes created inside it to allow communication via internal ip
+Route to allow internet access via internet gateway is also created by auto mode VPC
+
+Custom mode VPC is most flexible VPC and majorly used in prod
+no default subnets are created in case of custom mode VPC
+No default firewall rule in case of Custom VPC
+Default routes are created to allow internet access from VM inside VPC
+Default route for internal communication between VM via interal ip
+
+Custom VPC with Auto mode (here subnet, firewall rules and routes are auto created)
+
+Custom VPC with Custom mode ( we need to create manually the subnet, firewall rules and routes)
+
+The secondary alias ip address range  while container load balancing in GKE Cluster.
+
+
+Premium and standard n/w services - standard support regional Load balancer only where as
+premium supports global and regional lbs.
+
+High performance and low latency go for premium
+
+if u want global lb then use premium tier
+
+if your users are spread across globe and want to minimize internet hops then go with premium
+
+**Shared VPC**
+
+Same organization only.
+
+When we want to share the resources within VPC with different projects want to access 
+then we go for shared VPC.
+
+A host project can have a Shared VPC network and one or more service projects can be
+attached to the subnet present in the shared vpc.
+
+If you are building a web app and want to reuse some UI from different GPC Projects
+then you can share those projects using shared VPC and proceed with building the UI
+
+**VPC Peering**
+
+Can be same or different organization. we use this to route traffic between 
+2 VPCs that enable to route traffic b/w them privately. You will need to 
+configure 2 VPCs for VPC peering however the IPs should not overlap.
+
+Once VPC Peering is setup between 2 VPCs then the routes are copied
+across both VPCs.
+
+**Bastion host** - it has internal and also external ip address. When we have only
+internal ip addresses assigned for all our compute instance and if we want
+to access those compute servers to login then we need to 
+setup bastion host.
+
+**NAT Gateway** - Regional resource; if our private compute instances want to access internet
+to download software then we need NAT Gateway, it gets an external ip address
+so we are not exposing internal vms to outside world. 
+
+if you want 2 VPC to talk then it uses external network. If you want 2 VPCs to 
+talk using internal ips then use VPC Peering.
