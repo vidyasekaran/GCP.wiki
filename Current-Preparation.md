@@ -192,10 +192,9 @@ Cloud firestore  (next version of datastore) - Serverless managed nosql document
 Both Datastore and Firestore are for apps that need 0 to few TBs.
 
 Cloud BigTable - NOT Serverless but Managed Nosql wide column db, Recommended for data size > 10 tb to several petabytes, not suitable
-for transaction workload as it only supports single row transactions only and not multiple row transactions. 
+for transaction workload as it only supports single row transactions only and not multiple row transactions. Store timeseries data.
 
-
-MemoryStore -
+MemoryStore - in memory db, 2 options redis and memcache, used to store persistent data in memory, quicker to retrieve.
 
 MongoDB Atlas -
 
