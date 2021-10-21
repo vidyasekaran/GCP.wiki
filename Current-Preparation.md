@@ -306,3 +306,100 @@ so we are not exposing internal vms to outside world.
 
 if you want 2 VPC to talk then it uses external network. If you want 2 VPCs to 
 talk using internal ips then use VPC Peering.
+
+Pricing
+
+No charge for VPC Creation
+
+Ingress traffic is free
+
+Comm b/w VM in same zone is free.
+
+Egress traffic charged (b/w 2 regions or a region and internet).
+charging for different region is different
+
+Premium tier n/w service is charged higher
+
+External IP address is chargeable
+
+Flow logs and firewall logs are chargeable
+
+Hybrid Networking Introduction
+
+Connect Onprem and Google CloudPlatform
+
+Cloud Interconnect - 
+
+Dedicated Interconnect - connect your onprem n/w to your google cloud VPC n/w by
+connecting a new fiber to your equipment. uses internal ip addresses. 
+
+features
+
+High Availablity
+Low Latency
+Private Google Acess
+Reliability
+No VPN
+Internal IP communication
+
+Data is secure as we avoid public internet. VPN tunnel or NAT to connect from onprem to 
+Google Cloud since its internal ips. if latency is primary req go for this as 
+data replication, data transfer or DR etc
+
+For dedicated interconnect you need a colocation facility
+
+Dedicated interconnect can be used only when your n/w meet google dedicated interconnect colocation
+Communication happens via Internal IP
+Preferred to use for very low latency application
+Provide connection speed to 10 Gbps or 100 Gbps
+
+
+GCP (Compute + Cloud Router) ---Colocation (Google peer edge (BGP)) ---Onprem router
+
+Partner Interconnect -
+
+Your n/w might not meet Google cloud dedicated interconnect facility
+Communication happens through service provider network, not via public internet
+Preferred to use for very low latency app
+Provide connection speed 50 mbps gbps or 50 gbps
+
+Direct Peering - 
+
+Direct connection b/w on prem n/w and GCP
+
+Connect to Google edge location
+
+Direct access to G Suite and Google Services
+
+No upfront setup cost
+
+Discounted egress rate charges
+
+Need to contact Google to enable discount rates
+
+Need to contact Google for change in destination IP range
+
+Standard egress charges for other destination
+
+
+Carrier Peering -
+
+Connection b/w on prem n/w and Google cloud via 3rd party carrier
+
+Access to Google App
+
+No upfront setup cost
+
+Need to pay for both egress traffic and service provider fee
+
+
+Direct Peering  	
+
+Cloud VPN
+
+IPSec VPN connection is established between networks
+Data is encrypted
+Data travels over internet
+HA VPN provides 99.99% availablity
+classic VPN provides 99.9% availablity
+2 pair of connection is establishes with Peer VPN Gateway @ onprem and  Cloud VPN Gateway and Cloud Router on GCP Side
