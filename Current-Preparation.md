@@ -198,4 +198,37 @@ MemoryStore - in memory db, 2 options redis and memcache, used to store persiste
 
 MongoDB Atlas -
 
-4. 
+GCP Networking
+
+4. VPC - Virtual Private Cloud - its our own isolated network in GCP, we can secure resource from unauthorized access, and secure
+communication between your cloud resources, its a global resource, it contains multiple subnets each subnet belong
+to a specific region.
+
+VPC Subnets - 
+
+private ip address 
+
+Class A  10.0.0.0  - 10.255.255.255
+
+Class B 172.16.0.0 - 172.31.255.255
+
+Class C 192.168.0.0 - 192.168.255.255
+
+Classless interdomain range (CIDR) 192.168.0.0/20
+
+CIDR Notation - 192.168.4.12/20  - /20 is subnet mask
+
+192.168.0.0/20 = 32-20 = 12
+
+Number of host = 2 ^ 12 = 4096
+
+Each VPC reside in project
+one project can contain upto 5 VPC network
+subnet is a smaller network within VPC -
+IP address is assigned within a subnet not VPC
+firewall rules inside vpc control ingress and egress traffic
+shared vpc allows to create sharable resources across multiple VPC in same project
+vpc n/w peering allows connecting with other vpc in different project or organization
+for hybrid connectivity we need to use Cloud VPN / Cloud interconnect / partner interconnect
+Flow log enables monitoring of traffic in VPC
+Firewall audit logs enable monitoring and debugging of VPC Firewall rules
