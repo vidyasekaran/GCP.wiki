@@ -468,3 +468,45 @@ Resource location -
                        Global       - Disk Image, Snapshot, network
 
 Qutos - define resouce limits
+
+
+IAM - Member
+
+Used by application or vm instance
+Not used by person
+Have no password
+Used RSA key pairs for authentication
+Not member of GSuite
+
+
+IAM - Permission
+
+Most granular operation that can be performed on a 
+cloud resource
+Follows the pattern service.resource.verb
+example:  pubsub.subscription.publish
+Permissions are not assigned directly
+Multiple permission grouped into role
+
+
+IAM - Role
+
+Collection of permission
+Controls level of access for cloud resource
+
+
+Primitive Role
+
+Project level role, viewer, editor, owner
+viewer - read only permissions
+editor - both read and write permissions
+owner - read, write and management permissions like
+access control and billing mgmt.
+
+Predefined Role
+
+Provide granualar access for a specific resource
+Managed by Google Cloud
+Multiple roles can be assigned to single user/identity
+
+example :   roles/bigquery.jobUser
