@@ -455,3 +455,16 @@ Highly optimized
 Supports Cloud monitoring
 SSL Supported
 Support for signed cookie 
+
+**Cloud IAM**
+
+Resource - Anything you create in cloud. 
+
+Resource location -
+                       Zone         - VM, Persistent Disk
+                       Region       - CloudSQL
+                       Dual Region  - Cloud Storage Bucket
+                       Multi Region - CloudSpanner
+                       Global       - Disk Image, Snapshot, network
+
+Qutos - define resouce limits
