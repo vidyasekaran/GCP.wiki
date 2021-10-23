@@ -56,6 +56,8 @@ https://stackoverflow.com/questions/51358617/upload-a-file-to-google-cloud-stora
 ### Spring Cloud Code Samples for all GCP Services
 https://github.com/GoogleCloudPlatform/spring-cloud-gcp
 
+https://github.com/spring-cloud/spring-cloud-gcp
+
 ### Scripting with gcloud: a beginner’s guide to automating GCP tasks
 https://cloud.google.com/blog/products/management-tools/scripting-with-gcloud-a-beginners-guide-to-automating-gcp-tasks
 
@@ -118,3 +120,6 @@ https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes?hl=e
 
 https://codelabs.developers.google.com/codelabs/cloud-spring-spanner?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#0
 
+### use service account in spring boot app to access gcp resources
+
+https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-secretmanager-sample
