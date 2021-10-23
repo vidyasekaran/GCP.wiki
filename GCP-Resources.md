@@ -122,6 +122,9 @@ https://codelabs.developers.google.com/codelabs/cloud-spring-spanner?hl=en&conti
 
 ### use service account in spring boot app to access gcp resources
 
+This link has better explanation about using service account 
+https://dzone.com/articles/bootiful-gcp-to-production-88
+
 https://docs.spring.io/spring-cloud-gcp/docs/1.0.0.M1/reference/htmlsingle/
 
 https://cloud.google.com/docs/authentication/production#auth-cloud-explicit-java
