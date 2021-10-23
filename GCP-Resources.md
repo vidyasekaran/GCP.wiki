@@ -124,6 +124,8 @@ https://codelabs.developers.google.com/codelabs/cloud-spring-spanner?hl=en&conti
 
 https://docs.spring.io/spring-cloud-gcp/docs/1.0.0.M1/reference/htmlsingle/
 
+https://cloud.google.com/docs/authentication/production#auth-cloud-explicit-java
+
 https://github.com/spring-cloud/spring-cloud-gcp/blob/main/spring-cloud-gcp-samples/spring-cloud-gcp-config-sample/src/main/resources/bootstrap.properties
 
 https://stackoverflow.com/questions/60762324/how-to-specify-the-gcp-credential-location-in-application-properties-file-for-u
