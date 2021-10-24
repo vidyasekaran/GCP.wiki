@@ -150,26 +150,56 @@ https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samp
 https://docs.spring.io/spring-cloud-gcp/docs/1.0.0.M1/reference/htmlsingle/
 
 
-### Create new workspace in GCP follow steps
+### Create new workspace in local and How to Checkin project pulled from git and push it to gcp
 
-Repo : https://github.com/vidyasekaran/spring-cloud-gcp-1
-https://cloud.google.com/source-repositories/docs/authentication#generate_a_key_pair
+1. Create a repository and also setup ssh in gcp refer : https://cloud.google.com/source-repositories/docs/authentication#generate_a_key_pair
 
-Register the SSH key with Google Cloud.
+2. Add a new repository myrepo in local E:\workspace\myrepo  and from gcp - https://source.cloud.google.com/repos
+
+3. You will be show below  steps Refer *notes
+
+4. open 2 command prompt 1 for git clone from git example : https://github.com/vidyasekaran/spring-cloud-gcp-1
+and another to git clone ssh://duvarakan1948@gmail.com@source.developers.google.com:2022/p/iaptest-328809/r/myrepo
+
+5. copy the folder you cloned from git (E:\workspace\new-gcp-repository\spring-cloud-gcp-1) and paste it in E:\workspace\myrepo
+
+6. now from E:\workspace\myrepo do
+
+>  git remote show origin  (to see origin points to GCR)
+
+> git add .
+
+> git status
+
+> E:\workspace\myrepo>git commit -m "test"
+
+> E:\workspace\myrepo>git push -u origin master
+
+
+*notes
+
 Clone this repository to a local Git repository:
 Clone with command line
 $
-git clone ssh://duvarakan1948@gmail.com@source.developers.google.com:2022/p/iaptest-328809/r/new-gcp-repository
+git clone ssh://duvarakan1948@gmail.com@source.developers.google.com:2022/p/iaptest-328809/r/myrepo
 
 Or clone with VS Code Clone
 Note: This may display the following message that is safe to ignore:
 "warning: You appear to have cloned an empty repository."
 Switch to your new local Git repository:
 $
-cd new-gcp-repository
+cd myrepo
 
 After you've committed code to your local Git repository, push it to this repository:
 $
 git push -u origin master
 
-Once you've completed all these steps, refresh your browser.
+### Helpful sites 
+
+https://github.com/vidyasekaran/spring-cloud-gcp-1
+
+https://stackoverflow.com/questions/4089430/how-can-i-determine-the-url-that-a-local-git-repository-was-originally-cloned-fr
+
+https://xenovation.com/blog/source-control-management/git/how-to-change-remote-git-repository
+
+https://git-scm.com/docs/git-push
