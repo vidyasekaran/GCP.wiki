@@ -175,6 +175,7 @@ and another to git clone ssh://duvarakan1948@gmail.com@source.developers.google.
 
 > E:\workspace\myrepo>git push -u origin master
 
+7. Now setup this project in STS E:\workspace\myrepo\spring-cloud-gcp-storage
 
 *notes
 
