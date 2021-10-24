@@ -148,3 +148,28 @@ https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samp
 ### complete gcp spring documentation
 
 https://docs.spring.io/spring-cloud-gcp/docs/1.0.0.M1/reference/htmlsingle/
+
+
+### Create new workspace in GCP follow steps
+
+Repo : https://github.com/vidyasekaran/spring-cloud-gcp-1
+https://cloud.google.com/source-repositories/docs/authentication#generate_a_key_pair
+
+Register the SSH key with Google Cloud.
+Clone this repository to a local Git repository:
+Clone with command line
+$
+git clone ssh://duvarakan1948@gmail.com@source.developers.google.com:2022/p/iaptest-328809/r/new-gcp-repository
+
+Or clone with VS Code Clone
+Note: This may display the following message that is safe to ignore:
+"warning: You appear to have cloned an empty repository."
+Switch to your new local Git repository:
+$
+cd new-gcp-repository
+
+After you've committed code to your local Git repository, push it to this repository:
+$
+git push -u origin master
+
+Once you've completed all these steps, refresh your browser.
