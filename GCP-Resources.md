@@ -1,3 +1,10 @@
+NOTE: Important note 
+
+https://spring.io/projects/spring-cloud-gcp
+
+Spring Cloud GCP is no longer part of the Spring Cloud release train. The new repository location is https://github.com/GoogleCloudPlatform/spring-cloud-gcp. Check out the migration guide to upgrade from version 1.x to 2.0.0.
+
+
 
 ### Architecting Systems in the Cloud
 https://www.roitraining.com/course-838-architecting-systems-in-the-cloud/
