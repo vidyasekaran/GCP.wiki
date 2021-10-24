@@ -204,3 +204,13 @@ https://stackoverflow.com/questions/4089430/how-can-i-determine-the-url-that-a-l
 https://xenovation.com/blog/source-control-management/git/how-to-change-remote-git-repository
 
 https://git-scm.com/docs/git-push
+
+### For Google Cloud Repository related refer below
+
+https://cloud.google.com/source-repositories/docs
+
+### Adding a repository as a remote
+
+https://cloud.google.com/source-repositories/docs/adding-repositories-as-remotes#windows
+
+### OR in cloudshell you can git clone from git:url
