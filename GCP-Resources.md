@@ -122,6 +122,11 @@ https://codelabs.developers.google.com/codelabs/cloud-springboot-kubernetes?hl=e
 
 **https://github.com/spring-cloud**
 
+**Examples with Documentation**
+
+https://github.com/spring-cloud/spring-cloud-gcp
+
+
 https://codelabs.developers.google.com/codelabs/cloud-spring-spanner?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den%230#0
 
 ### use service account in spring boot app to access gcp resources
