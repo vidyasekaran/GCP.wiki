@@ -510,3 +510,159 @@ Managed by Google Cloud
 Multiple roles can be assigned to single user/identity
 
 example :   roles/bigquery.jobUser
+
+---
+
+25/10/2021
+
+Google Kubernetes Engine
+
+container orchestration - provide cluster mgmt - 1 cluster - many vm servers.
+Features -  Autoscaling,service discovery, load balancer, self healing, 0 downtime deployments
+Managed kubernetes service - minimize operations with auto-repair (repair failed nodes) and
+auto-upgrade (use latest version of k8s always) features.
+provides pod and cluster autoscaling 
+enable cloud logging and cloud monitoring with simeple configuration.
+
+lab : create a cluster and deploy a microservice
+
+1. Create a kubernetes cluster with the default node pool.
+   gcloud container clusters create or use cloud console
+
+2. from cloud shell set project id
+   gcloud config set project my-kubernetes-project-304910
+
+3. connect to cluster - go to cluster click on 3 dots - click on connect you will get command
+gcloud container clusters get-credentials vidya-cluster-1 --zone us-central1-c --project iaptest-328809
+
+
+4. create deployment 
+kubectl create deployment hello-world-rest-api --image=in28min/hello-world-rest-api:0.0.1.RELEASE
+
+5.Check deployment 
+
+kubectl get deployment
+
+6. Expose it you actually are creating a service
+
+kubectl expose deployment hello-world-rest-api --type=LoaderBalancer --port=8080
+
+7.kubectl get services (check the service which runs)
+
+you create a deployment and expose it via  a service.
+
+8. kubectl get services --watch (check and get external ip and test it )
+
+http://ip:8080/hello-world
+
+9. Scale pods from 1 to 3 instances
+
+kubectl scale deployment hello-world-rest-api --replicas=3
+
+check once again > kubectl get services
+
+watch curl url
+
+10. kubectl get pods
+
+NOTE: you cannot increase pod to say 1000 for that you 1st need to increse number of nodes
+
+11. Increase number of nodes in your kubernetes cluster:
+
+gcloud container clusters resize vidya-cluser-1 --node-pool default-pool --num-nodes=2 --zone=us-central1-cgcloud container clusters get-credentials vidya-cluster-1 --zone us-central1-c
+
+12. Instead of manually scaling pods and nodes we can automatically
+Setup auto scaling for your microservice:
+
+    kubectl autoscale deployment hello-world-rest-api --max=10 --cpu-percent=70
+    (Also called horizontal pod autoscaling -HPA -kubectl get hpa)
+
+13. We cannot just keep increase pods as we also need to increase number of nodes so
+Setup autoscaling for your kubernets cluster
+
+gcloud container clusters update cluster-name --enable-autoscaling --min-nodes=1 --max-nodes=10
+
+14. Add some app config in config maps for your microservice
+
+config map - kubectl create configmap todo-web-app-config --from-literal=RDS_DB_NAME=todos
+
+kubectl get configmap
+
+kubectl get configmap hello-world-config
+
+kubectl describe configmap hello-world-config 
+
+For config map refer : https://phoenixnap.com/kb/kubernetes-configmap-create-and-use
+
+15. add password config for your microservice
+
+kubernetes secrets -  kubectl create secret generic todo-web-application-secrets-1 
+--from-literal=RDS_PASSWORD=dummytodos
+
+kubectl get secret
+
+kubectl describe secret todo-web-application-secrets-1 
+
+
+----
+
+Kubernetes Secrets – How to Create, Use and Access Secrets
+https://phoenixnap.com/kb/kubernetes-secrets 
+
+
+16. Exploring kubernetes deployments with YAML declarative config
+    go to gcp - cluster - workload you can get yaml which you can modify and save 
+    it can bring down pod or increase node. you can also run command and achieve same result
+
+    kubectl apply -f deployment.yaml
+
+
+
+Encryption in GCP using KMS
+
+Lab: Attaching a boot disk encrypted with CMEK to a new VM
+Lab: Attaching a CMEK to a new CloudStorage bucket
+
+Exploring Object Storage in GCP - Cloud Storage
+
+
+Objects & Buckets, Storage Classes, Versioning, Lifecycle Management, Encrypting Cloud Storage,
+MetaData, bucket lock
+
+Lab: Create a Cloud Storage bucket and store objects.
+Lab: Add a rule to delete object after 30 days 
+Lab : Add data retention policy and locking it.
+Lab : Transfer data online using gsutil to cloudstorage
+Lab : Allow user limited time access to your object using Signed URL.
+      Create key for service account/user with desired permission
+      create signed url with key and upload to cloud store
+      gs://vidya-practise-bucket/Resumes/cloud-dna-mas-29e62a008168.json
+
+      gsutil signurl -d 10m gs://vidya-practise-bucket/Resumes/cloud-dna-mas-29e62a008168.json gs://vidya-practise-bucket/Resumes/GCP_StudyPlan.txt
+
+--
+
+PubSub -Reliable, Scalable, fully managed asynchrounous messaging service.
+
+Advantages - Decoupling, Availability, Scalability, Durability
+Supports both pull and push 
+Publisher sender of message
+Subscrier receiver of message - both pull and push
+
+pull - subscriber makes HTTPS requests to pubsub.googleapis.com
+push - subscriber provide web hook endpoint at the time of registration
+when message is recd on topic, a https post request is sent to web hook 
+
+Lab: Create a topic and a publisher and 2 subscriber, publish message and receive it in subscribers
+ 
+
+Cloud DataFlow
+--------------
+
+Lab: Create a dataprocessing pipeline using cloud dataflow with help of word count.
+
+cloud-dna-mas-29e62a008168.json allows access to your cloud resources, so store it securely. Learn more
+C:\Users\vidyasekaran.duvar\Downloads\cloud-dna-mas-29e62a008168.json
+
+create service account refere
+https://cloud.google.com/iam/docs/creating-managing-service-account-keys#creating_service_account_keys
