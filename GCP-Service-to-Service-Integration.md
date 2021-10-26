@@ -174,9 +174,12 @@ https://cloud.google.com/pubsub/docs/overview
 
      CloudScheduler    | Pub/Sub          |      Created a job and scheduled to run every 1 minute which writes to a topic
                                                  https://cloud.google.com/scheduler/docs/quickstart
-
-
+                                                 
  ***
+     CloudScheduler    | Cloud Functions  |      Created a job and scheduled to run every 1 minute invokes cloud function
+                                              
+                                                 https://rominirani.com/google-cloud-functions-tutorial-using-the-cloud-scheduler-to-trigger-your-functions-756160a95c43
+ ***  
  **Ingest to/from - Bigquery** Loading Efficieny, tools and methods explained
 
 https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained-data-ingestion
