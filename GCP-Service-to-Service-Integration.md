@@ -91,7 +91,7 @@ https://cloud.google.com/architecture/mobile-gaming-analysis-telemetry#streaming
 
                                                  gsutil mb -c standard -l ${REGION} gs://${VIDEO_CLIPS_BUCKET}
 
-                                                ** Create a Pub/Sub notification for the bucket:**
+                                                **Create a Pub/Sub notification for the bucket:**
 
                                                  gsutil notification create -t ${GCS_NOTIFICATION_TOPIC} 
                                                 -f json gs://${VIDEO_CLIPS_BUCKET}
