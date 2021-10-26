@@ -666,3 +666,227 @@ C:\Users\vidyasekaran.duvar\Downloads\cloud-dna-mas-29e62a008168.json
 
 create service account refere
 https://cloud.google.com/iam/docs/creating-managing-service-account-keys#creating_service_account_keys
+
+
+---
+
+Understanding Pods in kubernetes
+
+Its a smallest deployable unit in kubernets
+
+List pods
+
+kubectl get pods
+
+Pods is where our microservices run. Single pod can have multiple containers but mostly one pod have one container inside of which
+a microservices run.
+
+To check in how many pod our microservice run
+
+kubectl get deployment
+
+kubectl get pods -o wide (shows external ip address also)
+
+All containers in a pod share
+
+ip address
+port
+network
+volumes
+storage
+
+Deploy new version of image to kubernetes
+
+kubectl set image deployment hello-world-rest-api hello-world-api=in28min/hello-world-rest-api:0.0.2.RELEASE
+
+To get the url of above deployment
+
+kubectl get services
+
+
+
+A deployment is created for each microservice:
+Deployment represents a microservice (with all its releases)
+Deployment manages new releases ensuring zero downtime.
+
+Replica set ensures that a specific number of pods are running for a specific microservice version
+
+To See which version of microservice the replicaset runs
+
+kubectl get replicasets
+
+kubectl get pods
+
+kubectl delete pod 
+
+if you delete a pod replicaset will bring up the number of pods it runs
+
+If you want only one pod to run instead of 2 then 
+
+kubectl scale deployment hello-world-rest-api --replicas=1
+
+kubectl get replicasets
+
+
+Deploy V2 of microservice - Creates a new replica set
+
+kubectl set image deployment m1 m1=m1:v2
+
+v2 replica set is created
+
+Deployment updates V1 replicaset and V2 replica set based on the release strategies
+
+
+### Usually you create a deployment and expose it via LoadBalancer like below..However this way you need to have so many loadbalancers
+exposing your microservices which is not desirable..thats where you will expose all your microservices as NodePort and use ingress
+to expose it to outside world###
+
+kubectl create deployment hello-world-rest-api --image=in28min/hello-world-rest-api:0.0.1.RELEASE
+
+Check deployment
+
+kubectl get deployment
+
+Expose it you actually are creating a service
+
+kubectl expose deployment hello-world-rest-api --type=LoaderBalancer --port=8080
+
+---
+
+Kubernetes Services
+
+Each pod has its own ip address
+
+### How do you ensure that external users are not impacted when:
+
+A pod fails and is replaced by replica set
+
+A new release happens and all existing pods of old release are replaced by ones of new release.
+
+
+Create Service
+
+kubectl expose deployment name --type=LoadBalancer --port=80
+
+Expose PODs to outside world using a stable IP address
+Ensure that external world doesnot get impacted as pods go down and come up
+
+3 Types :
+
+ClusterIP : Exposes service on a cluster-internal IP
+Usecase: you want your microservice only to be available inside the cluster (Intra cluster communication)
+
+LoadBalancer: Expose service externally using a cloud providers load balancer
+UseCase : you want to crate individual LoadBalancers for each microservice
+
+NodePort: Exposes service on each nodes ip at a static port (the nodeport)
+UseCase: You do not want to create an external Load Balancer for each microservice (You can create one ingress component to
+load balance multiple microservices)
+
+
+We have Deployments, Services (ClusterIP, NodePort, LoadBalancer) and Ingress
+
+Kubernetes Ingresses are collection of rules for routing external HTTP(S) traffic to Services. 
+You can create ingresses using the services tab.
+
+
+Ingress
+
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: gateway-ingress
+  namespace: dev
+spec:
+  rules:
+  - http:
+      paths:
+      - path: /currency-exchange/*
+        backend:
+          serviceName: currency-exchange
+          servicePort: 8000
+      - path: /currency-conversion/*
+        backend:
+          serviceName: currency-conversion
+          servicePort: 8100
+
+Recommended approach for providing external access to services in a cluster
+
+Provides load balancing and SSL termination.
+Control traffic by defining rules on the ingress resource.
+Recommendation: NodePort service for each microservice.  Expose using an ingress.
+Advantage: One load balancer can serve multiple microservices!
+
+Reference :
+
+https://matthewpalmer.net/kubernetes-app-developer/articles/kubernetes-ingress-guide-nginx-example.html
+
+
+
+Labels and selectors
+
+apiVersion: v1
+kind: Pod
+metadata:
+ name: label-demo
+ labels:
+  environment: production
+  tier: frontend
+
+Application storage in kubernetes cluster
+
+Volume is abstraction over filesystem and blockstorage..You can create and attached a volume to a pod it acts as a directory all containers
+within that pod can access the storage.
+
+2 types of volume - Ephemeral Volume (destroy with POD start/restart) and Persistent Volume - its like persistent disk attached to 
+compute engine vm instance. Persistent volume is not lost due to vm restarts.
+
+kind: PersistentVolume
+apiVersion: v1
+metadata:
+  name: pv0001
+  labels:
+    type:local
+spec:
+ capacity:
+   storage: 10Gi
+ accessModes:
+    -ReadWriteOnce
+    hostPath:
+     path: "/tmp/data01"
+
+Cluster Types
+
+Single Zone - 
+
+Multi zone - 
+
+Regional - 
+
+
+
+command to select this
+
+kubectl get pods -l environment=production,tier=frontend
+
+Understanding Best Practices - Docker Image
+
+
+Deleting GKE delete it in below order
+
+Service - loadbalancer - deployment (kubectl)- cluster (gcloud)- project
+
+
+kubectl delete service hello-world-rest-api
+
+kubectl delete deployment hello-world-rest-api
+
+gcloud container clusters delete my-cluster --zone us-central1-c
+
+Lab : Create Kubernetes Cluster thru GCP Console
+
+Lab : Create Kubernetes Cluster using gcloud and kubectl command
+
+Lab : Deploy ngnix server to Kubernetes cluster and expose it with loadbalancer.
+
+
