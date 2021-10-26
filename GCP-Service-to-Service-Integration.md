@@ -171,6 +171,12 @@ https://cloud.google.com/pubsub/docs/overview
                                                   NOTE: You can also use **Cloud Function** to ingest data from pub/sub to BigQuery
                                                   https://medium.com/@milosevic81/copy-data-from-pub-sub-to-bigquery-496e003228a1
  ***
+
+     CloudScheduler    | Pub/Sub          |      Created a job and scheduled to run every 1 minute which writes to a topic
+                                                 https://cloud.google.com/scheduler/docs/quickstart
+
+
+ ***
  **Ingest to/from - Bigquery** Loading Efficieny, tools and methods explained
 
 https://cloud.google.com/blog/topics/developers-practitioners/bigquery-explained-data-ingestion
