@@ -37,10 +37,30 @@ https://medium.com/bb-tutorials-and-thoughts/how-to-run-java-apis-on-gcp-cloud-r
 
 Dockerize Java JPA (H2) project - Build an image - Tag  and push it to gcr here project name is very important otherwise you will get permission error  iaptest-328809- Run it via Cloud Run
 
-
-
 docker tag cloud-run-api gcr.io/iaptest-328809/cloud-run-api:v1
 docker push gcr.io/iaptest-328809/cloud-run-api:v1
+
+### Lab : Create a Kind in Cloud Datastore and do CRUD from Java API
+
+git clone : https://github.com/spring-cloud/spring-cloud-gcp
+cd spring-cloud-gcp/spring-cloud-gcp-samples/spring-cloud-gcp-data-datastore-basic-sample
+
+Open the code in Cloud Shell Editor 
+
+1. Modify application.properties to include project id like below
+
+spring.cloud.gcp.datastore.project-id=iaptest-328809
+#spring.cloud.gcp.datastore.credentials.location=<datastore-specific-credentials>
+spring.cloud.gcp.datastore.namespace=spring-demo
+logging.level.root=WARN
+
+2. Create a Kind  in Cloud DataStore  in  'spring-demo' namespace.
+
+3. Refer Code : https://github.com/spring-cloud/spring-cloud-gcp
+
+# Clone All your spring boot GCP source code from here and execute via cloud shell and play with shell editor
+https://github.com/spring-cloud/spring-cloud-gcp
+
 
 
 
