@@ -1,7 +1,8 @@
+# Flow : File uploaded to cloudstorage bucket is notified to a topic and springboot app consumes the object and publish it to another topic.
 
 https://medium.com/bb-tutorials-and-thoughts/gcp-how-to-subscribe-and-send-pubsub-messages-in-spring-boot-app-b27e2e8863e3
 
-Flow : File uploaded to cloudstorage bucket is notified to a topic and springboot app consumes the object and publish it to another topic.
+
 
 
 You can perform below 2 labs using above..
@@ -26,6 +27,12 @@ gsutil notification list gs://my-dummy-bucket
 ### Lab : How To Subscribe and Send PubSub Messages to another topic in Spring Boot App
 
 We have cloud storage and there is a subscription created on the Bucket folder. As soon as we put any file in the cloud storage the message is sent to the Subscription and the Spring Boot receives the details and does some processing and sends these details as a message to another topic.
+
+# How To Run Java APIs on GCP Cloud Run
+https://medium.com/bb-tutorials-and-thoughts/how-to-run-java-apis-on-gcp-cloud-run-af5dd5f14
+
+
+
 
 ### Maven commands to build and run
 
