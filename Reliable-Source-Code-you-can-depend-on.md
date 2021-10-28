@@ -29,8 +29,18 @@ gsutil notification list gs://my-dummy-bucket
 We have cloud storage and there is a subscription created on the Bucket folder. As soon as we put any file in the cloud storage the message is sent to the Subscription and the Spring Boot receives the details and does some processing and sends these details as a message to another topic.
 
 # How To Run Java APIs on GCP Cloud Run
+
+
 https://medium.com/bb-tutorials-and-thoughts/how-to-run-java-apis-on-gcp-cloud-run-af5dd5f14
 
+**You will learn **
+
+Dockerize Java JPA (H2) project - Build an image - Tag  and push it to gcr here project name is very important otherwise you will get permission error  iaptest-328809- Run it via Cloud Run
+
+
+
+docker tag cloud-run-api gcr.io/iaptest-328809/cloud-run-api:v1
+docker push gcr.io/iaptest-328809/cloud-run-api:v1
 
 
 
