@@ -31,3 +31,4 @@ We have cloud storage and there is a subscription created on the Bucket folder. 
 
 mvn clean install
 mvn springboot:run
+mvn -DskipTests=true clean install
