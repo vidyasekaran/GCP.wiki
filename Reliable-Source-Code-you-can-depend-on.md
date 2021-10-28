@@ -78,3 +78,7 @@ cd  spring-cloud-gcp-samples/spring-cloud-gcp-data-datastore-basic-sample
 mvn clean install
 mvn spring-boot:run
 mvn -DskipTests=true clean install
+
+### Using Service account to authenticate
+
+https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-bigquery-sample
