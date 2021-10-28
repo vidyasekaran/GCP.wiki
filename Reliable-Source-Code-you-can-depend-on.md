@@ -63,10 +63,12 @@ logging.level.root=WARN
 
 2. Create a Kind  in Cloud DataStore  in  'spring-demo' namespace.
 
-3. Refer Code : https://github.com/spring-cloud/spring-cloud-gcp
+3. Refer Code : https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples
 
-# Clone All your spring boot GCP source code from here and execute via cloud shell and play with shell editor
-https://github.com/spring-cloud/spring-cloud-gcp
+# Clone All your spring boot GCP source code from here you cd into spring-cloud-gcp-samples directory and execute via cloud shell and play with shell editor
+
+git clone https://github.com/spring-cloud/spring-cloud-gcp
+cd  spring-cloud-gcp-samples/spring-cloud-gcp-data-datastore-basic-sample
 
 
 
