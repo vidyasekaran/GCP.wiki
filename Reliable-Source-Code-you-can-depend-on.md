@@ -42,6 +42,13 @@ docker push gcr.io/iaptest-328809/cloud-run-api:v1
 
 ### Lab : Create a Kind in Cloud Datastore and do CRUD from Java API
 
+You can learn
+
+1. How to use DatastoreRepository same like  Spring Data JPA to perform CRUD operation.
+
+2. Use CustomPromptProvider for your API so you will get options in command line.
+
+
 git clone : https://github.com/spring-cloud/spring-cloud-gcp
 cd spring-cloud-gcp/spring-cloud-gcp-samples/spring-cloud-gcp-data-datastore-basic-sample
 
