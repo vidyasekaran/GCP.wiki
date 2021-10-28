@@ -26,3 +26,8 @@ gsutil notification list gs://my-dummy-bucket
 ### Lab : How To Subscribe and Send PubSub Messages to another topic in Spring Boot App
 
 We have cloud storage and there is a subscription created on the Bucket folder. As soon as we put any file in the cloud storage the message is sent to the Subscription and the Spring Boot receives the details and does some processing and sends these details as a message to another topic.
+
+### Maven commands to build and run
+
+mvn clean install
+mvn springboot:run
