@@ -30,5 +30,5 @@ We have cloud storage and there is a subscription created on the Bucket folder. 
 ### Maven commands to build and run
 
 mvn clean install
-mvn springboot:run
+mvn spring-boot:run
 mvn -DskipTests=true clean install
