@@ -79,6 +79,12 @@ mvn clean install
 mvn spring-boot:run
 mvn -DskipTests=true clean install
 
+Ref: https://mydeveloperplanet.com/2019/04/10/deploy-spring-boot-app-to-gcp-app-engine/
+
+### Deploy Spring Boot App to GCP App Engine
+
+https://mydeveloperplanet.com/2019/04/10/deploy-spring-boot-app-to-gcp-app-engine/
+
 ### Using Service account to authenticate
 
 Create a new service account, download its private key and point the spring.cloud.gcp.credentials.location property to it.
