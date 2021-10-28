@@ -81,4 +81,7 @@ mvn -DskipTests=true clean install
 
 ### Using Service account to authenticate
 
+Create a new service account, download its private key and point the spring.cloud.gcp.credentials.location property to it.
+Such as: spring.cloud.gcp.credentials.location=file:/path/to/creds.json
+
 https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-bigquery-sample
