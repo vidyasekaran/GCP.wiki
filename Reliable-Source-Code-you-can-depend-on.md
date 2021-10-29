@@ -149,3 +149,4 @@ spring.cloud.gcp.credentials.location=file:iaptest-328809-ff9c3af42c04.json
 You need to create a service account and add cloudsql admin role and generate key and it downloads in local, you need to copy it in the
 project and setup like above.
 
+gcloud sql connect userdb --user=root --quiet
