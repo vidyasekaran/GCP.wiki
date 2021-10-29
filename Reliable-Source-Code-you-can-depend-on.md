@@ -150,3 +150,9 @@ You need to create a service account and add cloudsql admin role and generate ke
 project and setup like above.
 
 gcloud sql connect userdb --user=root --quiet
+
+
+# Using Secret Manager to store and reteive passwords etc 
+
+Refer : https://spring-gcp.saturnism.me/app-dev/cloud-services/secret-management
+Src : https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-secretmanager-sample
