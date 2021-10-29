@@ -156,3 +156,6 @@ gcloud sql connect userdb --user=root --quiet
 
 Refer : https://spring-gcp.saturnism.me/app-dev/cloud-services/secret-management
 Src : https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-secretmanager-sample
+
+**You can go to Secret Manager in GCP to create a secret or use cmd line below**
+echo -n "qwerty" | gcloud secrets create order-db-password --data-file=- --replication-policy=automatic
