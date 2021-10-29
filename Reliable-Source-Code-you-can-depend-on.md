@@ -107,3 +107,15 @@ Lab : Configure FireWall rules to all SSH into a Virtual machine.
 Lab : Configure Firewall rule to allow just bastion host to SSH into private machine in a subnet.
 Lab : Create a Custom VPC - 2 Subnets subnet-a, subnet-b, create 2 VMs one private in subnet-b 
       and another bastion host in subnet-a. Setup Firewall rule to allow SSH from bastion host to private machine.
+
+
+### Create cloudsql and connection from local
+
+Source code used is in samples - git clone https://github.com/vidyasekaran/spring-cloud-gcp.git
+
+setup service account
+
+https://cloud.google.com/docs/authentication/getting-started#windows
+
+service account (allow cloudsql access)
+C:\Users\shant\Downloads\iaptest-328809-ff9c3af42c04
