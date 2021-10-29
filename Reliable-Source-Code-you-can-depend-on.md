@@ -82,6 +82,11 @@ mvn -DskipTests=true clean install
 
 git checkout -b feature 
 
+fatal: The current branch feature has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+git push --set-upstream origin feature
+
 Ref: https://mydeveloperplanet.com/2019/04/10/deploy-spring-boot-app-to-gcp-app-engine/
 
 ### Deploy Spring Boot App to GCP App Engine
