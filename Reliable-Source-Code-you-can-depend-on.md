@@ -123,4 +123,29 @@ setup service account
 https://cloud.google.com/docs/authentication/getting-started#windows
 
 service account (allow cloudsql access)
+
+You need to create a service account and add cloudsql admin role and generate key and it downloads in local.
 C:\Users\shant\Downloads\iaptest-328809-ff9c3af42c04
+
+I created user and password in CloudSQL and added in properties file for it to work.
+
+spring.cloud.gcp.sql.database-name= create db and provide name here
+spring.cloud.gcp.sql.instance-connection-name=connection name you will get from cloudsql overview page
+
+# So app starts despite "table already exists" errors.
+spring.datasource.continue-on-error=true
+# Enforces database initialization
+spring.datasource.initialization-mode=always
+
+# Leave empty for root, uncomment and fill out if you specified a user
+spring.datasource.username=guru
+
+# Uncomment if root password is specified
+spring.datasource.password=guruguru
+
+spring.cloud.gcp.project-id=iaptest-328809
+spring.cloud.gcp.credentials.location=file:iaptest-328809-ff9c3af42c04.json
+
+You need to create a service account and add cloudsql admin role and generate key and it downloads in local, you need to copy it in the
+project and setup like above.
+
