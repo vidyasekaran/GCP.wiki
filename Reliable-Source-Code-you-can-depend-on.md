@@ -2,9 +2,6 @@
 
 https://medium.com/bb-tutorials-and-thoughts/gcp-how-to-subscribe-and-send-pubsub-messages-in-spring-boot-app-b27e2e8863e3
 
-
-
-
 You can perform below 2 labs using above..
 
 git source : git clone https://github.com/bbachi/spring-boot-gcp-pubsub.git
@@ -97,3 +94,8 @@ Create a new service account, download its private key and point the spring.clou
 Such as: spring.cloud.gcp.credentials.location=file:/path/to/creds.json
 
 https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samples/spring-cloud-gcp-bigquery-sample
+
+
+### Create bastion host and login into private machine
+
+https://www.youtube.com/watch?v=yMkyd_s3XEk
