@@ -79,6 +79,12 @@ mvn clean install
 mvn spring-boot:run
 mvn -DskipTests=true clean install
 
+### git commands
+
+**Switch from main branch to feature**
+
+git checkout -b feature 
+
 Ref: https://mydeveloperplanet.com/2019/04/10/deploy-spring-boot-app-to-gcp-app-engine/
 
 ### Deploy Spring Boot App to GCP App Engine
