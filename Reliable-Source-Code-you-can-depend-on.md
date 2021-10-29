@@ -99,3 +99,11 @@ https://github.com/spring-cloud/spring-cloud-gcp/tree/main/spring-cloud-gcp-samp
 ### Create bastion host and login into private machine
 
 https://www.youtube.com/watch?v=yMkyd_s3XEk
+
+
+Theory : Setup Firewall rule, Bastion host, 
+
+Lab : Configure FireWall rules to all SSH into a Virtual machine.
+Lab : Configure Firewall rule to allow just bastion host to SSH into private machine in a subnet.
+Lab : Create a Custom VPC - 2 Subnets subnet-a, subnet-b, create 2 VMs one private in subnet-b 
+      and another bastion host in subnet-a. Setup Firewall rule to allow SSH from bastion host to private machine.
