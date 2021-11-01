@@ -890,3 +890,83 @@ Lab : Create Kubernetes Cluster using gcloud and kubectl command
 Lab : Deploy ngnix server to Kubernetes cluster and expose it with loadbalancer.
 
 
+11/1/
+
+Todays Tasks (1/11)
+
+Theory :  
+
+1. Cloud Monitoring, Cloud Logging, Auditing, Cloud Debugger, Cloud Profiler, Cloud Error Reporting.
+
+2. Release Management in GCP : Deployment Approach - Recreate, Canary and A/B Testing, Rolling and 
+   Rolling with Additional Batch Blue Green and Shadown Testing, Exploring Deployment Approaches 
+   for MIGs, App Engine and GKE.
+
+
+
+Monitoring - Tools to monitor your infra
+
+Measure key aspects of service (Metrics)
+Create Visualizations (Graphs and Dashboard)
+Configure Alerts (when metrics are not healthy)
+
+Define Alerting Policies (Conditions, Notifications - multiple channels, documentation)
+
+
+
+Cloud Monitoring Workspace - Workspaces are needed to organize monitoring information.
+Workspace allows you to see monitoring information from multiple projects.
+
+Step1: Create workspace in a specific project i.e host project
+Step2: Add other GCP Projects (or AWS accounts) to the workspace
+
+
+Cloud Logging - Logs Explorer (Search, Sort & analyze using flexible queries).
+
+Logs Dashboard - Rich Visualization
+
+Logs Metrics - Capture metrics from logs (using queries/matching strings)
+
+Log Router  - Route different log entries to different destinations.
+
+Most managed services send logs directly to cloud logging.
+
+GKE
+App Engine
+Cloud Run
+
+Ingest logs from GCE Vms
+
+install logging agent (based on fluentd)
+Run logging agent on all VM instances
+
+Ingest logs from on premises: Use BindPlane tool from Blue medora
+Use cloud logging API
+
+Cloud Audit Logs
+
+Admin Activity logs - 
+Data Access Logs - 
+System event logs - 
+Policy deinied logs
+
+
+
+Lab : Create a cloud bucket and write a cloud function for file creation and log some details. Upload some files and check logs.
+
+Lab : Use Cloud Logging - Logs Explorer - Filter log by Search for log based on log information used in Cloud Function for logging.
+
+      1. You can filter the logs based on Resource, Log Name and Severity.
+      2. From log entries click on 3 dots to filter based on matching entries or matching substring.
+      3. Click on log each log entry to see details about which resrouce loged it, its severity, textPayload detail, timestamp etc.
+      4. Check Logs Storage (required, default), Logs Router which routes log based on fiters 
+      5. You can use Logs Router and add Sinks and build inclusion filters to send log to any destination example :  Cloud Storage bucket, Pub/Sub
+
+Lab : Explore Cloud Monitoring - Dashboard, Alerting, Uptime check, Metrics explorer
+
+Lab :Deploy a sample application to a Google Kubernetes Engine (GKE) cluster. Create a trace by sending an HTTP request to the sample application.
+Use the Cloud Trace interface to view the latency information of the trace you created.
+
+https://cloud.google.com/trace/docs/quickstart
+https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/trace/cloud-trace-demo-app/app/app.py
+
