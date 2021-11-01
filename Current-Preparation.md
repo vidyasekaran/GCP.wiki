@@ -953,8 +953,6 @@ Data Access Logs -
 System event logs - 
 Policy deinied logs
 
-
-
 Lab : Create a cloud bucket and write a cloud function for file creation and log some details. Upload some files and check logs.
 
 Lab : Use Cloud Logging - Logs Explorer - Filter log by Search for log based on log information used in Cloud Function for logging.
@@ -976,6 +974,9 @@ https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/trace/clo
 Lab : Create a Managed Instance Group and perform canary testing using Peform Rolling update to deploy new version of software.
 
 Lab : Deploy a VM instance using Deployment Manager.
+
+Lab : Use BigQuery Public Dataset and view data from cloud console.
+https://www.freecodecamp.org/news/google-bigquery-beginners-guide/
 
 Lab : Create Own Dataset, create table schema and query data in BigQuery tables from CloudConsole.
       use bq utility to select data
