@@ -894,6 +894,7 @@ Lab : Deploy ngnix server to Kubernetes cluster and expose it with loadbalancer.
 
 Todays Tasks (1/11)
 
+
 Theory :  
 
 1. Cloud Monitoring, Cloud Logging, Auditing, Cloud Debugger, Cloud Profiler, Cloud Error Reporting.
@@ -901,6 +902,8 @@ Theory :
 2. Release Management in GCP : Deployment Approach - Recreate, Canary and A/B Testing, Rolling and 
    Rolling with Additional Batch Blue Green and Shadown Testing, Exploring Deployment Approaches 
    for MIGs, App Engine and GKE.
+
+3. CI/CD Pipeline, Deployment manager.
 
 
 
@@ -970,3 +973,10 @@ Use the Cloud Trace interface to view the latency information of the trace you c
 https://cloud.google.com/trace/docs/quickstart
 https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/trace/cloud-trace-demo-app/app/app.py
 
+Lab : Create a Managed Instance Group and perform canary testing using Peform Rolling update to deploy new version of software.
+
+Lab : Deploy a VM instance using Deployment Manager.
+
+Lab : Create Own Dataset, create table schema and query data in BigQuery tables from CloudConsole.
+      use bq utility to select data
+      bq query --nouse_legacy_sql 'SELECT firstname,lastname FROM vidya_practise_bq_dataset1.address_table'
