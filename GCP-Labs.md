@@ -460,3 +460,133 @@ https://codelabs.developers.google.com/codelabs/cloud-spring-petclinic-cloudsql?
 
 **Retrieving Credentials/Secrets from Secret Manager with Spring Boot**
 https://codelabs.developers.google.com/codelabs/cloud-spring-cloud-gcp-secret-manager?hl=en&continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fspring%3Fhl%3Den#4
+
+
+# Labs Completed 
+
+Lab : Create Kubernetes Cluster thru GCP Console
+
+Lab : Create Kubernetes Cluster using gcloud and kubectl command
+
+Lab : Deploy ngnix server to Kubernetes cluster and expose it with loadbalancer.
+
+Lab : Deploy hello-world-rest-api and expose it via LoadBalancer using kubectl
+
+Lab : Write a cloud function to trigger it via HTTP
+
+Lab : Write a cloud function to trigger it cloud storage file creation
+
+Lab : Create a cloud storage bucket and set a notification on file creation send it to a pub/sub topic. 
+
+Lab : Create a pub/sub topic, a cloud function to be invoked when an object is published to topic.
+
+Lab : Create a Cloud Scheduler which writes a message to a pub/sub topic every 1 minute.
+
+Lab : Create a Cloud Scheduler which invokes a cloud function every minute.
+
+
+Encryption using KMS
+-------------------------------
+Lab: Attaching a boot disk encrypted with CMEK to a new VM
+Lab: Attaching a CMEK to a new CloudStorage bucket
+
+Cloud Storage
+--------------------
+Lab: Create a Cloud Storage bucket and store objects.
+Lab: Add a rule to delete object after 30 days 
+Lab : Add data retention policy and locking it.
+Lab : Transfer data online using gsutil to cloudstorage
+Lab : Allow user limited time access to your object using Signed URL.
+
+Pub/Sub
+-----------
+Lab: Create a topic and a publisher and 2 subscriber, publish message and receive it in subscribers
+
+
+Cloud DataFlow
+---------------------
+Lab: Create a dataprocessing pipeline using cloud dataflow with help of word count.
+
+
+GKE
+------
+
+lab : create a cluster and deploy a microservice
+
+
+1. Lab: create an Iam user and assign predefined roles to them
+
+2. Lab: Create Custom Role & Assign to IAM Member
+
+3. Lab: Create a service account in GCP with predefined roles 
+
+4. Lab : How to control and view audit logs in GCP
+
+5. Lab: Create a Compute Engine and install webserver in startup script and SSH into it.
+
+6. Lab: Simplify VM creation with Instance templates - with instance template 
+
+7. Lab : Create VM - Reducing launch time with a custom image.
+
+8. Lab : Create VM using instance template with custom image.
+
+9. Lab:  Create Managed Instance Group and a HTTP load balancer front facing the MIG
+
+
+Lab : Create a cloud bucket and write a cloud function for file creation and log some details. Upload some files and check logs.
+
+Lab : Use Cloud Logging - Logs Explorer - Filter log by Search for log based on log information used in Cloud Function for logging.
+
+      1. You can filter the logs based on Resource, Log Name and Severity.
+      2. From log entries click on 3 dots to filter based on matching entries or matching substring.
+      3. Click on log each log entry to see details about which resrouce loged it, its severity, textPayload detail, timestamp etc.
+      4. Check Logs Storage (required, default), Logs Router which routes log based on fiters 
+      5. You can use Logs Router and add Sinks and build inclusion filters to send log to any destination example :  Cloud Storage bucket, Pub/Sub
+
+Lab : Explore Cloud Monitoring - Dashboard, Alerting, Uptime check, Metrics explorer
+
+Lab :Deploy a sample application to a Google Kubernetes Engine (GKE) cluster. Create a trace by sending an HTTP request to the sample application.
+Use the Cloud Trace interface to view the latency information of the trace you created.
+
+https://cloud.google.com/trace/docs/quickstart
+https://github.com/GoogleCloudPlatform/python-docs-samples/blob/master/trace/cloud-trace-demo-app/app/app.py
+
+Lab : Create a Managed Instance Group and perform canary testing using Peform Rolling update to deploy new version of software.
+
+Lab : Deploy a VM instance using Deployment Manager.
+
+Lab : Use BigQuery Public Dataset and view data from cloud console.
+https://www.freecodecamp.org/news/google-bigquery-beginners-guide/
+
+Lab : Create Own Dataset, create table schema and query data in BigQuery tables from CloudConsole.
+      use bq utility to select data
+      bq query --nouse_legacy_sql 'SELECT firstname,lastname FROM vidya_practise_bq_dataset1.address_table'
+
+Lab : Configure FireWall rules to allow SSH into Virtual machine.
+Lab : Configure Firewall rule to allow just bastion host to SSH into private machine in a subnet.
+Lab : Create a Custom VPC - 2 Subnets subnet-a, subnet-b, create 2 VMs one private in subnet-b. 
+      and another bastion host in subnet-a. Setup Firewall rule to allow SSH from bastion host to private machine.
+Lab : Configure NAT Gateway to allow private VM to connect to Internet.
+Lab : Setup a CloudSQL MYSQL DB and connection from CloudShell.
+Lab : clone springboot jdbc template to connect to cloudsql MySQL user db to perform select operation.
+Lab : clone springboot JPA  to connect to cloudsql MySQL myuserdb to perform insert and select from house table.
+Lab : Store database password in Secrets Manager and use it via java service.
+
+Lab : Create a App Engine Application and Deploy a service in it.
+
+Lab : Clone java spring boot app and run it via appengine flexible
+
+Lab : Create a CloudStorage bucket - set notification on a topic so that object created in cloudstorage publish it to a pubsub topic
+
+Lab : How To Subscribe and Send PubSub Messages to another topic in Spring Boot App
+
+Lab : Clone a java web api and run it in cloud shell
+
+Lab : Convert java web api as a docker application and run in cloud shell
+
+Lab : Run a Java web service app in Cloud Run
+
+Lab : Using Cloud Data Store - create entity and select data via cloud console
+
+Lab : Create a Kind in Cloud DataStore and perform CRUD operation via Java API
+
