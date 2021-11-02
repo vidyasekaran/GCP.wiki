@@ -590,3 +590,30 @@ Lab : Using Cloud Data Store - create entity and select data via cloud console
 
 Lab : Create a Kind in Cloud DataStore and perform CRUD operation via Java API
 
+11/2
+
+1. Lab : BigTable Instance creation
+2. Lab : Create a big table application profile.
+3. LAb : Use cbt commands to create cluster, instance, table and play with those commands
+         https://cloud.google.com/bigtable/docs/cbt-reference
+
+4. Lab : Use dataflow job to process and import a CSV file into a Cloud Bigtable table .
+
+   cbt createtable vidya-practise-table1 "families=csv"  (Create table)
+   cbt ls vidya-practise-table1   (Verify table created)
+
+   Ref : https://cloud.google.com/community/tutorials/cbt-import-csv
+
+   git clone https://github.com/GoogleCloudPlatform/cloud-bigtable-examples.git
+   cd cloud-bigtable-examples/java/dataflow-connector-examples/
+ 
+   Start dataflow job to process the CSV concurrently and perform writes at a large scale to the table.
+   mvn package exec:exec -DCsvImport -Dbigtable.projectID=cloud-dna-mas -Dbigtable.instanceID=vidya-bt-practise 
+   -DinputFile="gs://vidya-practise4/data.csv" -Dbigtable.table="vidya-practise-table1" -Dheaders="rowkey,a,b"
+
+   cbt read my-table count=5  (Verify data got inserted).
+
+Ref: https://github.com/GoogleCloudPlatform/cloud-bigtable-examples
+
+
+
