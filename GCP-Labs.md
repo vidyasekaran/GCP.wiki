@@ -615,5 +615,22 @@ Lab : Create a Kind in Cloud DataStore and perform CRUD operation via Java API
 
 Ref: https://github.com/GoogleCloudPlatform/cloud-bigtable-examples
 
+5. Lab: Creating and Working on a datalab instance using juypter notebook and play with %gcs commands to interact with cloud data store
 
+%gcs list (display all bucket names)
+%gcs view -n 10 -o gs://bucket-name/file-name.json
+%gcs read --object gs://bucket-name/file-name.json  --variable babynames (read file and store it in variable - babynames)
+print(babynames)
+
+sudo apt-get install google-cloud-sdk-datalab
+
+datalab create training-data-analyst
+
+connect to previously created instance
+
+datalab connect training-data-analyst
+
+6. Lab : Importing data from Cloudstorage to BigQuery table using Juypter notebook pandas and py code
+
+7. Lab : Exporting data from  BigQuery table to Cloudstorage using Juypter notebook pandas and py code
 
