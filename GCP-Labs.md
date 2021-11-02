@@ -632,5 +632,117 @@ datalab connect training-data-analyst
 
 6. Lab : Importing data from Cloudstorage to BigQuery table using Juypter notebook pandas and py code
 
+Perform below operation and open datalab in 8081 port 
+
+sudo apt-get install google-cloud-sdk-datalab
+
+datalab create training-data-analyst
+
+connect to previously created instance
+
+datalab connect training-data-analyst
+
+
+**Importing Data from Cloud Storage**
+
+from google.datalab import Context
+import google.datalab.bigquery as bq
+import google.datalab.storage as storage
+import pandas as pd
+try:
+  from StringIO import StringIO
+except ImportError:
+  from io import BytesIO as StringIO
+
+%gcs read --object gs://cloud-datalab-samples/cars.csv --variable cars
+
+# Create the schema, conveniently using a DataFrame example.
+df = pd.read_csv(StringIO(cars))
+schema = bq.Schema.from_data(df)
+
+# Create the dataset
+bq.Dataset('importingsample').create()
+
+# Create the table
+sample_table = bq.Table('importingsample.cars').create(schema = schema, overwrite = True)
+
+sample_table.load('gs://cloud-datalab-samples/cars.csv', mode='append',
+                  source_format = 'csv', csv_options=bq.CSVOptions(skip_leading_rows = 1))
+
+# Check data present in BQ table importingsample.cars
+
+%bq query -n importingSample
+SELECT * FROM importingsample.cars
+
+%bq execute -q importingSample
+
+# Importing Data from a DataFrame
+
+cars2 = storage.Object('cloud-datalab-samples', 'cars2.csv').read_stream()
+df2 = pd.read_csv(StringIO(cars2))
+
+df2.fillna(value='', inplace=True)
+
+sample_table.insert(df2)
+sample_table.to_dataframe()
+
+
+
 7. Lab : Exporting data from  BigQuery table to Cloudstorage using Juypter notebook pandas and py code
 
+Perform below operation and open datalab in 8081 port 
+
+sudo apt-get install google-cloud-sdk-datalab
+
+datalab create training-data-analyst
+
+connect to previously created instance
+
+datalab connect training-data-analyst
+
+
+**Importing Data from Cloud Storage**
+
+from google.datalab import Context
+import google.datalab.bigquery as bq
+import google.datalab.storage as storage
+import pandas as pd
+try:
+  from StringIO import StringIO
+except ImportError:
+  from io import BytesIO as StringIO
+
+project = Context.default().project_id
+sample_bucket_name = project + '-datalab-samples'
+sample_bucket_path = 'gs://' + sample_bucket_name
+sample_bucket_object = sample_bucket_path + '/tmp/cars.csv'
+print('Bucket: ' + sample_bucket_name)
+print('Object: ' + sample_bucket_object)
+
+sample_bucket = storage.Bucket(sample_bucket_name)
+sample_bucket.create()
+sample_bucket.exists()
+
+table = bq.Table('importingsample.cars')
+table.extract(destination = sample_bucket_object)
+
+%gcs list --objects gs://$sample_bucket_name/*
+
+bucket = storage.Bucket(sample_bucket_name)
+obj = list(bucket.objects())[0]
+data = obj.read_stream()
+
+# Exporting Data to a Local File
+
+table.to_file('/tmp/cars.csv')
+lines = None
+with open('/tmp/cars.csv') as datafile:
+  lines = datafile.readlines()
+print(''.join(lines))
+
+
+# Clean up
+
+sample_bucket.object('tmp/cars.csv').delete()
+sample_bucket.delete()
+bq.Dataset('importingsample').delete(delete_contents = True)
