@@ -746,3 +746,60 @@ print(''.join(lines))
 sample_bucket.object('tmp/cars.csv').delete()
 sample_bucket.delete()
 bq.Dataset('importingsample').delete(delete_contents = True)
+
+8. Lab : Create service account with gcloud file creation in cloud storage and use this service account
+to put objects in a bucket
+
+Create and service account with role GCS Admin and generate and store key in local and use it in below command
+
+gcloud auth activate-service-account --key-file creds.json
+gcloud init (1, new service account, 
+
+Ref: Install gcloud - https://snapcraft.io/install/google-cloud-sdk/debian
+
+download a file 
+
+curl http://hadoop.apache.org/docs/current/ hadoop-project-dist/hadoop-common ClusterSetup.html >setup.html
+
+cp setup.html setup2.html
+cp setup.html setup3.html
+
+copy this file to bucket 
+
+gsutil cp setup.html gs://iaptest-328809
+gsutil acl get gs://iaptest-328809/setup.html > acl.txt
+
+cat acl.txt
+
+lets constraint it by
+
+gsutil acl set private gs://iaptest-328809/setup.html
+
+check access
+
+gsutil acl get private gs://iaptest-328809/setup.html > acl2.txt
+
+cat acl2.txt  - we now have only owner role
+
+Lets loosen up and provide read access to all users
+
+gstuil acl ch -u AllUsers:R gs://iaptest-328809/setup.html
+
+check access now
+
+gsutil acl get gs://iaptest-328809/setup.html > acl3.txt
+
+cat acl3.txt -- now have read permission to all users..
+
+download 
+
+gsutil cp gs://iaptest-328809/setup.html setup.html
+
+Now Go to iam service account and disable the service account and try to copy file and you will 
+not be able to do so and you will get error.
+
+gsutil cp setup.html gs://iaptest-328809
+
+Copying file://setup2.html [Content-Type=text/html]...
+Your credentials are invalid. Please run                                        
+$ gcloud auth login
